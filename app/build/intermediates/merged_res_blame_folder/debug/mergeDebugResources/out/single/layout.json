@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-mergeDebugResources-48:/layout/dialog_routes.xml",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/dialog_routes.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-mergeDebugResources-48:/layout/fragment_route.xml",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/fragment_route.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-mergeDebugResources-48:/layout/item_plaza_chip.xml",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/item_plaza_chip.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-mergeDebugResources-48:/layout/item_place_featured.xml",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/item_place_featured.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-mergeDebugResources-48:/layout/item_route_step.xml",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/item_route_step.xml"
+    },
+    {
+        "merged": "com.atajo.app-mergeDebugResources-48:/layout/fragment_route.xml",
+        "source": "com.atajo.app-main-51:/layout/fragment_route.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-mergeDebugResources-48:/layout/fragment_home.xml",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-mergeDebugResources-48:/layout/activity_main.xml",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-mergeDebugResources-48:/layout/fragment_place_detail.xml",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/fragment_place_detail.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-mergeDebugResources-48:/layout/fragment_tourism.xml",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/fragment_tourism.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-mergeDebugResources-48:/layout/chip_highlight.xml",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/chip_highlight.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-mergeDebugResources-48:/layout/item_place.xml",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/item_place.xml"
+    }
+]

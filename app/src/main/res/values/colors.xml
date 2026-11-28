@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identidad Atajo -->
+    <color name="brand_deep">#0B1B2B</color>
+    <color name="brand_teal">#19B8A6</color>
+    <color name="brand_teal_dark">#0E8C7E</color>
+    <color name="brand_coral">#FF6B4A</color>
+    <color name="brand_coral_dark">#E5522F</color>
+
+    <!-- Superficies y texto -->
+    <color name="surface_bg">#F4F6F9</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_primary">#0E1B2A</color>
+    <color name="text_secondary">#5C6E83</color>
+    <color name="text_tertiary">#8A9AAB</color>
+    <color name="line">#E3E8EF</color>
+
+    <!-- Contenedores suaves -->
+    <color name="teal_container">#DDF6F2</color>
+    <color name="coral_container">#FFE9E3</color>
+    <color name="gold_container">#FFF4D6</color>
+    <color name="navy_container">#E6EDF5</color>
+
+    <!-- Transportes para mapa de rutas -->
+    <color name="route_walk">#8A9AAB</color>
+    <color name="route_teleferico">#19B8A6</color>
+    <color name="route_minibus">#FF6B4A</color>
+    <color name="route_micro">#2563EB</color>
+    <color name="route_micro_dark">#1D4ED8</color>
+    <color name="blue_container">#DBEAFE</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+</resources>

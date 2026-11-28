@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.atajo.app.routing.GpsRoutingTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-28T00:30:02.656Z" hostname="javier-HP-ENVY-14-Notebook-PC" time="0.11">
+  <properties/>
+  <testcase name="gpsDentroDeCoberturaCuentaElEnlaceUnaVez" classname="com.atajo.app.routing.GpsRoutingTest" time="0.034"/>
+  <testcase name="gpsSobreUnNodoNoDuplicaDistancia" classname="com.atajo.app.routing.GpsRoutingTest" time="0.008"/>
+  <testcase name="gpsFueraDeCoberturaNoPresentaRuta" classname="com.atajo.app.routing.GpsRoutingTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

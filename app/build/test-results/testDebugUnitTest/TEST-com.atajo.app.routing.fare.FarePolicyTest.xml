@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.atajo.app.routing.fare.FarePolicyTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-11-28T00:30:03.023Z" hostname="javier-HP-ENVY-14-Notebook-PC" time="0.019">
+  <properties/>
+  <testcase name="minibusCortoLargoYNoVerificado" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.001"/>
+  <testcase name="pumaKatariUniversitarioEsPreferencial" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.0"/>
+  <testcase name="quoteComparableSinRankingEsInvalida" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.001"/>
+  <testcase name="pumaKatariGeneralNoMezclaPagoConBeneficio" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.005"/>
+  <testcase name="continuacionNoCobra" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.001"/>
+  <testcase name="telefericoEstudiantilEsPreferencialConTarjeta" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.0"/>
+  <testcase name="caminataEsGratisYCompatible" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.0"/>
+  <testcase name="minibusYMicroEstudiantilSonReferenciales" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.0"/>
+  <testcase name="microDiurnoNocturnoYNoVerificado" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.0"/>
+  <testcase name="telefericoCaminataEntreEstacionesEsEstimado" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.0"/>
+  <testcase name="quoteNoComparableConRankingEsInvalida" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.004"/>
+  <testcase name="telefericoGeneralEsReferencial" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.001"/>
+  <testcase name="tarifaSinReferenciaNuncaEsCero" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.001"/>
+  <testcase name="invariantesDeComparabilidad" classname="com.atajo.app.routing.fare.FarePolicyTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

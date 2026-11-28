@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.atajo.app.routing.CoveragePolicyTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-28T00:30:02.633Z" hostname="javier-HP-ENVY-14-Notebook-PC" time="0.011">
+  <properties/>
+  <testcase name="dentroDelRadioSeAceptaElEnlace" classname="com.atajo.app.routing.CoveragePolicyTest" time="0.005"/>
+  <testcase name="fueraDelRadioNoHayConexion" classname="com.atajo.app.routing.CoveragePolicyTest" time="0.001"/>
+  <testcase name="sobreElNodoNoGeneraCaminata" classname="com.atajo.app.routing.CoveragePolicyTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

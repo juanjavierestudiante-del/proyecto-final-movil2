@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.atajo.app.data.PlazaCatalogTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-28T00:30:02.513Z" hostname="javier-HP-ENVY-14-Notebook-PC" time="0.089">
+  <properties/>
+  <testcase name="losIdentificadoresSonUnicos" classname="com.atajo.app.data.PlazaCatalogTest" time="0.011"/>
+  <testcase name="elOrigenPorDefectoEsInformaticaUmsa" classname="com.atajo.app.data.PlazaCatalogTest" time="0.005"/>
+  <testcase name="laCategoriaPlazaNoAlteraLasCategoriasDeTurismo" classname="com.atajo.app.data.PlazaCatalogTest" time="0.011"/>
+  <testcase name="buscaUnaPlazaPorNombre" classname="com.atajo.app.data.PlazaCatalogTest" time="0.0"/>
+  <testcase name="todasLasPlazasTienenCoordenadasVerificadas" classname="com.atajo.app.data.PlazaCatalogTest" time="0.0"/>
+  <testcase name="cargaLasNuevePlazas" classname="com.atajo.app.data.PlazaCatalogTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

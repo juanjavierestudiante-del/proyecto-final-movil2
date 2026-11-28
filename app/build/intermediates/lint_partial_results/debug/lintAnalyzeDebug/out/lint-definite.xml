@@ -1,0 +1,546 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.2.1" type="incidents">
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/route/RouteFragment.java"
+            line="441"
+            column="16"
+            startOffset="16380"
+            endLine="441"
+            endColumn="47"
+            endOffset="16411"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/route/RouteFragment.java"
+            line="1197"
+            column="25"
+            startOffset="45803"
+            endLine="1197"
+            endColumn="68"
+            endOffset="45846"/>
+    </incident>
+
+    <incident
+        id="OldTargetApi"
+        severity="warning"
+        message="Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the `android.os.Build.VERSION_CODES` javadoc for details.">
+        <fix-replace
+            description="Update targetSdkVersion to 37"
+            oldString="36"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="12"
+            column="9"
+            startOffset="208"
+            endLine="12"
+            endColumn="23"
+            endOffset="222"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 9.4.1 is available: 9.9.2">
+        <fix-replace
+            description="Update to 9.9.2"
+            oldString="9.4.1"
+            replacement="9.9.2"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/proyecto-final-movil2/gradle/wrapper/gradle-wrapper.properties"
+            line="4"
+            column="17"
+            startOffset="111"
+            endLine="4"
+            endColumn="80"
+            endOffset="174"/>
+    </incident>
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of com.android.application than 9.2.1 is available: 9.5.3">
+        <fix-replace
+            description="Replace with 9.5.3"
+            family="Update versions"
+            oldString="9.2.1"
+            replacement="9.5.3"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml"
+            line="2"
+            column="7"
+            startOffset="17"
+            endLine="2"
+            endColumn="14"
+            endOffset="24"/>
+        <map>
+            <entry
+                name="coordinate"
+                string="com.android.application"/>
+            <entry
+                name="revision"
+                string="9.5.3"/>
+        </map>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of `compileSdk` than 36 is available: 37">
+        <fix-replace
+            description="Set compileSdk to 37"
+            oldString="36"
+            replacement="37"
+            priority="0"/>
+        <location
+            file="${:app*projectDir}/build.gradle.kts"
+            line="7"
+            column="5"
+            startOffset="103"
+            endLine="7"
+            endColumn="20"
+            endOffset="118"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.appcompat:appcompat than 1.7.1 is available: 1.8.0">
+        <fix-replace
+            description="Change to 1.8.0"
+            family="Update versions"
+            oldString="1.7.1"
+            replacement="1.8.0"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml"
+            line="5"
+            column="13"
+            startOffset="72"
+            endLine="5"
+            endColumn="20"
+            endOffset="79"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.constraintlayout:constraintlayout than 2.2.1 is available: 2.2.2">
+        <fix-replace
+            description="Change to 2.2.2"
+            family="Update versions"
+            oldString="2.2.1"
+            replacement="2.2.2"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml"
+            line="7"
+            column="20"
+            startOffset="119"
+            endLine="7"
+            endColumn="27"
+            endOffset="126"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.navigation:navigation-fragment than 2.8.9 is available: 2.10.2">
+        <fix-replace
+            description="Change to 2.10.2"
+            family="Update versions"
+            oldString="2.8.9"
+            replacement="2.10.2"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml"
+            line="9"
+            column="14"
+            startOffset="163"
+            endLine="9"
+            endColumn="21"
+            endOffset="170"/>
+    </incident>
+
+    <incident
+        id="GradleDependency"
+        severity="warning"
+        message="A newer version of androidx.navigation:navigation-ui than 2.8.9 is available: 2.10.2">
+        <fix-replace
+            description="Change to 2.10.2"
+            family="Update versions"
+            oldString="2.8.9"
+            replacement="2.10.2"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml"
+            line="9"
+            column="14"
+            startOffset="163"
+            endLine="9"
+            endColumn="21"
+            endOffset="170"/>
+    </incident>
+
+    <incident
+        id="NewerVersionAvailable"
+        severity="warning"
+        message="A newer version of org.json:json than 20240303 is available: 20260814">
+        <fix-replace
+            description="Change to 20260814"
+            family="Update versions"
+            oldString="20240303"
+            replacement="20260814"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml"
+            line="4"
+            column="8"
+            startOffset="49"
+            endLine="4"
+            endColumn="18"
+            endOffset="59"/>
+    </incident>
+
+    <incident
+        id="PluralsCandidate"
+        severity="warning"
+        message="Formatting %d followed by words (&quot;transbordos&quot;): This should probably be a plural rather than a string">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="44"
+            column="5"
+            startOffset="2735"
+            endLine="44"
+            endColumn="86"
+            endOffset="2816"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/tourism/PlaceAdapter.java"
+            line="41"
+            column="9"
+            startOffset="1223"
+            endLine="41"
+            endColumn="31"
+            endOffset="1245"/>
+    </incident>
+
+    <incident
+        id="DisableBaselineAlignment"
+        severity="warning"
+        message="Set `android:baselineAligned=&quot;false&quot;` on this element for better performance">
+        <fix-attribute
+            description="Set baselineAligned=&quot;false&quot;"
+            robot="true"
+            independent="true"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="baselineAligned"
+            value="false"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
+            line="313"
+            column="22"
+            startOffset="13921"
+            endLine="313"
+            endColumn="34"
+            endOffset="13933"/>
+    </incident>
+
+    <incident
+        id="DisableBaselineAlignment"
+        severity="warning"
+        message="Set `android:baselineAligned=&quot;false&quot;` on this element for better performance">
+        <fix-attribute
+            description="Set baselineAligned=&quot;false&quot;"
+            robot="true"
+            independent="true"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="baselineAligned"
+            value="false"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_tourism.xml"
+            line="151"
+            column="22"
+            startOffset="6538"
+            endLine="151"
+            endColumn="34"
+            endOffset="6550"/>
+    </incident>
+
+    <incident
+        id="DisableBaselineAlignment"
+        severity="warning"
+        message="Set `android:baselineAligned=&quot;false&quot;` on this element for better performance">
+        <fix-attribute
+            description="Set baselineAligned=&quot;false&quot;"
+            robot="true"
+            independent="true"
+            namespace="http://schemas.android.com/apk/res/android"
+            attribute="baselineAligned"
+            value="false"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_route_step.xml"
+            line="2"
+            column="2"
+            startOffset="40"
+            endLine="2"
+            endColumn="14"
+            endOffset="52"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/brand_deep` with a theme that also paints a background (inferred theme is `@style/Theme.Atajo`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/activity_main.xml"
+            line="7"
+            column="5"
+            startOffset="280"
+            endLine="7"
+            endColumn="43"
+            endOffset="318"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/surface_bg` with a theme that also paints a background (inferred theme is `@style/Theme.Atajo`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_place_detail.xml"
+            line="6"
+            column="5"
+            startOffset="278"
+            endLine="6"
+            endColumn="43"
+            endOffset="316"/>
+    </incident>
+
+    <incident
+        id="UselessParent"
+        severity="warning"
+        message="This `LinearLayout` layout or its `FrameLayout` parent is unnecessary">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
+            line="308"
+            column="18"
+            startOffset="13721"
+            endLine="308"
+            endColumn="30"
+            endOffset="13733"/>
+    </incident>
+
+    <incident
+        id="UselessParent"
+        severity="warning"
+        message="This `LinearLayout` layout or its `FrameLayout` parent is unnecessary">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_tourism.xml"
+            line="146"
+            column="18"
+            startOffset="6338"
+            endLine="146"
+            endColumn="30"
+            endOffset="6350"/>
+    </incident>
+
+    <incident
+        id="TooManyViews"
+        severity="warning"
+        message="`fragment_route.xml` has more than 80 views, bad for performance">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
+            line="794"
+            column="18"
+            startOffset="37837"
+            endLine="794"
+            endColumn="67"
+            endOffset="37886"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
+            line="696"
+            column="29"
+            startOffset="32917"
+            endLine="696"
+            endColumn="52"
+            endOffset="32940"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
+            line="724"
+            column="29"
+            startOffset="34364"
+            endLine="724"
+            endColumn="52"
+            endOffset="34387"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
+            line="760"
+            column="29"
+            startOffset="36128"
+            endLine="760"
+            endColumn="52"
+            endOffset="36151"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
+            line="788"
+            column="29"
+            startOffset="37579"
+            endLine="788"
+            endColumn="52"
+            endOffset="37602"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
+            line="824"
+            column="29"
+            startOffset="39330"
+            endLine="824"
+            endColumn="52"
+            endOffset="39353"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
+            line="852"
+            column="29"
+            startOffset="40769"
+            endLine="852"
+            endColumn="52"
+            endOffset="40792"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_plaza_chip.xml"
+            line="40"
+            column="13"
+            startOffset="1477"
+            endLine="40"
+            endColumn="36"
+            endOffset="1500"/>
+    </incident>
+
+    <incident
+        id="ClickableViewAccessibility"
+        severity="warning"
+        message="Custom view ``MapView`` has `setOnTouchListener` called on it but does not override `performClick`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/maps/MapEngine.java"
+            line="84"
+            column="9"
+            startOffset="2947"
+            endLine="102"
+            endColumn="11"
+            endOffset="3695"/>
+    </incident>
+
+    <incident
+        id="ClickableViewAccessibility"
+        severity="warning"
+        message="`onTouch` lambda should call `View#performClick` when a click is detected">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/maps/MapEngine.java"
+            line="84"
+            column="36"
+            startOffset="2974"
+            endLine="102"
+            endColumn="10"
+            endOffset="3694"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/route/RouteFragment.java"
+            line="1098"
+            column="17"
+            startOffset="41246"
+            endLine="1098"
+            endColumn="73"
+            endOffset="41302"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="String literal in `setText` can not be translated. Use Android resources instead.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/route/RouteFragment.java"
+            line="1098"
+            column="67"
+            startOffset="41296"
+            endLine="1098"
+            endColumn="73"
+            endOffset="41302"/>
+    </incident>
+
+    <incident
+        id="SetTextI18n"
+        severity="warning"
+        message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/route/RouteFragment.java"
+            line="1113"
+            column="46"
+            startOffset="42049"
+            endLine="1113"
+            endColumn="87"
+            endOffset="42090"/>
+    </incident>
+
+</incidents>

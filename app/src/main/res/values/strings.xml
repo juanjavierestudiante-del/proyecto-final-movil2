@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Atajo</string>
+    <string name="brand_wordmark">ATAJO</string>
+    <string name="brand_tagline">La Paz, más cerca.</string>
+    <string name="home_welcome">Bienvenido a La Paz</string>
+    <string name="nav_home">Inicio</string>
+
+    <!-- Inicio -->
+    <string name="home_chip_city">La Paz · Bolivia</string>
+    <string name="home_subtitle">Combina teleférico, micro y caminata para moverte por la ciudad sin vueltas.</string>
+    <string name="home_action_route_title">Llegar rápido</string>
+    <string name="home_action_route_sub">Rutas combinando teleférico, micro y caminata</string>
+    <string name="home_action_tourism_title">Turismo</string>
+    <string name="home_action_tourism_sub">Miradores, museos y rincones imperdibles</string>
+    <string name="home_featured_title">Lugares destacados</string>
+    <string name="home_see_all">Ver todos</string>
+    <string name="home_tip_title">Tip de movilidad</string>
+    <string name="home_tip_body">La Línea Roja del teleférico conecta la Estación Central con el mirador de Killi Killi en pocos minutos.</string>
+
+    <!-- Llegar rápido -->
+    <string name="route_title">Llegar rápido</string>
+    <string name="route_subtitle">Elige tu punto de partida y a dónde quieres ir.</string>
+    <string name="route_origin">Origen</string>
+    <string name="route_destination">Destino</string>
+    <string name="route_origin_hint">¿Dónde estás?</string>
+    <string name="route_destination_hint">¿A dónde vas?</string>
+    <string name="route_swap">Intercambiar origen y destino</string>
+    <string name="route_map_title">Mapa de La Paz</string>
+    <string name="route_map_hint_origin">Elige el origen en el mapa</string>
+    <string name="route_map_hint_destination">Elige el destino en el mapa</string>
+    <string name="route_map_custom_point">Punto en el mapa</string>
+    <string name="route_map_resolve_hint">No encontramos ese lugar. Tócalo en el mapa para fijar el punto.</string>
+    <string name="route_transport_title">Medios de transporte</string>
+    <string name="route_transport_teleferico">Teleférico</string>
+    <string name="route_transport_minibus">Minibús</string>
+    <string name="route_transport_micro">Micro</string>
+    <string name="route_transport_walk">Caminata</string>
+    <string name="route_search">Buscar ruta</string>
+    <string name="route_search_empty">Completa el origen y el destino</string>
+    <string name="route_transport_required">Selecciona al menos un medio de transporte</string>
+    <string name="route_no_results">No se encontró una ruta accesible con los transportes seleccionados.</string>
+    <string name="route_time_format">%1$d min</string>
+    <string name="route_cost_transfers_format">Bs %1$,.2f · %2$d transbordos</string>
+    <string name="route_cost_one_transfer_format">Bs %1$,.2f · 1 transbordo</string>
+    <string name="route_cost_no_transfers_format">Bs %1$,.2f · directo</string>
+    <string name="route_distance_meters_format">%1$d m</string>
+    <string name="route_distance_km_format">%1$,.1f km</string>
+    <string name="route_summary_badge_format">%1$s · %2$s</string>
+    <string name="route_steps_title">Instrucciones del recorrido</string>
+    <string name="route_calculating">Calculando mejores rutas…</string>
+    <string name="route_view_on_map">Centrar ruta</string>
+    <string name="route_plazas_title">Plazas</string>
+    <string name="route_plazas_hint">Toca una plaza para usarla como destino.</string>
+    <string name="route_geometry_note">Incluye un tramo peatonal estimado: no hay geometría de calles verificada para ese enlace.</string>
+    <string name="route_fare_title">Tarifa</string>
+    <string name="route_fare_general">General</string>
+    <string name="route_fare_student">Estudiante</string>
+    <string name="route_use_umsa">UMSA</string>
+    <string name="route_use_my_location">Mi ubicación</string>
+    <string name="route_origin_gps">Mi ubicación</string>
+    <string name="route_origin_gps_previous">Mi ubicación (anterior)</string>
+    <string name="route_location_permission_denied">Necesitamos permiso de ubicación para usar tu posición actual.</string>
+    <string name="route_location_disabled">Activa la ubicación del dispositivo para usar tu posición actual.</string>
+    <string name="route_location_unavailable">No se pudo obtener tu ubicación. Intenta de nuevo.</string>
+    <string name="route_location_old_title">Ubicación anterior</string>
+    <string name="route_location_imprecise_title">Ubicación aproximada</string>
+    <string name="route_location_searching">Obteniendo tu ubicación…</string>
+    <string name="route_location_old_message">No se obtuvo una ubicación reciente. Hay una lectura anterior de hace %1$d min con precisión de ±%2$d m. ¿La usamos como origen aproximado?</string>
+    <string name="route_location_imprecise_message">La ubicación es aproximada (±%1$d m). ¿La usamos como origen?</string>
+    <string name="route_location_use_old">Usar ubicación anterior</string>
+    <string name="route_location_use_approximate">Usar ubicación aproximada</string>
+    <string name="route_location_retry">Reintentar</string>
+    <string name="route_location_cancel">Cancelar</string>
+    <string name="route_location_approximate_note">Ubicación aproximada (±%1$d m). El primer tramo peatonal es estimado.</string>
+    <string name="route_no_pedestrian_connection">No hay una conexión peatonal válida desde tu ubicación a la red. Acércate a una parada o elige otro origen.</string>
+    <string name="route_cost_unavailable">Costo no disponible</string>
+    <string name="fare_status_estimado">estimado</string>
+    <string name="fare_status_preferencial">preferencial</string>
+    <string name="fare_note_conservative">Los costos estimados se comparan de forma conservadora en «más económica».</string>
+    <string name="fare_note_card_teleferico">El teleférico estudiantil requiere Tarjeta Estudiantil.</string>
+    <string name="fare_note_card_puma">PumaKatari universitario requiere Tarjeta Inteligente.</string>
+
+    <!-- Diálogo de rutas de ejemplo -->
+    <string name="route_demo_title">Rutas calculadas</string>
+    <string name="route_demo_note">Datos de demostración del centro de La Paz calculados con el motor multimodal local.</string>
+    <string name="route_demo_note_filtered">Medios activos: %1$s. Calculado con datos demostrativos de La Paz.</string>
+    <string name="route_demo_fastest">Más rápida</string>
+    <string name="route_demo_cheapest">Más económica</string>
+    <string name="route_demo_fewest">Menos transbordos</string>
+    <string name="route_demo_time_1">28 min</string>
+    <string name="route_demo_time_2">34 min</string>
+    <string name="route_demo_time_3">31 min</string>
+    <string name="route_demo_detail_1">Teleférico Línea Roja + caminata</string>
+    <string name="route_demo_detail_2">Micro 212 + minibús 4</string>
+    <string name="route_demo_detail_3">Teleférico Línea Celeste + caminata</string>
+    <string name="route_demo_cost_1">Bs 3,50 · 1 transbordo</string>
+    <string name="route_demo_cost_2">Bs 2,00 · 2 transbordos</string>
+    <string name="route_demo_cost_3">Bs 3,00 · sin transbordos</string>
+    <string name="route_demo_close">Entendido</string>
+
+    <!-- Turismo -->
+    <string name="tour_title">Turismo</string>
+    <string name="tour_subtitle">La Paz se descubre caminando, mirando y probando.</string>
+    <string name="tour_category_all">Todo</string>
+    <string name="tour_category_mirador">Miradores</string>
+    <string name="tour_category_museo">Museos</string>
+    <string name="tour_category_naturaleza">Naturaleza</string>
+    <string name="tour_category_gastronomia">Gastronomía</string>
+    <string name="tour_category_patrimonio">Patrimonio</string>
+    <string name="category_mirador">Mirador</string>
+    <string name="category_museo">Museo</string>
+    <string name="category_naturaleza">Naturaleza</string>
+    <string name="category_gastronomia">Gastronomía</string>
+    <string name="category_patrimonio">Patrimonio</string>
+    <string name="tour_empty">No hay lugares en esta categoría todavía.</string>
+    <string name="tour_map_title">Mapa de lugares</string>
+    <string name="tour_map_sub">Toca un marcador para verlo</string>
+    <string name="tour_map_detail">Ver detalle</string>
+    <plurals name="tour_places_count">
+        <item quantity="one">%1$d lugar</item>
+        <item quantity="other">%1$d lugares</item>
+    </plurals>
+
+    <!-- Detalle -->
+    <string name="detail_zone">Zona</string>
+    <string name="detail_ideal">Ideal para</string>
+    <string name="detail_highlights">Imperdibles</string>
+    <string name="detail_how_to_get">Cómo llegar</string>
+    <string name="detail_back">Volver</string>
+    <string name="detail_not_found">No encontramos este lugar.</string>
+
+    <!-- Mapas -->
+    <string name="map_recenter">Centrar mapa</string>
+    <string name="map_zoom_in">Acercar</string>
+    <string name="map_zoom_out">Alejar</string>
+
+    <!-- Accesibilidad -->
+    <string name="cd_logo">Logotipo de Atajo</string>
+    <string name="cd_map">Mapa interactivo de La Paz</string>
+    <string name="cd_map_panel_close">Cerrar información del lugar</string>
+    <string name="cd_hero_illustration">Ilustración del teleférico sobre las montañas de La Paz</string>
+    <string name="cd_place_image">Fotografía ilustrada del lugar</string>
+    <string name="cd_open_place">Abrir detalles del lugar</string>
+</resources>

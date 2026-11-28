@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.atajo.app.routing.UmsaRoutingTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-28T00:30:02.900Z" hostname="javier-HP-ENVY-14-Notebook-PC" time="0.101">
+  <properties/>
+  <testcase name="lasPlazasNoSeConectanEntreSiDeFormaArbitraria" classname="com.atajo.app.routing.UmsaRoutingTest" time="0.001"/>
+  <testcase name="elGrafoContieneUmsaYTodasLasPlazas" classname="com.atajo.app.routing.UmsaRoutingTest" time="0.0"/>
+  <testcase name="noInventaConexionesDeTransporte" classname="com.atajo.app.routing.UmsaRoutingTest" time="0.0"/>
+  <testcase name="calculaRutasDesdeUmsaHaciaLasPlazasDeLaDemo" classname="com.atajo.app.routing.UmsaRoutingTest" time="0.045"/>
+  <testcase name="todasLasCaminatasTienenGeometriaDeCalles" classname="com.atajo.app.routing.UmsaRoutingTest" time="0.001"/>
+  <testcase name="conservaElOrigenUmsaAlElegirUnaPlazaComoDestino" classname="com.atajo.app.routing.UmsaRoutingTest" time="0.001"/>
+  <testcase name="noDuplicaSegmentosNiRepiteNodos" classname="com.atajo.app.routing.UmsaRoutingTest" time="0.013"/>
+  <testcase name="mantieneLosTresCriteriosDeOptimizacion" classname="com.atajo.app.routing.UmsaRoutingTest" time="0.002"/>
+  <testcase name="informaCuandoElDestinoNoTieneConexion" classname="com.atajo.app.routing.UmsaRoutingTest" time="0.003"/>
+  <system-out><![CDATA[UMSA -> plaza-murillo | 23 min | 2595 m | Bs 1.8 | 0 transbordos
+   - WALK Camina desde Carrera de Informática UMSA hasta Plaza del Estudiante (Franz Tamayo) (6 min) [10 pts]
+   - WALK Camina desde Plaza del Estudiante (Franz Tamayo) hasta El Prado (Av. 16 de Julio) (5 min) [9 pts]
+   - MICRO Aborda el micro (Micro CH (Centro - Miraflores - Sur)) en El Prado (Av. 16 de Julio) hacia Plaza San Francisco [12 pts]
+   - WALK Camina desde Plaza San Francisco hasta Plaza Murillo (7 min) [11 pts]
+   economica: 25 min / Bs 0.0 | menos transbordos: 23 min / Bs 1.8 / 0 tr.
+UMSA -> plaza-san-francisco | 16 min | 2021 m | Bs 1.8 | 0 transbordos
+   - WALK Camina desde Carrera de Informática UMSA hasta Plaza del Estudiante (Franz Tamayo) (6 min) [10 pts]
+   - WALK Camina desde Plaza del Estudiante (Franz Tamayo) hasta El Prado (Av. 16 de Julio) (5 min) [9 pts]
+   - MICRO Aborda el micro (Micro CH (Centro - Miraflores - Sur)) en El Prado (Av. 16 de Julio) hacia Plaza San Francisco [12 pts]
+   economica: 23 min / Bs 0.0 | menos transbordos: 16 min / Bs 1.8 / 0 tr.
+UMSA -> plaza-estudiante | 6 min | 447 m | Bs 0.0 | 0 transbordos
+   - WALK Camina desde Carrera de Informática UMSA hasta Plaza del Estudiante (Franz Tamayo) (6 min) [10 pts]
+   economica: 6 min / Bs 0.0 | menos transbordos: 6 min / Bs 0.0 / 0 tr.
+UMSA -> plaza-espana | 28 min | 3412 m | Bs 1.8 | 0 transbordos
+   - WALK Camina desde Carrera de Informática UMSA hasta Plaza del Estudiante (Franz Tamayo) (6 min) [10 pts]
+   - WALK Camina desde Plaza del Estudiante (Franz Tamayo) hasta El Prado (Av. 16 de Julio) (5 min) [9 pts]
+   - MICRO Aborda el micro (Micro CH (Centro - Sopocachi)) en El Prado (Av. 16 de Julio) hacia Sopocachi (Plaza Abaroa) [14 pts]
+   - WALK Camina desde Sopocachi (Plaza Abaroa) hasta Plaza España (10 min) [11 pts]
+   economica: 36 min / Bs 0.0 | menos transbordos: 28 min / Bs 1.8 / 0 tr.
+UMSA -> plaza-riosinho | 33 min | 3296 m | Bs 1.8 | 0 transbordos
+   - WALK Camina desde Carrera de Informática UMSA hasta Plaza del Estudiante (Franz Tamayo) (6 min) [10 pts]
+   - WALK Camina desde Plaza del Estudiante (Franz Tamayo) hasta El Prado (Av. 16 de Julio) (5 min) [9 pts]
+   - MICRO Aborda el micro (Micro CH (Centro - Miraflores - Sur)) en El Prado (Av. 16 de Julio) hacia Plaza San Francisco [12 pts]
+   - WALK Camina desde Plaza San Francisco hasta Plaza Murillo (7 min) [11 pts]
+   - WALK Camina desde Plaza Murillo hasta Plaza Riosinho (10 min) [11 pts]
+   economica: 35 min / Bs 0.0 | menos transbordos: 33 min / Bs 1.8 / 0 tr.
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

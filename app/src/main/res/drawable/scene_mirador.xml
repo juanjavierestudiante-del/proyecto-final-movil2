@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="240dp"
+    android:viewportWidth="400"
+    tools:ignore="VectorRaster"
+    android:viewportHeight="240">
+    <!-- Cielo al atardecer -->
+    <path android:pathData="M0,0h400v240h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="0"
+                android:endY="240"
+                android:type="linear">
+                <item android:color="#FFD98A" android:offset="0" />
+                <item android:color="#F2865F" android:offset="0.55" />
+                <item android:color="#5A4370" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Sol -->
+    <path
+        android:fillColor="#FFEFC2"
+        android:fillAlpha="0.95"
+        android:pathData="M300,44c14.36,0 26,11.64 26,26s-11.64,26 -26,26 -26,-11.64 -26,-26 11.64,-26 26,-26z" />
+    <!-- Nubes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.25"
+        android:pathData="M40,80c0,-8 6,-14 14,-14 2,0 4,0.5 5.5,1.5C62,62 67,58 73,58c7,0 13,5 14,12 7,0 12,5 12,11H40z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.18"
+        android:pathData="M250,100c0,-6 5,-11 11,-11 1.5,0 3,0.3 4,1 1.5,-5 6,-8 11,-8 6,0 10,4 11,9 5,0 9,4 9,9h-46z" />
+    <!-- Cordillera lejana -->
+    <path
+        android:fillColor="#7C6489"
+        android:pathData="M0,158 L54,108 L96,140 L150,96 L206,148 L256,116 L312,154 L360,122 L400,150 L400,240 L0,240 Z" />
+    <!-- Cordillera media -->
+    <path
+        android:fillColor="#4A3C63"
+        android:pathData="M0,240 L0,184 L58,146 L112,186 L168,150 L228,192 L286,158 L344,196 L400,166 L400,240 Z" />
+    <!-- Ciudad -->
+    <path
+        android:fillColor="#262238"
+        android:pathData="M0,240 L0,206 L24,206 L24,192 L44,192 L44,212 L66,212 L66,198 L88,198 L88,216 L112,216 L112,188 L136,188 L136,214 L160,214 L160,202 L182,202 L182,220 L206,220 L206,194 L230,194 L230,214 L254,254 L254,200 L278,200 L278,218 L302,218 L302,190 L326,190 L326,212 L350,212 L350,198 L374,198 L374,218 L400,218 L400,240 Z" />
+    <!-- Luces de la ciudad -->
+    <path
+        android:fillColor="#F6C453"
+        android:pathData="M30,200h4v4h-4zM54,204h4v4h-4zM74,206h4v4h-4zM120,198h4v4h-4zM142,204h4v4h-4zM168,210h4v4h-4zM214,202h4v4h-4zM262,208h4v4h-4zM288,204h4v4h-4zM310,198h4v4h-4zM358,206h4v4h-4z" />
+    <!-- Línea de teleférico -->
+    <path
+        android:pathData="M0,70 C90,96 180,58 270,82 C320,94 360,72 400,80"
+        android:strokeAlpha="0.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.6" />
+    <!-- Cabina -->
+    <path
+        android:pathData="M116,70 L116,84"
+        android:strokeAlpha="0.85"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M102,84h28c2.2,0 4,1.8 4,4v16c0,2.2 -1.8,4 -4,4h-28c-2.2,0 -4,-1.8 -4,-4V88c0,-2.2 1.8,-4 4,-4z" />
+    <path
+        android:fillColor="#14314A"
+        android:pathData="M103,90h8v9h-8zM115,90h8v9h-8z" />
+    <path
+        android:fillColor="#19B8A6"
+        android:pathData="M98,104h36v2h-36z" />
+    <!-- Mirador -->
+    <path
+        android:pathData="M0,224h400"
+        android:strokeAlpha="0.5"
+        android:strokeColor="#151226"
+        android:strokeWidth="4" />
+    <path
+        android:pathData="M36,224v-14M136,224v-14M236,224v-14M336,224v-14"
+        android:strokeAlpha="0.5"
+        android:strokeColor="#151226"
+        android:strokeWidth="3" />
+</vector>

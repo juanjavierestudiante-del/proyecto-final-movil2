@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.atajo.app-mergeDebugResources-47:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/home/javier/.gradle/caches/9.4.1/transforms/c7aa05d55e9ad1b09efb3601f53d1b1e/transformed/appcompat-1.7.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}

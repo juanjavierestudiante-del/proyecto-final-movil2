@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sol -->
+    <path
+        android:fillColor="#F6C453"
+        android:pathData="M76,28c4.42,0 8,3.58 8,8s-3.58,8 -8,8 -8,-3.58 -8,-8 3.58,-8 8,-8z" />
+    <!-- Cable -->
+    <path
+        android:pathData="M22,46 C40,52 68,40 86,46"
+        android:strokeAlpha="0.85"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+    <path
+        android:pathData="M54,46 L54,54"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4" />
+    <!-- Cabina -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,54h28c2.2,0 4,1.8 4,4v16c0,2.2 -1.8,4 -4,4H40c-2.2,0 -4,-1.8 -4,-4V58c0,-2.2 1.8,-4 4,-4z" />
+    <path
+        android:fillColor="#19B8A6"
+        android:pathData="M41,60h9v10h-9zM58,60h9v10h-9z" />
+    <path
+        android:fillColor="#14314A"
+        android:pathData="M36,74h36v3H36z" />
+    <!-- Cerro -->
+    <path
+        android:fillColor="#19B8A6"
+        android:fillAlpha="0.55"
+        android:pathData="M26,84 L40,70 L52,80 L66,66 L82,84 Z" />
+</vector>

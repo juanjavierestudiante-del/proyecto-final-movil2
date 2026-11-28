@@ -1,0 +1,258 @@
+[
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_bg_pill_translucent.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/bg_pill_translucent.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_plus.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_plus.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/color_bottom_nav_tint.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/color/bottom_nav_tint.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_marker_destination.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_marker_destination.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_bg_hero_gradient.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/bg_hero_gradient.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_traffic.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_traffic.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_home.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/layout_item_plaza_chip.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/item_plaza_chip.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_route.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_route.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_explore.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_explore.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_map.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_map.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_marker_transfer.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_marker_transfer.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_recenter.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_recenter.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/layout_fragment_tourism.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/fragment_tourism.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/layout_chip_highlight.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/chip_highlight.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_bg_sheet_top_rounded.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/bg_sheet_top_rounded.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_bg_hero_scrim.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/bg_hero_scrim.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_chevron_right.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_walk.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_walk.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/menu_bottom_nav_menu.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_search.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/raw_keep.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/raw/keep.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_bg_badge_light.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/bg_badge_light.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_bg_header_deep.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/bg_header_deep.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_marker_origin.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_marker_origin.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_marker_place_selected.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_marker_place_selected.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_marker_stop.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_marker_stop.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_swap.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_swap.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/layout_item_place.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/item_place.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_minus.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_minus.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/layout_fragment_route.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/fragment_route.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/layout_fragment_home.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_scene_patrimonio.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/scene_patrimonio.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/layout_fragment_place_detail.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/fragment_place_detail.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_marker_place.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_marker_place.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_arrow_back.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_bg_pill_map.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/bg_pill_map.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_marker_station.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_marker_station.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/layout_item_place_featured.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/item_place_featured.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/layout_activity_main.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ill_hero_city.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ill_hero_city.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_bg_circle_translucent.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/bg_circle_translucent.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_scene_naturaleza.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/scene_naturaleza.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_scene_mirador.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/scene_mirador.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_close.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_bg_circle_white.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/bg_circle_white.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_teleferico.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_teleferico.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/layout_dialog_routes.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/dialog_routes.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_bg_circle_teal.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/bg_circle_teal.xml"
+    },
+    {
+        "merged": "com.atajo.app-debug-49:/drawable_ic_marker_gps.xml.flat",
+        "source": "com.atajo.app-main-51:/drawable/ic_marker_gps.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/layout_item_route_step.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/layout/item_route_step.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_bg_circle_coral.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/bg_circle_coral.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_scene_plaza.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/scene_plaza.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_place.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_place.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/mipmap-anydpi_ic_launcher.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/mipmap-anydpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/mipmap-anydpi_ic_launcher_round.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/mipmap-anydpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_scene_comida.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/scene_comida.xml"
+    },
+    {
+        "merged": "com.atajo.app-debug-49:/layout_fragment_route.xml.flat",
+        "source": "com.atajo.app-main-51:/layout/fragment_route.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_map_preview.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/map_preview.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_ic_bus.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/ic_bus.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_scene_gastronomia.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/scene_gastronomia.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_scene_teleferico.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/scene_teleferico.xml"
+    },
+    {
+        "merged": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-debug-49:/drawable_scene_museo.xml.flat",
+        "source": "/home/javier/.gradle/daemon/9.4.1/com.atajo.app-main-51:/drawable/scene_museo.xml"
+    }
+]

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="240dp"
+    android:viewportWidth="400"
+    tools:ignore="VectorRaster"
+    android:viewportHeight="240">
+    <path android:pathData="M0,0h400v240h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="400"
+                android:endY="240"
+                android:type="linear">
+                <item android:color="#F6E7CE" android:offset="0" />
+                <item android:color="#E9CDA6" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Mantel andino -->
+    <path
+        android:fillColor="#C25B45"
+        android:pathData="M0,176h400v64H0z" />
+    <path
+        android:fillColor="#F6C453"
+        android:pathData="M0,184h400v6H0zM0,206h400v6H0zM0,228h400v6H0z" />
+    <path
+        android:fillColor="#19B8A6"
+        android:pathData="M52,192h16v10H52zM116,192h16v10h-16zM180,192h16v10h-16zM244,192h16v10h-16zM308,192h16v10h-16zM24,214h16v10H24zM88,214h16v10H88zM152,214h16v10h-16zM216,214h16v10h-16zM280,214h16v10h-16zM344,214h16v10h-16z" />
+    <!-- Plato -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M200,52c66.27,0 120,53.73 120,120s-53.73,120 -120,120S80,238.27 80,172 133.73,52 200,52z" />
+    <path
+        android:fillColor="#F3F6F8"
+        android:pathData="M200,66c58.54,0 106,47.46 106,106s-47.46,106 -106,106S94,230.54 94,172 141.46,66 200,66z" />
+    <path
+        android:fillColor="#E9D6B8"
+        android:pathData="M200,84c48.6,0 88,39.4 88,88s-39.4,88 -88,88 -88,-39.4 -88,-88 39.4,-88 88,-88z" />
+    <!-- Salteñas -->
+    <path
+        android:fillColor="#E8A33F"
+        android:pathData="M146,176c0,-26 20,-46 46,-46s46,20 46,46c0,10 -8,18 -18,18h-56c-10,0 -18,-8 -18,-18z" />
+    <path
+        android:fillColor="#F2BC63"
+        android:pathData="M154,176c0,-21 17,-38 38,-38s38,17 38,38c0,6 -5,10 -10,10h-56c-5,0 -10,-4 -10,-10z" />
+    <path
+        android:fillColor="#C97C2B"
+        android:pathData="M170,150c5,-4 12,-4 17,0M186,142c5,-4 12,-4 17,0M200,152c5,-4 12,-4 17,0"
+        android:strokeAlpha="0.6"
+        android:strokeColor="#C97C2B"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+    <!-- Segunda salteña -->
+    <path
+        android:fillColor="#E8A33F"
+        android:pathData="M238,196c0,-22 17,-40 39,-40s39,18 39,40c0,9 -7,16 -16,16h-46c-9,0 -16,-7 -16,-16z" />
+    <path
+        android:fillColor="#F2BC63"
+        android:pathData="M245,196c0,-18 14,-33 32,-33s32,15 32,33c0,5 -4,9 -9,9h-46c-5,0 -9,-4 -9,-9z" />
+    <!-- Api morado -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M104,132c26.51,0 48,21.49 48,48s-21.49,48 -48,48 -48,-21.49 -48,-48 21.49,-48 48,-48z" />
+    <path
+        android:fillColor="#6B3F72"
+        android:pathData="M104,146c18.78,0 34,15.22 34,34s-15.22,34 -34,34 -34,-15.22 -34,-34 15.22,-34 34,-34z" />
+    <path
+        android:fillColor="#9A6AA0"
+        android:fillAlpha="0.7"
+        android:pathData="M104,154c14.36,0 26,11.64 26,26s-11.64,26 -26,26 -26,-11.64 -26,-26 11.64,-26 26,-26z" />
+    <!-- Asa -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M150,172c10,0 18,8 18,18s-8,18 -18,18 -18,-8 -18,-18 8,-18 18,-18z" />
+    <path
+        android:fillColor="#6B3F72"
+        android:pathData="M150,180c6,0 10,4 10,10s-4,10 -10,10 -10,-4 -10,-10 4,-10 10,-10z" />
+    <!-- Limón -->
+    <path
+        android:fillColor="#9EC45C"
+        android:pathData="M288,84c14.36,0 26,11.64 26,26s-11.64,26 -26,26 -26,-11.64 -26,-26 11.64,-26 26,-26z" />
+    <path
+        android:fillColor="#E9F3C9"
+        android:pathData="M288,94c8.84,0 16,7.16 16,16s-7.16,16 -16,16 -16,-7.16 -16,-16 7.16,-16 16,-16z" />
+</vector>

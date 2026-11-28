@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="240dp"
+    android:viewportWidth="400"
+    tools:ignore="VectorRaster"
+    android:viewportHeight="240">
+    <path android:pathData="M0,0h400v240h-400z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="0"
+                android:startY="0"
+                android:endX="0"
+                android:endY="240"
+                android:type="linear">
+                <item android:color="#BFE0EA" android:offset="0" />
+                <item android:color="#F6E9D2" android:offset="1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Nubes -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5"
+        android:pathData="M44,50c0,-6 5,-11 11,-11 1.4,0 2.8,0.3 4,0.9C60,36 64,34 68,34c5,0 9,3 10,8 4,0 8,3 8,8z" />
+    <!-- Catedral -->
+    <path
+        android:fillColor="#F0DDBE"
+        android:pathData="M96,100h92v124H96z" />
+    <path
+        android:fillColor="#E3CBA4"
+        android:pathData="M88,100h108v12H88z" />
+    <path
+        android:fillColor="#A85B45"
+        android:pathData="M96,100 L142,66 L188,100 Z" />
+    <path
+        android:fillColor="#4A3428"
+        android:pathData="M128,156c7.73,0 14,6.27 14,14v54h-28v-54c0,-7.73 6.27,-14 14,-14z" />
+    <path
+        android:fillColor="#F6C453"
+        android:pathData="M142,196c0,-8 5,-14 12,-14v32h-12z" />
+    <path
+        android:fillColor="#7FA9C4"
+        android:pathData="M142,116c7.18,0 13,5.82 13,13s-5.82,13 -13,13 -13,-5.82 -13,-13 5.82,-13 13,-13z" />
+    <!-- Palacio de Gobierno -->
+    <path
+        android:fillColor="#EAD5B2"
+        android:pathData="M220,128h148v96H220z" />
+    <path
+        android:fillColor="#D8B688"
+        android:pathData="M212,128h164v10H212z" />
+    <path
+        android:fillColor="#A85B45"
+        android:pathData="M220,128 L294,88 L368,128 Z" />
+    <!-- Reloj -->
+    <path
+        android:fillColor="#EAD5B2"
+        android:pathData="M272,82h44v46h-44z" />
+    <path
+        android:fillColor="#A85B45"
+        android:pathData="M268,82 L294,58 L320,82 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M294,92c7.73,0 14,6.27 14,14s-6.27,14 -14,14 -14,-6.27 -14,-14 6.27,-14 14,-14z" />
+    <path
+        android:fillColor="#14314A"
+        android:pathData="M293,98h2v9h-2zM294,106h7v2h-7z" />
+    <!-- Ventanas del palacio -->
+    <path
+        android:fillColor="#6B4A38"
+        android:pathData="M236,156h18v26h-18zM264,156h18v26h-18zM306,156h18v26h-18zM334,156h18v26h-18z" />
+    <path
+        android:fillColor="#6B4A38"
+        android:pathData="M236,196h18v28h-18zM264,196h18v28h-18zM306,196h18v28h-18zM334,196h18v28h-18z" />
+    <!-- Plaza -->
+    <path
+        android:fillColor="#DCC9A8"
+        android:pathData="M0,224h400v16h-400z" />
+    <path
+        android:pathData="M0,236 L400,210M0,220 L400,196"
+        android:strokeAlpha="0.3"
+        android:strokeColor="#B89E7A"
+        android:strokeWidth="2" />
+    <!-- Árboles y faroles -->
+    <path
+        android:fillColor="#6F9B62"
+        android:pathData="M38,240v-34h6v34zM20,208c0,-11 8,-20 19,-20s19,9 19,20zM356,240v-30h6v30zM342,212c0,-9 7,-16 16,-16s16,7 16,16z" />
+    <path
+        android:fillColor="#14314A"
+        android:pathData="M196,240v-38h4v38zM190,204h16v4h-16zM192,198h12v8h-12z" />
+</vector>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.atajo.app.routing.MultimodalRouterTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-11-28T00:30:02.778Z" hostname="javier-HP-ENVY-14-Notebook-PC" time="0.101">
+  <properties/>
+  <testcase name="testFareTypeChangesCost" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.004"/>
+  <testcase name="testRouteWithTransfer" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.002"/>
+  <testcase name="testWalkBetweenSameLineIsNewBoarding" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.001"/>
+  <testcase name="testDestinationUnreachable" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.001"/>
+  <testcase name="testCheapestPrefersComparableRoute" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.002"/>
+  <testcase name="testCheapestWithTwoNonComparableRoutesUsesDuration" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.001"/>
+  <testcase name="testSameLineConsecutiveSegmentsChargeOnce" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.003"/>
+  <testcase name="testWalkIsFreeAndComparable" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.001"/>
+  <testcase name="testInitialAndFinalWalkConnection" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.001"/>
+  <testcase name="testTelefericoWalkBetweenStationsIsEstimated" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.003"/>
+  <testcase name="testInvalidConnectionsIgnored" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.001"/>
+  <testcase name="testDifferentOptimizationCriteria" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.003"/>
+  <testcase name="testProductionTransitGraphRouting" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.037"/>
+  <testcase name="testTransitGraphParser" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.0"/>
+  <testcase name="testRoutePlannerWithRealCoordinates" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.021"/>
+  <testcase name="testOriginEqualsDestination" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.001"/>
+  <testcase name="testCheapestDoesNotUseNullAmountAsZero" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.0"/>
+  <testcase name="testGraphWithCyclesDoesNotLoopInfinitely" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.004"/>
+  <testcase name="testDirectRoute" classname="com.atajo.app.routing.MultimodalRouterTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

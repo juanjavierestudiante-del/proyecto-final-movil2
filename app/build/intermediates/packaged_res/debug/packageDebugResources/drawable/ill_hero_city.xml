@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:width="360dp"
+    android:height="180dp"
+    android:viewportWidth="360"
+    tools:ignore="VectorRaster"
+    android:viewportHeight="180">
+    <!-- Sol -->
+    <path
+        android:fillColor="#F6C453"
+        android:fillAlpha="0.9"
+        android:pathData="M298,20c13.25,0 24,10.75 24,24s-10.75,24 -24,24 -24,-10.75 -24,-24 10.75,-24 24,-24z" />
+    <!-- Montaña lejana -->
+    <path
+        android:fillColor="#2E6684"
+        android:fillAlpha="0.55"
+        android:pathData="M0,150 L60,86 L104,118 L150,74 L210,128 L262,96 L320,136 L360,112 L360,180 L0,180 Z" />
+    <!-- Montaña cercana -->
+    <path
+        android:fillColor="#0A1726"
+        android:pathData="M0,180 L0,148 L48,120 L92,150 L148,112 L206,158 L258,126 L312,160 L360,132 L360,180 Z" />
+    <!-- Ciudad -->
+    <path
+        android:fillColor="#07111D"
+        android:pathData="M0,180 L0,158 L18,158 L18,148 L34,148 L34,166 L52,166 L52,152 L68,152 L68,170 L86,170 L86,144 L104,144 L104,168 L122,168 L122,156 L140,156 L140,174 L160,174 L160,150 L178,150 L178,168 L198,168 L198,158 L216,158 L216,146 L236,146 L236,170 L256,170 L256,154 L274,154 L274,166 L294,166 L294,148 L312,148 L312,172 L332,172 L332,160 L348,160 L348,180 Z" />
+    <!-- Ventanas encendidas -->
+    <path
+        android:fillColor="#F6C453"
+        android:pathData="M24,154h4v3h-4zM58,160h4v3h-4zM92,152h4v3h-4zM128,162h4v3h-4zM186,158h4v3h-4zM222,154h4v3h-4zM300,156h4v3h-4z" />
+    <!-- Cable -->
+    <path
+        android:pathData="M0,62 C80,88 150,54 230,70 C290,82 322,60 360,68"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.35"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M181,62 L181,76"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeAlpha="0.8" />
+    <!-- Cabina -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M167,76h28c2.2,0 4,1.8 4,4v16c0,2.2 -1.8,4 -4,4h-28c-2.2,0 -4,-1.8 -4,-4v-16c0,-2.2 1.8,-4 4,-4z" />
+    <path
+        android:fillColor="#14314A"
+        android:pathData="M168,82h8v9h-8zM180,82h8v9h-8z" />
+    <path
+        android:fillColor="#19B8A6"
+        android:pathData="M163,96h36v2h-36z" />
+</vector>

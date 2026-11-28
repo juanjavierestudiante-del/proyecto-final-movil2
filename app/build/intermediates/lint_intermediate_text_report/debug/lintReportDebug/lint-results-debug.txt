@@ -1,0 +1,340 @@
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:441: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+        return String.format("Bs %,.2f", cost);
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1197: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+                meta += String.format(" · Bs %,.2f", seg.getCost());
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "DefaultLocale":
+   Calling String#toLowerCase() or #toUpperCase() without specifying an
+   explicit locale is a common source of bugs. The reason for that is that
+   those methods will use the current locale on the user's device, and even
+   though the code appears to work correctly when you are developing the app,
+   it will fail in some locales. For example, in the Turkish locale, the
+   uppercase replacement for i is not I.
+
+   If you want the methods to just perform ASCII replacement, for example to
+   convert an enum name, call String#toUpperCase(Locale.ROOT) instead. If you
+   really want to use the current locale, call
+   String#toUpperCase(Locale.getDefault()) instead.
+
+   https://developer.android.com/reference/java/util/Locale.html#default_locale
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/build.gradle.kts:12: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
+        targetSdk = 36
+        ~~~~~~~~~~~~~~
+
+   Explanation for issues of type "OldTargetApi":
+   When your application or sdk runs on a version of Android that is more
+   recent than your targetSdk specifies that it has been tested with, various
+   compatibility modes kick in. This ensures that your application continues
+   to work, but it may look out of place. For example, if the targetSdk is
+   less than 14, your app may get an option button in the UI.
+
+   To fix this issue, set the targetSdk to the highest available value. Then
+   test your app to make sure everything works correctly. You may want to
+   consult the compatibility notes to see what changes apply to each version
+   you are adding support for:
+   https://developer.android.com/reference/android/os/Build.VERSION_CODES.html
+   as well as follow this guide:
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.
+   html
+
+   https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/gradle/wrapper/gradle-wrapper.properties:4: Warning: A newer version of Gradle than 9.4.1 is available: 9.9.2 [AndroidGradlePluginVersion]
+distributionUrl=https\://services.gradle.org/distributions/gradle-9.4.1-bin.zip
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml:2: Warning: A newer version of com.android.application than 9.2.1 is available: 9.5.3 [AndroidGradlePluginVersion]
+agp = "9.2.1"
+      ~~~~~~~
+
+   Explanation for issues of type "AndroidGradlePluginVersion":
+   This detector looks for usage of the Android Gradle Plugin where the
+   version you are using is not the current stable release. Using older
+   versions is fine, and there are cases where you deliberately want to stick
+   with an older version. However, you may simply not be aware that a more
+   recent version is available, and that is what this lint check helps find.
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/build.gradle.kts:7: Warning: A newer version of compileSdk than 36 is available: 37 [GradleDependency]
+    compileSdk = 36
+    ~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml:5: Warning: A newer version of androidx.appcompat:appcompat than 1.7.1 is available: 1.8.0 [GradleDependency]
+appcompat = "1.7.1"
+            ~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml:7: Warning: A newer version of androidx.constraintlayout:constraintlayout than 2.2.1 is available: 2.2.2 [GradleDependency]
+constraintlayout = "2.2.1"
+                   ~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml:9: Warning: A newer version of androidx.navigation:navigation-fragment than 2.8.9 is available: 2.10.2 [GradleDependency]
+navigation = "2.8.9"
+             ~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml:9: Warning: A newer version of androidx.navigation:navigation-ui than 2.8.9 is available: 2.10.2 [GradleDependency]
+navigation = "2.8.9"
+             ~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/gradle/libs.versions.toml:4: Warning: A newer version of org.json:json than 20240303 is available: 20260814 [NewerVersionAvailable]
+json = "20240303"
+       ~~~~~~~~~~
+
+   Explanation for issues of type "NewerVersionAvailable":
+   This detector checks with a central repository to see if there are newer
+   versions available for the dependencies used by this project. This is
+   similar to the GradleDependency check, which checks for newer versions
+   available in the Android SDK tools and libraries, but this works with any
+   MavenCentral dependency, and connects to the library every time, which
+   makes it more flexible but also much slower.
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:44: Warning: Formatting %d followed by words ("transbordos"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="route_cost_transfers_format">Bs %1$,.2f · %2$d transbordos</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "PluralsCandidate":
+   This lint check looks for potential errors in internationalization where
+   you have translated a message which involves a quantity and it looks like
+   other parts of the string may need grammatical changes.
+
+   For example, rather than something like this:
+     <string name="try_again">Try again in %d seconds.</string>
+   you should be using a plural:
+      <plurals name="try_again">
+           <item quantity="one">Try again in %d second</item>
+           <item quantity="other">Try again in %d seconds</item>
+       </plurals>
+   This will ensure that in other languages the right set of translations are
+   provided for the different quantity classes.
+
+   (This check depends on some heuristics, so it may not accurately determine
+   whether a string really should be a quantity. You can use tools:ignore to
+   filter out false positives.
+
+   https://developer.android.com/guide/topics/resources/string-resource.html#Plurals
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/tourism/PlaceAdapter.java:41: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NotifyDataSetChanged":
+   The RecyclerView adapter's onNotifyDataSetChanged method does not specify
+   what about the data set has changed, forcing any observers to assume that
+   all existing items and structure may no longer be valid. `LayoutManager`s
+   will be forced to fully rebind and relayout all visible views.
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:313: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+                    <LinearLayout
+                     ~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_tourism.xml:151: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+                    <LinearLayout
+                     ~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/item_route_step.xml:2: Warning: Set android:baselineAligned="false" on this element for better performance [DisableBaselineAlignment]
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+ ~~~~~~~~~~~~
+
+   Explanation for issues of type "DisableBaselineAlignment":
+   When a LinearLayout is used to distribute the space proportionally between
+   nested layouts, the baseline alignment property should be turned off to
+   make the layout computation faster.
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/activity_main.xml:7: Warning: Possible overdraw: Root element paints background @color/brand_deep with a theme that also paints a background (inferred theme is @style/Theme.Atajo) [Overdraw]
+    android:background="@color/brand_deep"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_place_detail.xml:6: Warning: Possible overdraw: Root element paints background @color/surface_bg with a theme that also paints a background (inferred theme is @style/Theme.Atajo) [Overdraw]
+    android:background="@color/surface_bg"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/colors.xml:30: Warning: The resource R.color.blue_container appears to be unused [UnusedResources]
+    <color name="blue_container">#DBEAFE</color>
+           ~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/dialog_routes.xml:2: Warning: The resource R.layout.dialog_routes appears to be unused [UnusedResources]
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+^
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/drawable/map_preview.xml:2: Warning: The resource R.drawable.map_preview appears to be unused [UnusedResources]
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+^
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:51: Warning: The resource R.string.route_calculating appears to be unused [UnusedResources]
+    <string name="route_calculating">Calculando mejores rutas…</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:81: Warning: The resource R.string.fare_note_card_teleferico appears to be unused [UnusedResources]
+    <string name="fare_note_card_teleferico">El teleférico estudiantil requiere Tarjeta Estudiantil.</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:82: Warning: The resource R.string.fare_note_card_puma appears to be unused [UnusedResources]
+    <string name="fare_note_card_puma">PumaKatari universitario requiere Tarjeta Inteligente.</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:91: Warning: The resource R.string.route_demo_time_1 appears to be unused [UnusedResources]
+    <string name="route_demo_time_1">28 min</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:92: Warning: The resource R.string.route_demo_time_2 appears to be unused [UnusedResources]
+    <string name="route_demo_time_2">34 min</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:93: Warning: The resource R.string.route_demo_time_3 appears to be unused [UnusedResources]
+    <string name="route_demo_time_3">31 min</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:94: Warning: The resource R.string.route_demo_detail_1 appears to be unused [UnusedResources]
+    <string name="route_demo_detail_1">Teleférico Línea Roja + caminata</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:95: Warning: The resource R.string.route_demo_detail_2 appears to be unused [UnusedResources]
+    <string name="route_demo_detail_2">Micro 212 + minibús 4</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:96: Warning: The resource R.string.route_demo_detail_3 appears to be unused [UnusedResources]
+    <string name="route_demo_detail_3">Teleférico Línea Celeste + caminata</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:97: Warning: The resource R.string.route_demo_cost_1 appears to be unused [UnusedResources]
+    <string name="route_demo_cost_1">Bs 3,50 · 1 transbordo</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:98: Warning: The resource R.string.route_demo_cost_2 appears to be unused [UnusedResources]
+    <string name="route_demo_cost_2">Bs 2,00 · 2 transbordos</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:99: Warning: The resource R.string.route_demo_cost_3 appears to be unused [UnusedResources]
+    <string name="route_demo_cost_3">Bs 3,00 · sin transbordos</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:100: Warning: The resource R.string.route_demo_close appears to be unused [UnusedResources]
+    <string name="route_demo_close">Entendido</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests=true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests=true.
+
+   Available options:
+
+   **skip-libraries** (default is true):
+   Whether the unused resource check should skip reporting unused resources in libraries.
+
+   Many libraries will declare resources that are part of the library surface; other modules depending on the library will also reference the resources. To avoid reporting all these resources as unused (in the context of a library), the unused resource check normally skips reporting unused resources in libraries. Instead, run the unused resource check on the consuming app module (along with `checkDependencies=true`).
+
+   However, there are cases where you want to check that all the resources declared in a library are used; in that case, you can disable the skip option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UnusedResources">
+           <option name="skip-libraries" value="true" />
+       </issue>
+   </lint>
+   ```
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:308: Warning: This LinearLayout layout or its FrameLayout parent is unnecessary [UselessParent]
+                <LinearLayout
+                 ~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_tourism.xml:146: Warning: This LinearLayout layout or its FrameLayout parent is unnecessary [UselessParent]
+                <LinearLayout
+                 ~~~~~~~~~~~~
+
+   Explanation for issues of type "UselessParent":
+   A layout with children that has no siblings, is not a scrollview or a root
+   layout, and does not have a background, can be removed and have its
+   children moved directly into the parent for a flatter and more efficient
+   layout hierarchy.
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:794: Warning: fragment_route.xml has more than 80 views, bad for performance [TooManyViews]
+                <com.google.android.material.card.MaterialCardView
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "TooManyViews":
+   Using too many views in a single layout is bad for performance. Consider
+   using compound drawables or other tricks for reducing the number of views
+   in this layout.
+
+   The maximum view count defaults to 80 but can be configured with the
+   environment variable ANDROID_LINT_MAX_VIEW_COUNT.
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:696: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+                            android:textSize="10sp"
+                            ~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:724: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+                            android:textSize="10sp"
+                            ~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:760: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+                            android:textSize="10sp"
+                            ~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:788: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+                            android:textSize="10sp"
+                            ~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:824: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+                            android:textSize="10sp"
+                            ~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:852: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+                            android:textSize="10sp"
+                            ~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/item_plaza_chip.xml:40: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+            android:textSize="10sp" />
+            ~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SmallSp":
+   Avoid using sizes smaller than 11sp.
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/maps/MapEngine.java:84: Warning: Custom view `MapView` has setOnTouchListener called on it but does not override performClick [ClickableViewAccessibility]
+        mapView.setOnTouchListener((view, event) -> {
+        ^
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/maps/MapEngine.java:84: Warning: onTouch lambda should call View#performClick when a click is detected [ClickableViewAccessibility]
+        mapView.setOnTouchListener((view, event) -> {
+                                   ^
+
+   Explanation for issues of type "ClickableViewAccessibility":
+   If a View that overrides onTouchEvent or uses an OnTouchListener does not
+   also implement performClick and call it when clicks are detected, the View
+   may not handle accessibility actions properly. Logic handling the click
+   actions should ideally be placed in View#performClick as some accessibility
+   services invoke performClick when a click action should occur.
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1098: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                title + " · " + route.getTotalDurationMinutes() + " min");
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1098: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                title + " · " + route.getTotalDurationMinutes() + " min");
+                                                                  ~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1113: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        binding.tvSelectedAltSummary.setText(distanceFormatted + " · " + costFormatted);
+                                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+0 errors, 49 warnings

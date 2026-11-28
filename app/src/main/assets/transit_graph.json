@@ -1,0 +1,1900 @@
+{
+  "description": "Red multimodal demostrativa de La Paz. Los nodos de la Fase 05 (UMSA y plazas) y los principales hitos usan coordenadas verificadas en OpenStreetMap; algunos nodos auxiliares de fases anteriores conservan coordenadas demostrativas (campo source = demo). Las caminatas usan geometría peatonal real obtenida de Valhalla FOSSGIS (OSM). Las líneas de transporte son datos demostrativos: su trazado es una aproximación sobre la vía y no representa un recorrido oficial.",
+  "sources": {
+    "coordinates": "OpenStreetMap (ODbL), via Nominatim y Overpass API",
+    "walkGeometry": "Valhalla FOSSGIS, perfil pedestrian (valhalla1.openstreetmap.de)",
+    "transitGeometry": "Aproximacion sobre la red vial OSM (perfil auto); no es recorrido oficial"
+  },
+  "nodes": [
+    {
+      "id": "plaza-murillo",
+      "name": "Plaza Murillo",
+      "latitude": -16.495706,
+      "longitude": -68.133557,
+      "source": "OSM way 44400538"
+    },
+    {
+      "id": "san-francisco",
+      "name": "Plaza San Francisco",
+      "latitude": -16.496095,
+      "longitude": -68.137189,
+      "source": "OSM way 918019381"
+    },
+    {
+      "id": "mercado-lanza",
+      "name": "Mercado Lanza",
+      "latitude": -16.494701,
+      "longitude": -68.137462,
+      "source": "OSM way 194362248"
+    },
+    {
+      "id": "musef",
+      "name": "MUSEF",
+      "latitude": -16.4958,
+      "longitude": -68.1365,
+      "source": "demo"
+    },
+    {
+      "id": "killi-killi",
+      "name": "Mirador Killi Killi",
+      "latitude": -16.4951,
+      "longitude": -68.12741,
+      "source": "OSM node 2049672036"
+    },
+    {
+      "id": "el-prado",
+      "name": "El Prado (Av. 16 de Julio)",
+      "latitude": -16.50213,
+      "longitude": -68.132554,
+      "source": "OSM way 9917626"
+    },
+    {
+      "id": "mercado-rodriguez",
+      "name": "Mercado Rodríguez (San Pedro)",
+      "latitude": -16.503,
+      "longitude": -68.134,
+      "source": "demo"
+    },
+    {
+      "id": "sopocachi-plaza-abaroa",
+      "name": "Sopocachi (Plaza Abaroa)",
+      "latitude": -16.510617,
+      "longitude": -68.126724,
+      "source": "OSM square"
+    },
+    {
+      "id": "terminal-buses",
+      "name": "Terminal de Buses La Paz",
+      "latitude": -16.4912,
+      "longitude": -68.1415,
+      "source": "demo"
+    },
+    {
+      "id": "cementerio-general",
+      "name": "Cementerio General",
+      "latitude": -16.496653,
+      "longitude": -68.151331,
+      "source": "OSM way 45029986"
+    },
+    {
+      "id": "tel-estacion-central",
+      "name": "Estación Central Teleférico (Línea Roja)",
+      "latitude": -16.495,
+      "longitude": -68.139,
+      "source": "demo"
+    },
+    {
+      "id": "tel-cementerio",
+      "name": "Estación Cementerio (Línea Roja)",
+      "latitude": -16.4942,
+      "longitude": -68.1482,
+      "source": "demo"
+    },
+    {
+      "id": "tel-prado",
+      "name": "Estación El Prado / Camacho (Línea Celeste)",
+      "latitude": -16.501,
+      "longitude": -68.132,
+      "source": "demo"
+    },
+    {
+      "id": "tel-sopocachi",
+      "name": "Estación Sopocachi (Línea Amarilla)",
+      "latitude": -16.5105,
+      "longitude": -68.1265,
+      "source": "demo"
+    },
+    {
+      "id": "umsa-informatica",
+      "name": "Carrera de Informática UMSA",
+      "latitude": -16.503833,
+      "longitude": -68.129468,
+      "source": "OSM node 2112792907"
+    },
+    {
+      "id": "plaza-umsa",
+      "name": "Plaza UMSA (Plaza Bicentenario)",
+      "latitude": -16.50489,
+      "longitude": -68.130265,
+      "source": "OSM way 524674373"
+    },
+    {
+      "id": "plaza-estudiante",
+      "name": "Plaza del Estudiante (Franz Tamayo)",
+      "latitude": -16.504201,
+      "longitude": -68.131152,
+      "source": "OSM way 225586036"
+    },
+    {
+      "id": "plaza-venezuela",
+      "name": "Plaza Venezuela",
+      "latitude": -16.500631,
+      "longitude": -68.133664,
+      "source": "OSM way 883672885 (Plazuela Venezuela)"
+    },
+    {
+      "id": "plaza-sucre",
+      "name": "Plaza Sucre (San Pedro)",
+      "latitude": -16.502465,
+      "longitude": -68.135239,
+      "source": "OSM way 29323235"
+    },
+    {
+      "id": "plaza-riosinho",
+      "name": "Plaza Riosinho",
+      "latitude": -16.491443,
+      "longitude": -68.135604,
+      "source": "OSM way 452301461"
+    },
+    {
+      "id": "plaza-espana",
+      "name": "Plaza España",
+      "latitude": -16.514346,
+      "longitude": -68.128409,
+      "source": "OSM way 37782403"
+    },
+    {
+      "id": "plaza-bolivia",
+      "name": "Plaza Bolivia",
+      "latitude": -16.506928,
+      "longitude": -68.126657,
+      "source": "OSM way 54893991"
+    }
+  ],
+  "edges": [
+    {
+      "id": "w_umsa_plazaumsa",
+      "from": "umsa-informatica",
+      "to": "plaza-umsa",
+      "type": "WALK",
+      "line": "Acceso Plaza Bicentenario",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 288,
+      "duration": 4,
+      "path": [
+        {
+          "latitude": -16.503833,
+          "longitude": -68.129468
+        },
+        {
+          "latitude": -16.503973,
+          "longitude": -68.129405
+        },
+        {
+          "latitude": -16.504052,
+          "longitude": -68.129258
+        },
+        {
+          "latitude": -16.504611,
+          "longitude": -68.129752
+        },
+        {
+          "latitude": -16.505194,
+          "longitude": -68.129577
+        },
+        {
+          "latitude": -16.505299,
+          "longitude": -68.129796
+        },
+        {
+          "latitude": -16.504879,
+          "longitude": -68.130255
+        },
+        {
+          "latitude": -16.50489,
+          "longitude": -68.130265
+        }
+      ]
+    },
+    {
+      "id": "w_umsa_estudiante",
+      "from": "umsa-informatica",
+      "to": "plaza-estudiante",
+      "type": "WALK",
+      "line": "Caminata Av. Villazón",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 447,
+      "duration": 6,
+      "path": [
+        {
+          "latitude": -16.503833,
+          "longitude": -68.129468
+        },
+        {
+          "latitude": -16.503973,
+          "longitude": -68.129405
+        },
+        {
+          "latitude": -16.504052,
+          "longitude": -68.129258
+        },
+        {
+          "latitude": -16.504611,
+          "longitude": -68.129752
+        },
+        {
+          "latitude": -16.505194,
+          "longitude": -68.129577
+        },
+        {
+          "latitude": -16.505399,
+          "longitude": -68.130015
+        },
+        {
+          "latitude": -16.504465,
+          "longitude": -68.131019
+        },
+        {
+          "latitude": -16.504394,
+          "longitude": -68.130947
+        },
+        {
+          "latitude": -16.50418,
+          "longitude": -68.131161
+        },
+        {
+          "latitude": -16.504201,
+          "longitude": -68.131152
+        }
+      ]
+    },
+    {
+      "id": "w_estudiante_prado",
+      "from": "plaza-estudiante",
+      "to": "el-prado",
+      "type": "WALK",
+      "line": "Caminata Av. 16 de Julio",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 335,
+      "duration": 5,
+      "path": [
+        {
+          "latitude": -16.504201,
+          "longitude": -68.131152
+        },
+        {
+          "latitude": -16.50418,
+          "longitude": -68.131161
+        },
+        {
+          "latitude": -16.504118,
+          "longitude": -68.131249
+        },
+        {
+          "latitude": -16.50391,
+          "longitude": -68.131
+        },
+        {
+          "latitude": -16.503778,
+          "longitude": -68.131086
+        },
+        {
+          "latitude": -16.502272,
+          "longitude": -68.132221
+        },
+        {
+          "latitude": -16.502377,
+          "longitude": -68.132369
+        },
+        {
+          "latitude": -16.502125,
+          "longitude": -68.132546
+        },
+        {
+          "latitude": -16.50213,
+          "longitude": -68.132554
+        }
+      ]
+    },
+    {
+      "id": "w_prado_venezuela",
+      "from": "el-prado",
+      "to": "plaza-venezuela",
+      "type": "WALK",
+      "line": "Caminata Av. 16 de Julio",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 293,
+      "duration": 3,
+      "path": [
+        {
+          "latitude": -16.50213,
+          "longitude": -68.132554
+        },
+        {
+          "latitude": -16.502125,
+          "longitude": -68.132546
+        },
+        {
+          "latitude": -16.502336,
+          "longitude": -68.132315
+        },
+        {
+          "latitude": -16.501071,
+          "longitude": -68.133056
+        },
+        {
+          "latitude": -16.500606,
+          "longitude": -68.133642
+        },
+        {
+          "latitude": -16.500631,
+          "longitude": -68.133664
+        }
+      ]
+    },
+    {
+      "id": "w_venezuela_murillo",
+      "from": "plaza-venezuela",
+      "to": "plaza-murillo",
+      "type": "WALK",
+      "line": "Caminata centro histórico",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 713,
+      "duration": 11,
+      "path": [
+        {
+          "latitude": -16.500631,
+          "longitude": -68.133664
+        },
+        {
+          "latitude": -16.500606,
+          "longitude": -68.133642
+        },
+        {
+          "latitude": -16.500358,
+          "longitude": -68.133992
+        },
+        {
+          "latitude": -16.499534,
+          "longitude": -68.134536
+        },
+        {
+          "latitude": -16.498107,
+          "longitude": -68.133621
+        },
+        {
+          "latitude": -16.497636,
+          "longitude": -68.134314
+        },
+        {
+          "latitude": -16.495919,
+          "longitude": -68.133195
+        },
+        {
+          "latitude": -16.49562,
+          "longitude": -68.133496
+        },
+        {
+          "latitude": -16.495706,
+          "longitude": -68.133557
+        }
+      ]
+    },
+    {
+      "id": "w_sucre_prado",
+      "from": "plaza-sucre",
+      "to": "el-prado",
+      "type": "WALK",
+      "line": "Caminata San Pedro - El Prado",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 522,
+      "duration": 7,
+      "path": [
+        {
+          "latitude": -16.502465,
+          "longitude": -68.135239
+        },
+        {
+          "latitude": -16.502454,
+          "longitude": -68.135321
+        },
+        {
+          "latitude": -16.501897,
+          "longitude": -68.135103
+        },
+        {
+          "latitude": -16.50044,
+          "longitude": -68.134007
+        },
+        {
+          "latitude": -16.501114,
+          "longitude": -68.133271
+        },
+        {
+          "latitude": -16.502125,
+          "longitude": -68.132546
+        },
+        {
+          "latitude": -16.50213,
+          "longitude": -68.132554
+        }
+      ]
+    },
+    {
+      "id": "w_sucre_rodriguez",
+      "from": "plaza-sucre",
+      "to": "mercado-rodriguez",
+      "type": "WALK",
+      "line": "Caminata Plaza Sucre",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 237,
+      "duration": 3,
+      "path": [
+        {
+          "latitude": -16.502465,
+          "longitude": -68.135239
+        },
+        {
+          "latitude": -16.502454,
+          "longitude": -68.135321
+        },
+        {
+          "latitude": -16.502396,
+          "longitude": -68.13473
+        },
+        {
+          "latitude": -16.503182,
+          "longitude": -68.133851
+        },
+        {
+          "latitude": -16.503027,
+          "longitude": -68.13403
+        },
+        {
+          "latitude": -16.503,
+          "longitude": -68.134
+        }
+      ]
+    },
+    {
+      "id": "w_mur_riosinho",
+      "from": "plaza-murillo",
+      "to": "plaza-riosinho",
+      "type": "WALK",
+      "line": "Subida a Periférica",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 701,
+      "duration": 10,
+      "path": [
+        {
+          "latitude": -16.495706,
+          "longitude": -68.133557
+        },
+        {
+          "latitude": -16.49562,
+          "longitude": -68.133496
+        },
+        {
+          "latitude": -16.495535,
+          "longitude": -68.133809
+        },
+        {
+          "latitude": -16.495382,
+          "longitude": -68.133648
+        },
+        {
+          "latitude": -16.495194,
+          "longitude": -68.133648
+        },
+        {
+          "latitude": -16.49469,
+          "longitude": -68.134414
+        },
+        {
+          "latitude": -16.493334,
+          "longitude": -68.133475
+        },
+        {
+          "latitude": -16.49169,
+          "longitude": -68.135619
+        },
+        {
+          "latitude": -16.491542,
+          "longitude": -68.135478
+        },
+        {
+          "latitude": -16.491448,
+          "longitude": -68.135604
+        },
+        {
+          "latitude": -16.491443,
+          "longitude": -68.135604
+        }
+      ]
+    },
+    {
+      "id": "w_riosinho_killi",
+      "from": "plaza-riosinho",
+      "to": "killi-killi",
+      "type": "WALK",
+      "line": "Subida Villa Pabón",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 1265,
+      "duration": 17,
+      "path": [
+        {
+          "latitude": -16.491443,
+          "longitude": -68.135604
+        },
+        {
+          "latitude": -16.491448,
+          "longitude": -68.135604
+        },
+        {
+          "latitude": -16.491542,
+          "longitude": -68.135478
+        },
+        {
+          "latitude": -16.49169,
+          "longitude": -68.135619
+        },
+        {
+          "latitude": -16.492862,
+          "longitude": -68.134193
+        },
+        {
+          "latitude": -16.494206,
+          "longitude": -68.131994
+        },
+        {
+          "latitude": -16.493532,
+          "longitude": -68.131577
+        },
+        {
+          "latitude": -16.493927,
+          "longitude": -68.131396
+        },
+        {
+          "latitude": -16.49437,
+          "longitude": -68.129823
+        },
+        {
+          "latitude": -16.49375,
+          "longitude": -68.129581
+        },
+        {
+          "latitude": -16.494424,
+          "longitude": -68.128561
+        },
+        {
+          "latitude": -16.494603,
+          "longitude": -68.128488
+        },
+        {
+          "latitude": -16.494514,
+          "longitude": -68.12765
+        },
+        {
+          "latitude": -16.494383,
+          "longitude": -68.127494
+        },
+        {
+          "latitude": -16.495093,
+          "longitude": -68.127461
+        },
+        {
+          "latitude": -16.4951,
+          "longitude": -68.12741
+        }
+      ]
+    },
+    {
+      "id": "w_prado_abaroa",
+      "from": "el-prado",
+      "to": "sopocachi-plaza-abaroa",
+      "type": "WALK",
+      "line": "Caminata Av. 16 de Julio - Sopocachi",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 1251,
+      "duration": 15,
+      "path": [
+        {
+          "latitude": -16.50213,
+          "longitude": -68.132554
+        },
+        {
+          "latitude": -16.502125,
+          "longitude": -68.132546
+        },
+        {
+          "latitude": -16.50391,
+          "longitude": -68.13129
+        },
+        {
+          "latitude": -16.504123,
+          "longitude": -68.131538
+        },
+        {
+          "latitude": -16.50438,
+          "longitude": -68.13145
+        },
+        {
+          "latitude": -16.505278,
+          "longitude": -68.131802
+        },
+        {
+          "latitude": -16.509915,
+          "longitude": -68.126703
+        },
+        {
+          "latitude": -16.510511,
+          "longitude": -68.126763
+        },
+        {
+          "latitude": -16.510553,
+          "longitude": -68.126663
+        },
+        {
+          "latitude": -16.510617,
+          "longitude": -68.126724
+        }
+      ]
+    },
+    {
+      "id": "w_abaroa_espana",
+      "from": "sopocachi-plaza-abaroa",
+      "to": "plaza-espana",
+      "type": "WALK",
+      "line": "Caminata Sopocachi",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 665,
+      "duration": 10,
+      "path": [
+        {
+          "latitude": -16.510617,
+          "longitude": -68.126724
+        },
+        {
+          "latitude": -16.510553,
+          "longitude": -68.126663
+        },
+        {
+          "latitude": -16.510668,
+          "longitude": -68.127437
+        },
+        {
+          "latitude": -16.511785,
+          "longitude": -68.128775
+        },
+        {
+          "latitude": -16.511959,
+          "longitude": -68.128813
+        },
+        {
+          "latitude": -16.512701,
+          "longitude": -68.128418
+        },
+        {
+          "latitude": -16.513313,
+          "longitude": -68.128971
+        },
+        {
+          "latitude": -16.513568,
+          "longitude": -68.128984
+        },
+        {
+          "latitude": -16.514237,
+          "longitude": -68.128833
+        },
+        {
+          "latitude": -16.514334,
+          "longitude": -68.128409
+        },
+        {
+          "latitude": -16.514346,
+          "longitude": -68.128409
+        }
+      ]
+    },
+    {
+      "id": "w_abaroa_bolivia",
+      "from": "sopocachi-plaza-abaroa",
+      "to": "plaza-bolivia",
+      "type": "WALK",
+      "line": "Caminata Sopocachi",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 623,
+      "duration": 9,
+      "path": [
+        {
+          "latitude": -16.510617,
+          "longitude": -68.126724
+        },
+        {
+          "latitude": -16.510553,
+          "longitude": -68.126663
+        },
+        {
+          "latitude": -16.510511,
+          "longitude": -68.126763
+        },
+        {
+          "latitude": -16.509972,
+          "longitude": -68.126737
+        },
+        {
+          "latitude": -16.509017,
+          "longitude": -68.127646
+        },
+        {
+          "latitude": -16.508259,
+          "longitude": -68.126868
+        },
+        {
+          "latitude": -16.507415,
+          "longitude": -68.127714
+        },
+        {
+          "latitude": -16.506906,
+          "longitude": -68.127175
+        },
+        {
+          "latitude": -16.506859,
+          "longitude": -68.126661
+        },
+        {
+          "latitude": -16.506928,
+          "longitude": -68.126657
+        }
+      ]
+    },
+    {
+      "id": "w_mur_sf_1",
+      "from": "plaza-murillo",
+      "to": "san-francisco",
+      "type": "WALK",
+      "line": "Caminata céntrica",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 574,
+      "duration": 7,
+      "path": [
+        {
+          "latitude": -16.495706,
+          "longitude": -68.133557
+        },
+        {
+          "latitude": -16.49562,
+          "longitude": -68.133496
+        },
+        {
+          "latitude": -16.495535,
+          "longitude": -68.133809
+        },
+        {
+          "latitude": -16.495763,
+          "longitude": -68.133909
+        },
+        {
+          "latitude": -16.495706,
+          "longitude": -68.134115
+        },
+        {
+          "latitude": -16.495818,
+          "longitude": -68.134197
+        },
+        {
+          "latitude": -16.494962,
+          "longitude": -68.135608
+        },
+        {
+          "latitude": -16.496019,
+          "longitude": -68.136433
+        },
+        {
+          "latitude": -16.495869,
+          "longitude": -68.137384
+        },
+        {
+          "latitude": -16.496055,
+          "longitude": -68.137158
+        },
+        {
+          "latitude": -16.496095,
+          "longitude": -68.137189
+        }
+      ]
+    },
+    {
+      "id": "w_mur_lanza_1",
+      "from": "plaza-murillo",
+      "to": "mercado-lanza",
+      "type": "WALK",
+      "line": "Caminata céntrica",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 549,
+      "duration": 7,
+      "path": [
+        {
+          "latitude": -16.495706,
+          "longitude": -68.133557
+        },
+        {
+          "latitude": -16.49562,
+          "longitude": -68.133496
+        },
+        {
+          "latitude": -16.495535,
+          "longitude": -68.133809
+        },
+        {
+          "latitude": -16.495763,
+          "longitude": -68.133909
+        },
+        {
+          "latitude": -16.495706,
+          "longitude": -68.134115
+        },
+        {
+          "latitude": -16.495818,
+          "longitude": -68.134197
+        },
+        {
+          "latitude": -16.494337,
+          "longitude": -68.136579
+        },
+        {
+          "latitude": -16.494461,
+          "longitude": -68.136863
+        },
+        {
+          "latitude": -16.494236,
+          "longitude": -68.137186
+        },
+        {
+          "latitude": -16.494379,
+          "longitude": -68.137385
+        },
+        {
+          "latitude": -16.494641,
+          "longitude": -68.137287
+        },
+        {
+          "latitude": -16.494701,
+          "longitude": -68.137462
+        }
+      ]
+    },
+    {
+      "id": "w_sf_lanza_1",
+      "from": "san-francisco",
+      "to": "mercado-lanza",
+      "type": "WALK",
+      "line": "Pasarela / calle peatonal",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 184,
+      "duration": 3,
+      "path": [
+        {
+          "latitude": -16.496095,
+          "longitude": -68.137189
+        },
+        {
+          "latitude": -16.496055,
+          "longitude": -68.137158
+        },
+        {
+          "latitude": -16.495984,
+          "longitude": -68.137258
+        },
+        {
+          "latitude": -16.495739,
+          "longitude": -68.137175
+        },
+        {
+          "latitude": -16.495443,
+          "longitude": -68.137278
+        },
+        {
+          "latitude": -16.495151,
+          "longitude": -68.137025
+        },
+        {
+          "latitude": -16.494641,
+          "longitude": -68.137287
+        },
+        {
+          "latitude": -16.494701,
+          "longitude": -68.137462
+        }
+      ]
+    },
+    {
+      "id": "w_sf_musef_1",
+      "from": "san-francisco",
+      "to": "musef",
+      "type": "WALK",
+      "line": "Calle Ingavi / peatonal",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 165,
+      "duration": 2,
+      "path": [
+        {
+          "latitude": -16.496095,
+          "longitude": -68.137189
+        },
+        {
+          "latitude": -16.496055,
+          "longitude": -68.137158
+        },
+        {
+          "latitude": -16.495869,
+          "longitude": -68.137384
+        },
+        {
+          "latitude": -16.496019,
+          "longitude": -68.136433
+        },
+        {
+          "latitude": -16.495803,
+          "longitude": -68.136504
+        },
+        {
+          "latitude": -16.4958,
+          "longitude": -68.1365
+        }
+      ]
+    },
+    {
+      "id": "w_sf_prado_1",
+      "from": "san-francisco",
+      "to": "el-prado",
+      "type": "WALK",
+      "line": "Av. Mariscal Santa Cruz",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 871,
+      "duration": 12,
+      "path": [
+        {
+          "latitude": -16.496095,
+          "longitude": -68.137189
+        },
+        {
+          "latitude": -16.496055,
+          "longitude": -68.137158
+        },
+        {
+          "latitude": -16.49628,
+          "longitude": -68.137032
+        },
+        {
+          "latitude": -16.496336,
+          "longitude": -68.136695
+        },
+        {
+          "latitude": -16.497623,
+          "longitude": -68.136161
+        },
+        {
+          "latitude": -16.500322,
+          "longitude": -68.134113
+        },
+        {
+          "latitude": -16.501114,
+          "longitude": -68.133271
+        },
+        {
+          "latitude": -16.502125,
+          "longitude": -68.132546
+        },
+        {
+          "latitude": -16.50213,
+          "longitude": -68.132554
+        }
+      ]
+    },
+    {
+      "id": "w_prado_rodriguez_1",
+      "from": "el-prado",
+      "to": "mercado-rodriguez",
+      "type": "WALK",
+      "line": "Subida calle Colombia / San Pedro",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 277,
+      "duration": 4,
+      "path": [
+        {
+          "latitude": -16.50213,
+          "longitude": -68.132554
+        },
+        {
+          "latitude": -16.502125,
+          "longitude": -68.132546
+        },
+        {
+          "latitude": -16.502377,
+          "longitude": -68.132369
+        },
+        {
+          "latitude": -16.502689,
+          "longitude": -68.132795
+        },
+        {
+          "latitude": -16.502411,
+          "longitude": -68.133089
+        },
+        {
+          "latitude": -16.503153,
+          "longitude": -68.133874
+        },
+        {
+          "latitude": -16.503027,
+          "longitude": -68.13403
+        },
+        {
+          "latitude": -16.503,
+          "longitude": -68.134
+        }
+      ]
+    },
+    {
+      "id": "w_sf_central_1",
+      "from": "san-francisco",
+      "to": "tel-estacion-central",
+      "type": "WALK",
+      "line": "Av. Manco Kapac / Ismael Montes",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 276,
+      "duration": 4,
+      "path": [
+        {
+          "latitude": -16.496095,
+          "longitude": -68.137189
+        },
+        {
+          "latitude": -16.496055,
+          "longitude": -68.137158
+        },
+        {
+          "latitude": -16.495393,
+          "longitude": -68.137756
+        },
+        {
+          "latitude": -16.495695,
+          "longitude": -68.138362
+        },
+        {
+          "latitude": -16.495059,
+          "longitude": -68.138723
+        },
+        {
+          "latitude": -16.495158,
+          "longitude": -68.138909
+        },
+        {
+          "latitude": -16.495,
+          "longitude": -68.139
+        }
+      ]
+    },
+    {
+      "id": "w_central_term_1",
+      "from": "tel-estacion-central",
+      "to": "terminal-buses",
+      "type": "WALK",
+      "line": "Av. Perú / conexión terminal",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 610,
+      "duration": 9,
+      "path": [
+        {
+          "latitude": -16.495,
+          "longitude": -68.139
+        },
+        {
+          "latitude": -16.495158,
+          "longitude": -68.138909
+        },
+        {
+          "latitude": -16.495022,
+          "longitude": -68.138744
+        },
+        {
+          "latitude": -16.49383,
+          "longitude": -68.139694
+        },
+        {
+          "latitude": -16.49346,
+          "longitude": -68.139608
+        },
+        {
+          "latitude": -16.493374,
+          "longitude": -68.139974
+        },
+        {
+          "latitude": -16.492759,
+          "longitude": -68.139684
+        },
+        {
+          "latitude": -16.491268,
+          "longitude": -68.141546
+        },
+        {
+          "latitude": -16.4912,
+          "longitude": -68.1415
+        }
+      ]
+    },
+    {
+      "id": "w_prado_telprado_1",
+      "from": "el-prado",
+      "to": "tel-prado",
+      "type": "WALK",
+      "line": "Acceso Estación Celeste",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 301,
+      "duration": 4,
+      "path": [
+        {
+          "latitude": -16.50213,
+          "longitude": -68.132554
+        },
+        {
+          "latitude": -16.502125,
+          "longitude": -68.132546
+        },
+        {
+          "latitude": -16.502336,
+          "longitude": -68.132315
+        },
+        {
+          "latitude": -16.501827,
+          "longitude": -68.132677
+        },
+        {
+          "latitude": -16.501686,
+          "longitude": -68.132489
+        },
+        {
+          "latitude": -16.501232,
+          "longitude": -68.132762
+        },
+        {
+          "latitude": -16.500811,
+          "longitude": -68.132238
+        },
+        {
+          "latitude": -16.500995,
+          "longitude": -68.131996
+        },
+        {
+          "latitude": -16.501,
+          "longitude": -68.132
+        }
+      ]
+    },
+    {
+      "id": "w_sop_telsop_1",
+      "from": "sopocachi-plaza-abaroa",
+      "to": "tel-sopocachi",
+      "type": "WALK",
+      "line": "Calle Sánchez Lima",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 18,
+      "duration": 1,
+      "path": [
+        {
+          "latitude": -16.510617,
+          "longitude": -68.126724
+        },
+        {
+          "latitude": -16.510553,
+          "longitude": -68.126663
+        },
+        {
+          "latitude": -16.510461,
+          "longitude": -68.126542
+        },
+        {
+          "latitude": -16.5105,
+          "longitude": -68.1265
+        }
+      ]
+    },
+    {
+      "id": "w_cem_telcem_1",
+      "from": "cementerio-general",
+      "to": "tel-cementerio",
+      "type": "WALK",
+      "line": "Plaza del Cementerio",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 678,
+      "duration": 8,
+      "path": [
+        {
+          "latitude": -16.496653,
+          "longitude": -68.151331
+        },
+        {
+          "latitude": -16.496654,
+          "longitude": -68.15131
+        },
+        {
+          "latitude": -16.4965,
+          "longitude": -68.151303
+        },
+        {
+          "latitude": -16.496509,
+          "longitude": -68.151064
+        },
+        {
+          "latitude": -16.495714,
+          "longitude": -68.151043
+        },
+        {
+          "latitude": -16.495627,
+          "longitude": -68.15094
+        },
+        {
+          "latitude": -16.495917,
+          "longitude": -68.149343
+        },
+        {
+          "latitude": -16.495648,
+          "longitude": -68.147685
+        },
+        {
+          "latitude": -16.494225,
+          "longitude": -68.148263
+        },
+        {
+          "latitude": -16.4942,
+          "longitude": -68.1482
+        }
+      ]
+    },
+    {
+      "id": "w_mur_killi_1",
+      "from": "plaza-murillo",
+      "to": "killi-killi",
+      "type": "WALK",
+      "line": "Subida peatonal Villa Pabón",
+      "bidirectional": true,
+      "geometrySource": "osm-pedestrian",
+      "distance": 989,
+      "duration": 14,
+      "path": [
+        {
+          "latitude": -16.495706,
+          "longitude": -68.133557
+        },
+        {
+          "latitude": -16.49562,
+          "longitude": -68.133496
+        },
+        {
+          "latitude": -16.495859,
+          "longitude": -68.133299
+        },
+        {
+          "latitude": -16.495656,
+          "longitude": -68.133205
+        },
+        {
+          "latitude": -16.495601,
+          "longitude": -68.132905
+        },
+        {
+          "latitude": -16.496016,
+          "longitude": -68.13219
+        },
+        {
+          "latitude": -16.494929,
+          "longitude": -68.131447
+        },
+        {
+          "latitude": -16.494128,
+          "longitude": -68.13071
+        },
+        {
+          "latitude": -16.49437,
+          "longitude": -68.129823
+        },
+        {
+          "latitude": -16.49375,
+          "longitude": -68.129581
+        },
+        {
+          "latitude": -16.494424,
+          "longitude": -68.128561
+        },
+        {
+          "latitude": -16.494603,
+          "longitude": -68.128488
+        },
+        {
+          "latitude": -16.494514,
+          "longitude": -68.12765
+        },
+        {
+          "latitude": -16.494383,
+          "longitude": -68.127494
+        },
+        {
+          "latitude": -16.495093,
+          "longitude": -68.127461
+        },
+        {
+          "latitude": -16.4951,
+          "longitude": -68.12741
+        }
+      ]
+    },
+    {
+      "id": "tel_roja_1",
+      "from": "tel-estacion-central",
+      "to": "tel-cementerio",
+      "type": "TELEFERICO",
+      "line": "Línea Roja",
+      "routeId": "tel-roja",
+      "bidirectional": true,
+      "geometrySource": "straight",
+      "distance": 985,
+      "duration": 4
+    },
+    {
+      "id": "mb_centro_sop_1",
+      "from": "san-francisco",
+      "to": "sopocachi-plaza-abaroa",
+      "type": "MINIBUS",
+      "line": "Minibús 42 (San Francisco - Sopocachi)",
+      "routeId": "mb-42",
+      "bidirectional": true,
+      "geometrySource": "osm-road-approx",
+      "distance": 3084,
+      "duration": 12,
+      "path": [
+        {
+          "latitude": -16.496095,
+          "longitude": -68.137189
+        },
+        {
+          "latitude": -16.495814,
+          "longitude": -68.137132
+        },
+        {
+          "latitude": -16.495751,
+          "longitude": -68.137417
+        },
+        {
+          "latitude": -16.49536,
+          "longitude": -68.137684
+        },
+        {
+          "latitude": -16.495695,
+          "longitude": -68.138362
+        },
+        {
+          "latitude": -16.496947,
+          "longitude": -68.137773
+        },
+        {
+          "latitude": -16.497513,
+          "longitude": -68.137338
+        },
+        {
+          "latitude": -16.499553,
+          "longitude": -68.13623
+        },
+        {
+          "latitude": -16.500611,
+          "longitude": -68.135186
+        },
+        {
+          "latitude": -16.501126,
+          "longitude": -68.134465
+        },
+        {
+          "latitude": -16.504041,
+          "longitude": -68.13137
+        },
+        {
+          "latitude": -16.504368,
+          "longitude": -68.131318
+        },
+        {
+          "latitude": -16.504419,
+          "longitude": -68.130973
+        },
+        {
+          "latitude": -16.507392,
+          "longitude": -68.127738
+        },
+        {
+          "latitude": -16.510127,
+          "longitude": -68.125242
+        },
+        {
+          "latitude": -16.509593,
+          "longitude": -68.124554
+        },
+        {
+          "latitude": -16.509541,
+          "longitude": -68.123971
+        },
+        {
+          "latitude": -16.509093,
+          "longitude": -68.124036
+        },
+        {
+          "latitude": -16.508766,
+          "longitude": -68.123817
+        },
+        {
+          "latitude": -16.507982,
+          "longitude": -68.124903
+        },
+        {
+          "latitude": -16.510264,
+          "longitude": -68.127102
+        },
+        {
+          "latitude": -16.510617,
+          "longitude": -68.126724
+        }
+      ]
+    },
+    {
+      "id": "mb_prado_sop_1",
+      "from": "el-prado",
+      "to": "sopocachi-plaza-abaroa",
+      "type": "MINIBUS",
+      "line": "Minibús 42 / 21 (Prado - Sopocachi)",
+      "routeId": "mb-42",
+      "bidirectional": true,
+      "geometrySource": "osm-road-approx",
+      "distance": 1965,
+      "duration": 7,
+      "path": [
+        {
+          "latitude": -16.50213,
+          "longitude": -68.132554
+        },
+        {
+          "latitude": -16.502125,
+          "longitude": -68.132546
+        },
+        {
+          "latitude": -16.503877,
+          "longitude": -68.131307
+        },
+        {
+          "latitude": -16.504368,
+          "longitude": -68.131318
+        },
+        {
+          "latitude": -16.504419,
+          "longitude": -68.130973
+        },
+        {
+          "latitude": -16.507392,
+          "longitude": -68.127738
+        },
+        {
+          "latitude": -16.510127,
+          "longitude": -68.125242
+        },
+        {
+          "latitude": -16.509593,
+          "longitude": -68.124554
+        },
+        {
+          "latitude": -16.509541,
+          "longitude": -68.123971
+        },
+        {
+          "latitude": -16.509093,
+          "longitude": -68.124036
+        },
+        {
+          "latitude": -16.508766,
+          "longitude": -68.123817
+        },
+        {
+          "latitude": -16.507982,
+          "longitude": -68.124903
+        },
+        {
+          "latitude": -16.510264,
+          "longitude": -68.127102
+        },
+        {
+          "latitude": -16.510617,
+          "longitude": -68.126724
+        }
+      ]
+    },
+    {
+      "id": "micro_ch_1",
+      "from": "san-francisco",
+      "to": "el-prado",
+      "type": "MICRO",
+      "line": "Micro CH (Centro - Miraflores - Sur)",
+      "routeId": "micro-ch",
+      "bidirectional": true,
+      "geometrySource": "osm-road-approx",
+      "distance": 1239,
+      "duration": 5,
+      "path": [
+        {
+          "latitude": -16.496095,
+          "longitude": -68.137189
+        },
+        {
+          "latitude": -16.495814,
+          "longitude": -68.137132
+        },
+        {
+          "latitude": -16.495751,
+          "longitude": -68.137417
+        },
+        {
+          "latitude": -16.49536,
+          "longitude": -68.137684
+        },
+        {
+          "latitude": -16.495695,
+          "longitude": -68.138362
+        },
+        {
+          "latitude": -16.496947,
+          "longitude": -68.137773
+        },
+        {
+          "latitude": -16.496336,
+          "longitude": -68.136695
+        },
+        {
+          "latitude": -16.497759,
+          "longitude": -68.136079
+        },
+        {
+          "latitude": -16.500322,
+          "longitude": -68.134113
+        },
+        {
+          "latitude": -16.501114,
+          "longitude": -68.133271
+        },
+        {
+          "latitude": -16.502125,
+          "longitude": -68.132546
+        },
+        {
+          "latitude": -16.50213,
+          "longitude": -68.132554
+        }
+      ]
+    },
+    {
+      "id": "micro_ch_2",
+      "from": "el-prado",
+      "to": "sopocachi-plaza-abaroa",
+      "type": "MICRO",
+      "line": "Micro CH (Centro - Sopocachi)",
+      "routeId": "micro-ch",
+      "bidirectional": true,
+      "geometrySource": "osm-road-approx",
+      "distance": 1965,
+      "duration": 7,
+      "path": [
+        {
+          "latitude": -16.50213,
+          "longitude": -68.132554
+        },
+        {
+          "latitude": -16.502125,
+          "longitude": -68.132546
+        },
+        {
+          "latitude": -16.503877,
+          "longitude": -68.131307
+        },
+        {
+          "latitude": -16.504368,
+          "longitude": -68.131318
+        },
+        {
+          "latitude": -16.504419,
+          "longitude": -68.130973
+        },
+        {
+          "latitude": -16.507392,
+          "longitude": -68.127738
+        },
+        {
+          "latitude": -16.510127,
+          "longitude": -68.125242
+        },
+        {
+          "latitude": -16.509593,
+          "longitude": -68.124554
+        },
+        {
+          "latitude": -16.509541,
+          "longitude": -68.123971
+        },
+        {
+          "latitude": -16.509093,
+          "longitude": -68.124036
+        },
+        {
+          "latitude": -16.508766,
+          "longitude": -68.123817
+        },
+        {
+          "latitude": -16.507982,
+          "longitude": -68.124903
+        },
+        {
+          "latitude": -16.510264,
+          "longitude": -68.127102
+        },
+        {
+          "latitude": -16.510617,
+          "longitude": -68.126724
+        }
+      ]
+    },
+    {
+      "id": "mb_terminal_centro_1",
+      "from": "terminal-buses",
+      "to": "san-francisco",
+      "type": "MINIBUS",
+      "line": "Minibús 131 (Terminal - San Francisco)",
+      "routeId": "mb-131",
+      "bidirectional": true,
+      "geometrySource": "osm-road-approx",
+      "distance": 1071,
+      "duration": 4,
+      "path": [
+        {
+          "latitude": -16.4912,
+          "longitude": -68.1415
+        },
+        {
+          "latitude": -16.491268,
+          "longitude": -68.141546
+        },
+        {
+          "latitude": -16.491323,
+          "longitude": -68.141459
+        },
+        {
+          "latitude": -16.490553,
+          "longitude": -68.140818
+        },
+        {
+          "latitude": -16.491314,
+          "longitude": -68.139102
+        },
+        {
+          "latitude": -16.492363,
+          "longitude": -68.137732
+        },
+        {
+          "latitude": -16.4927,
+          "longitude": -68.13749
+        },
+        {
+          "latitude": -16.49429,
+          "longitude": -68.136925
+        },
+        {
+          "latitude": -16.495066,
+          "longitude": -68.136933
+        },
+        {
+          "latitude": -16.495656,
+          "longitude": -68.136094
+        },
+        {
+          "latitude": -16.495984,
+          "longitude": -68.136404
+        },
+        {
+          "latitude": -16.495814,
+          "longitude": -68.137132
+        },
+        {
+          "latitude": -16.496095,
+          "longitude": -68.137189
+        }
+      ]
+    },
+    {
+      "id": "mb_centro_cem_1",
+      "from": "san-francisco",
+      "to": "cementerio-general",
+      "type": "MINIBUS",
+      "line": "Minibús 202 (San Francisco - Cementerio)",
+      "routeId": "mb-202",
+      "bidirectional": true,
+      "geometrySource": "osm-road-approx",
+      "distance": 1874,
+      "duration": 7,
+      "path": [
+        {
+          "latitude": -16.496095,
+          "longitude": -68.137189
+        },
+        {
+          "latitude": -16.495814,
+          "longitude": -68.137132
+        },
+        {
+          "latitude": -16.495751,
+          "longitude": -68.137417
+        },
+        {
+          "latitude": -16.49536,
+          "longitude": -68.137684
+        },
+        {
+          "latitude": -16.496507,
+          "longitude": -68.139743
+        },
+        {
+          "latitude": -16.494021,
+          "longitude": -68.140714
+        },
+        {
+          "latitude": -16.493804,
+          "longitude": -68.140634
+        },
+        {
+          "latitude": -16.493713,
+          "longitude": -68.140773
+        },
+        {
+          "latitude": -16.493815,
+          "longitude": -68.140944
+        },
+        {
+          "latitude": -16.493975,
+          "longitude": -68.140919
+        },
+        {
+          "latitude": -16.494763,
+          "longitude": -68.142399
+        },
+        {
+          "latitude": -16.495539,
+          "longitude": -68.145376
+        },
+        {
+          "latitude": -16.495671,
+          "longitude": -68.146439
+        },
+        {
+          "latitude": -16.495648,
+          "longitude": -68.147685
+        },
+        {
+          "latitude": -16.495917,
+          "longitude": -68.149343
+        },
+        {
+          "latitude": -16.495605,
+          "longitude": -68.15132
+        },
+        {
+          "latitude": -16.496653,
+          "longitude": -68.151331
+        }
+      ]
+    },
+    {
+      "id": "mb_mur_killi_1",
+      "from": "plaza-murillo",
+      "to": "killi-killi",
+      "type": "MINIBUS",
+      "line": "Minibús 353 (Murillo - Villa Pabón / Killi Killi)",
+      "routeId": "mb-353",
+      "bidirectional": true,
+      "geometrySource": "osm-road-approx",
+      "distance": 1103,
+      "duration": 5,
+      "path": [
+        {
+          "latitude": -16.495706,
+          "longitude": -68.133557
+        },
+        {
+          "latitude": -16.496011,
+          "longitude": -68.133768
+        },
+        {
+          "latitude": -16.496232,
+          "longitude": -68.133382
+        },
+        {
+          "latitude": -16.494206,
+          "longitude": -68.131994
+        },
+        {
+          "latitude": -16.494989,
+          "longitude": -68.130827
+        },
+        {
+          "latitude": -16.494183,
+          "longitude": -68.130575
+        },
+        {
+          "latitude": -16.49437,
+          "longitude": -68.129823
+        },
+        {
+          "latitude": -16.494881,
+          "longitude": -68.128743
+        },
+        {
+          "latitude": -16.495868,
+          "longitude": -68.127813
+        },
+        {
+          "latitude": -16.495912,
+          "longitude": -68.127428
+        },
+        {
+          "latitude": -16.495844,
+          "longitude": -68.127356
+        },
+        {
+          "latitude": -16.495674,
+          "longitude": -68.127767
+        },
+        {
+          "latitude": -16.495033,
+          "longitude": -68.127707
+        },
+        {
+          "latitude": -16.4951,
+          "longitude": -68.12741
+        }
+      ]
+    }
+  ]
+}

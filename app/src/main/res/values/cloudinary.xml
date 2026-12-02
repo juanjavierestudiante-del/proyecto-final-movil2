@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cloud Name público. El API Secret no se guarda en la app. -->
+    <string name="cloudinary_cloud_name" translatable="false">dslh6rwix</string>
+    <string name="cloudinary_upload_preset" translatable="false">atajo_unsigned</string>
+</resources>

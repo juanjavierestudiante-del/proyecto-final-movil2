@@ -37,4 +37,28 @@
             app:argType="string" />
     </fragment>
 
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.atajo.app.ui.auth.LoginFragment"
+        android:label="@string/auth_login_title" />
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.atajo.app.ui.auth.RegisterFragment"
+        android:label="@string/auth_register_title" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.atajo.app.ui.profile.ProfileFragment"
+        android:label="@string/profile_title" />
+
+    <fragment
+        android:id="@+id/placeGalleryFragment"
+        android:name="com.atajo.app.ui.tourism.PlaceGalleryFragment"
+        android:label="@string/gallery_title">
+        <argument
+            android:name="placeId"
+            app:argType="string" />
+    </fragment>
+
 </navigation>

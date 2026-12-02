@@ -16,7 +16,6 @@ public class Place {
     private final String idealFor;
     private final String shortDescription;
     private final String description;
-    private final int imageResId;
     private final List<String> highlights;
     private final boolean featured;
 
@@ -29,7 +28,6 @@ public class Place {
                  String idealFor,
                  String shortDescription,
                  String description,
-                 int imageResId,
                  List<String> highlights,
                  boolean featured) {
         this.id = id;
@@ -41,7 +39,6 @@ public class Place {
         this.idealFor = idealFor;
         this.shortDescription = shortDescription;
         this.description = description;
-        this.imageResId = imageResId;
         this.highlights = highlights;
         this.featured = featured;
     }
@@ -84,10 +81,6 @@ public class Place {
 
     public String getDescription() {
         return description;
-    }
-
-    public int getImageResId() {
-        return imageResId;
     }
 
     public List<String> getHighlights() {

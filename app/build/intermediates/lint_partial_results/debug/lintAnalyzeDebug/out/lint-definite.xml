@@ -4,15 +4,15 @@
     <incident
         id="DefaultLocale"
         severity="warning"
-        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        message="Implicitly using the default locale is a common source of bugs: Use `toUpperCase(Locale)` instead. For strings meant to be internal use `Locale.ROOT`, otherwise `Locale.getDefault()`.">
         <location
-            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/route/RouteFragment.java"
-            line="441"
-            column="16"
-            startOffset="16380"
-            endLine="441"
-            endColumn="47"
-            endOffset="16411"/>
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/data/cloudinary/CloudinaryConfig.java"
+            line="47"
+            column="30"
+            startOffset="1356"
+            endLine="47"
+            endColumn="41"
+            endOffset="1367"/>
     </incident>
 
     <incident
@@ -21,12 +21,40 @@
         message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/route/RouteFragment.java"
-            line="1197"
+            line="446"
+            column="16"
+            startOffset="16602"
+            endLine="446"
+            endColumn="47"
+            endOffset="16633"/>
+    </incident>
+
+    <incident
+        id="DefaultLocale"
+        severity="warning"
+        message="Implicitly using the default locale is a common source of bugs: Use `String.format(Locale, ...)` instead">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/route/RouteFragment.java"
+            line="1240"
             column="25"
-            startOffset="45803"
-            endLine="1197"
+            startOffset="47416"
+            endLine="1240"
             endColumn="68"
-            endOffset="45846"/>
+            endOffset="47459"/>
+    </incident>
+
+    <incident
+        id="ExifInterface"
+        severity="warning"
+        message="Avoid using `android.media.ExifInterface`; use `androidx.exifinterface.media.ExifInterface` instead">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/data/cloudinary/ImagePreparer.java"
+            line="9"
+            column="8"
+            startOffset="245"
+            endLine="9"
+            endColumn="35"
+            endOffset="272"/>
     </incident>
 
     <incident
@@ -46,6 +74,20 @@
             endLine="12"
             endColumn="23"
             endOffset="222"/>
+    </incident>
+
+    <incident
+        id="VectorRaster"
+        severity="warning"
+        message="Limit vector icons sizes to 200×200 to keep icon drawing fast; see https://developer.android.com/studio/write/vector-asset-studio#when for more">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/drawable/bg_placeholder_place.xml"
+            line="4"
+            column="20"
+            startOffset="174"
+            endLine="4"
+            endColumn="25"
+            endOffset="179"/>
     </incident>
 
     <incident
@@ -215,17 +257,134 @@
     </incident>
 
     <incident
+        id="Typos"
+        severity="warning"
+        message="&quot;asume&quot; is a common misspelling; did you mean &quot;assume&quot;?">
+        <fix-replace
+            description="Replace with &quot;assume&quot;"
+            oldString="asume"
+            replacement="assume"
+            priority="0"/>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="103"
+            column="111"
+            startOffset="7715"
+            endLine="103"
+            endColumn="116"
+            endOffset="7720"/>
+    </incident>
+
+    <incident
         id="PluralsCandidate"
         severity="warning"
         message="Formatting %d followed by words (&quot;transbordos&quot;): This should probably be a plural rather than a string">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
-            line="44"
+            line="47"
             column="5"
-            startOffset="2735"
-            endLine="44"
+            startOffset="2875"
+            endLine="47"
             endColumn="86"
-            endOffset="2816"/>
+            endOffset="2956"/>
+    </incident>
+
+    <incident
+        id="PluralsCandidate"
+        severity="warning"
+        message="Formatting %d followed by words (&quot;muestras&quot;): This should probably be a plural rather than a string">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="96"
+            column="5"
+            startOffset="6973"
+            endLine="96"
+            endColumn="112"
+            endOffset="7080"/>
+    </incident>
+
+    <incident
+        id="PluralsCandidate"
+        severity="warning"
+        message="Formatting %d followed by words (&quot;fotos&quot;): This should probably be a plural rather than a string">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="235"
+            column="5"
+            startOffset="15939"
+            endLine="235"
+            endColumn="96"
+            endOffset="16030"/>
+    </incident>
+
+    <incident
+        id="PluralsCandidate"
+        severity="warning"
+        message="Formatting %d followed by words (&quot;fotos&quot;): This should probably be a plural rather than a string">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="236"
+            column="5"
+            startOffset="16035"
+            endLine="236"
+            endColumn="68"
+            endOffset="16098"/>
+    </incident>
+
+    <incident
+        id="PluralsCandidate"
+        severity="warning"
+        message="Formatting %d followed by words (&quot;fotos&quot;): This should probably be a plural rather than a string">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="251"
+            column="5"
+            startOffset="17156"
+            endLine="251"
+            endColumn="67"
+            endOffset="17218"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/profile/ContributionAdapter.java"
+            line="57"
+            column="9"
+            startOffset="1511"
+            endLine="57"
+            endColumn="31"
+            endOffset="1533"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/tourism/GalleryAdapter.java"
+            line="55"
+            column="9"
+            startOffset="1501"
+            endLine="55"
+            endColumn="31"
+            endOffset="1523"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/home/HomeFragment.java"
+            line="93"
+            column="13"
+            startOffset="3543"
+            endLine="93"
+            endColumn="51"
+            endOffset="3581"/>
     </incident>
 
     <incident
@@ -234,12 +393,26 @@
         message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/tourism/PlaceAdapter.java"
-            line="41"
+            line="55"
             column="9"
-            startOffset="1223"
-            endLine="41"
+            startOffset="1828"
+            endLine="55"
             endColumn="31"
-            endOffset="1245"/>
+            endOffset="1850"/>
+    </incident>
+
+    <incident
+        id="NotifyDataSetChanged"
+        severity="warning"
+        message="It will always be more efficient to use more specific change events if you can. Rely on `notifyDataSetChanged` as a last resort.">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/tourism/TourismFragment.java"
+            line="304"
+            column="13"
+            startOffset="10508"
+            endLine="304"
+            endColumn="43"
+            endOffset="10538"/>
     </incident>
 
     <incident
@@ -322,9 +495,93 @@
     <incident
         id="Overdraw"
         severity="warning"
+        message="Possible overdraw: Root element paints background `@color/surface_card` with a theme that also paints a background (inferred theme is `@style/Theme.Atajo`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/bottom_sheet_model_info.xml"
+            line="6"
+            column="5"
+            startOffset="278"
+            endLine="6"
+            endColumn="45"
+            endOffset="318"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `#FF000000` with a theme that also paints a background (inferred theme is `@style/Theme.Atajo`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/dialog_photo_viewer.xml"
+            line="6"
+            column="5"
+            startOffset="252"
+            endLine="6"
+            endColumn="35"
+            endOffset="282"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/brand_deep` with a theme that also paints a background (inferred theme is `@style/Theme.Atajo`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_login.xml"
+            line="6"
+            column="5"
+            startOffset="278"
+            endLine="6"
+            endColumn="43"
+            endOffset="316"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
         message="Possible overdraw: Root element paints background `@color/surface_bg` with a theme that also paints a background (inferred theme is `@style/Theme.Atajo`)">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_place_detail.xml"
+            line="6"
+            column="5"
+            startOffset="278"
+            endLine="6"
+            endColumn="43"
+            endOffset="316"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/surface_bg` with a theme that also paints a background (inferred theme is `@style/Theme.Atajo`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_place_gallery.xml"
+            line="6"
+            column="5"
+            startOffset="253"
+            endLine="6"
+            endColumn="43"
+            endOffset="291"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/brand_deep` with a theme that also paints a background (inferred theme is `@style/Theme.Atajo`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_profile.xml"
+            line="6"
+            column="5"
+            startOffset="278"
+            endLine="6"
+            endColumn="43"
+            endOffset="316"/>
+    </incident>
+
+    <incident
+        id="Overdraw"
+        severity="warning"
+        message="Possible overdraw: Root element paints background `@color/brand_deep` with a theme that also paints a background (inferred theme is `@style/Theme.Atajo`)">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_register.xml"
             line="6"
             column="5"
             startOffset="278"
@@ -368,11 +625,25 @@
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
             line="794"
-            column="18"
-            startOffset="37837"
+            column="26"
+            startOffset="37747"
             endLine="794"
-            endColumn="67"
-            endOffset="37886"/>
+            endColumn="34"
+            endOffset="37755"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/dialog_photo_viewer.xml"
+            line="73"
+            column="13"
+            startOffset="2636"
+            endLine="73"
+            endColumn="36"
+            endOffset="2659"/>
     </incident>
 
     <incident
@@ -381,12 +652,12 @@
         message="Avoid using sizes smaller than `11sp`: `10sp`">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
-            line="696"
+            line="710"
             column="29"
-            startOffset="32917"
-            endLine="696"
+            startOffset="33551"
+            endLine="710"
             endColumn="52"
-            endOffset="32940"/>
+            endOffset="33574"/>
     </incident>
 
     <incident
@@ -395,12 +666,12 @@
         message="Avoid using sizes smaller than `11sp`: `10sp`">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
-            line="724"
+            line="738"
             column="29"
-            startOffset="34364"
-            endLine="724"
+            startOffset="34998"
+            endLine="738"
             endColumn="52"
-            endOffset="34387"/>
+            endOffset="35021"/>
     </incident>
 
     <incident
@@ -409,12 +680,12 @@
         message="Avoid using sizes smaller than `11sp`: `10sp`">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
-            line="760"
+            line="774"
             column="29"
-            startOffset="36128"
-            endLine="760"
+            startOffset="36762"
+            endLine="774"
             endColumn="52"
-            endOffset="36151"/>
+            endOffset="36785"/>
     </incident>
 
     <incident
@@ -423,12 +694,12 @@
         message="Avoid using sizes smaller than `11sp`: `10sp`">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
-            line="788"
+            line="802"
             column="29"
-            startOffset="37579"
-            endLine="788"
+            startOffset="38213"
+            endLine="802"
             endColumn="52"
-            endOffset="37602"/>
+            endOffset="38236"/>
     </incident>
 
     <incident
@@ -437,12 +708,12 @@
         message="Avoid using sizes smaller than `11sp`: `10sp`">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
-            line="824"
+            line="838"
             column="29"
-            startOffset="39330"
-            endLine="824"
+            startOffset="39964"
+            endLine="838"
             endColumn="52"
-            endOffset="39353"/>
+            endOffset="39987"/>
     </incident>
 
     <incident
@@ -451,12 +722,54 @@
         message="Avoid using sizes smaller than `11sp`: `10sp`">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/fragment_route.xml"
-            line="852"
+            line="866"
             column="29"
-            startOffset="40769"
-            endLine="852"
+            startOffset="41403"
+            endLine="866"
             endColumn="52"
-            endOffset="40792"/>
+            endOffset="41426"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `8sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_gallery_compact.xml"
+            line="40"
+            column="13"
+            startOffset="1551"
+            endLine="40"
+            endColumn="35"
+            endOffset="1573"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `9sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_gallery_photo.xml"
+            line="45"
+            column="17"
+            startOffset="1802"
+            endLine="45"
+            endColumn="39"
+            endOffset="1824"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_gallery_photo.xml"
+            line="58"
+            column="13"
+            startOffset="2268"
+            endLine="58"
+            endColumn="36"
+            endOffset="2291"/>
     </incident>
 
     <incident
@@ -471,6 +784,20 @@
             endLine="40"
             endColumn="36"
             endOffset="1500"/>
+    </incident>
+
+    <incident
+        id="SmallSp"
+        severity="warning"
+        message="Avoid using sizes smaller than `11sp`: `10sp`">
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/layout/item_profile_contribution.xml"
+            line="50"
+            column="13"
+            startOffset="1866"
+            endLine="50"
+            endColumn="36"
+            endOffset="1889"/>
     </incident>
 
     <incident
@@ -507,12 +834,12 @@
         message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/route/RouteFragment.java"
-            line="1098"
+            line="1141"
             column="17"
-            startOffset="41246"
-            endLine="1098"
+            startOffset="42859"
+            endLine="1141"
             endColumn="73"
-            endOffset="41302"/>
+            endOffset="42915"/>
     </incident>
 
     <incident
@@ -521,12 +848,12 @@
         message="String literal in `setText` can not be translated. Use Android resources instead.">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/route/RouteFragment.java"
-            line="1098"
+            line="1141"
             column="67"
-            startOffset="41296"
-            endLine="1098"
+            startOffset="42909"
+            endLine="1141"
             endColumn="73"
-            endOffset="41302"/>
+            endOffset="42915"/>
     </incident>
 
     <incident
@@ -535,12 +862,12 @@
         message="Do not concatenate text displayed with `setText`. Use resource string with placeholders.">
         <location
             file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/com/atajo/app/ui/route/RouteFragment.java"
-            line="1113"
+            line="1156"
             column="46"
-            startOffset="42049"
-            endLine="1113"
+            startOffset="43662"
+            endLine="1156"
             endColumn="87"
-            endOffset="42090"/>
+            endOffset="43703"/>
     </incident>
 
 </incidents>

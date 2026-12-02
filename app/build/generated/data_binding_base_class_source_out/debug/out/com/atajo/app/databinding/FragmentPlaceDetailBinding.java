@@ -6,10 +6,12 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageButton;
 import android.widget.ImageView;
+import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.core.widget.NestedScrollView;
+import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.atajo.app.R;
@@ -24,6 +26,9 @@ public final class FragmentPlaceDetailBinding implements ViewBinding {
   private final NestedScrollView rootView;
 
   @NonNull
+  public final MaterialButton btnAddPhotos;
+
+  @NonNull
   public final ImageButton btnBack;
 
   @NonNull
@@ -33,7 +38,13 @@ public final class FragmentPlaceDetailBinding implements ViewBinding {
   public final ChipGroup chipGroupHighlights;
 
   @NonNull
+  public final LinearLayout heroPlaceholder;
+
+  @NonNull
   public final ImageView ivHero;
+
+  @NonNull
+  public final RecyclerView rvGalleryPreview;
 
   @NonNull
   public final TextView tvCategoryBadge;
@@ -42,10 +53,22 @@ public final class FragmentPlaceDetailBinding implements ViewBinding {
   public final TextView tvDescription;
 
   @NonNull
+  public final TextView tvGalleryEmpty;
+
+  @NonNull
+  public final TextView tvHeroCredit;
+
+  @NonNull
+  public final TextView tvHeroPlaceholderName;
+
+  @NonNull
   public final TextView tvIdealValue;
 
   @NonNull
   public final TextView tvName;
+
+  @NonNull
+  public final TextView tvSeeGallery;
 
   @NonNull
   public final TextView tvShort;
@@ -57,20 +80,30 @@ public final class FragmentPlaceDetailBinding implements ViewBinding {
   public final TextView tvZoneValue;
 
   private FragmentPlaceDetailBinding(@NonNull NestedScrollView rootView,
-      @NonNull ImageButton btnBack, @NonNull MaterialButton btnRoute,
-      @NonNull ChipGroup chipGroupHighlights, @NonNull ImageView ivHero,
-      @NonNull TextView tvCategoryBadge, @NonNull TextView tvDescription,
-      @NonNull TextView tvIdealValue, @NonNull TextView tvName, @NonNull TextView tvShort,
-      @NonNull TextView tvZone, @NonNull TextView tvZoneValue) {
+      @NonNull MaterialButton btnAddPhotos, @NonNull ImageButton btnBack,
+      @NonNull MaterialButton btnRoute, @NonNull ChipGroup chipGroupHighlights,
+      @NonNull LinearLayout heroPlaceholder, @NonNull ImageView ivHero,
+      @NonNull RecyclerView rvGalleryPreview, @NonNull TextView tvCategoryBadge,
+      @NonNull TextView tvDescription, @NonNull TextView tvGalleryEmpty,
+      @NonNull TextView tvHeroCredit, @NonNull TextView tvHeroPlaceholderName,
+      @NonNull TextView tvIdealValue, @NonNull TextView tvName, @NonNull TextView tvSeeGallery,
+      @NonNull TextView tvShort, @NonNull TextView tvZone, @NonNull TextView tvZoneValue) {
     this.rootView = rootView;
+    this.btnAddPhotos = btnAddPhotos;
     this.btnBack = btnBack;
     this.btnRoute = btnRoute;
     this.chipGroupHighlights = chipGroupHighlights;
+    this.heroPlaceholder = heroPlaceholder;
     this.ivHero = ivHero;
+    this.rvGalleryPreview = rvGalleryPreview;
     this.tvCategoryBadge = tvCategoryBadge;
     this.tvDescription = tvDescription;
+    this.tvGalleryEmpty = tvGalleryEmpty;
+    this.tvHeroCredit = tvHeroCredit;
+    this.tvHeroPlaceholderName = tvHeroPlaceholderName;
     this.tvIdealValue = tvIdealValue;
     this.tvName = tvName;
+    this.tvSeeGallery = tvSeeGallery;
     this.tvShort = tvShort;
     this.tvZone = tvZone;
     this.tvZoneValue = tvZoneValue;
@@ -103,6 +136,12 @@ public final class FragmentPlaceDetailBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.btn_add_photos;
+      MaterialButton btnAddPhotos = ViewBindings.findChildViewById(rootView, id);
+      if (btnAddPhotos == null) {
+        break missingId;
+      }
+
       id = R.id.btn_back;
       ImageButton btnBack = ViewBindings.findChildViewById(rootView, id);
       if (btnBack == null) {
@@ -121,9 +160,21 @@ public final class FragmentPlaceDetailBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.hero_placeholder;
+      LinearLayout heroPlaceholder = ViewBindings.findChildViewById(rootView, id);
+      if (heroPlaceholder == null) {
+        break missingId;
+      }
+
       id = R.id.iv_hero;
       ImageView ivHero = ViewBindings.findChildViewById(rootView, id);
       if (ivHero == null) {
+        break missingId;
+      }
+
+      id = R.id.rv_gallery_preview;
+      RecyclerView rvGalleryPreview = ViewBindings.findChildViewById(rootView, id);
+      if (rvGalleryPreview == null) {
         break missingId;
       }
 
@@ -139,6 +190,24 @@ public final class FragmentPlaceDetailBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.tv_gallery_empty;
+      TextView tvGalleryEmpty = ViewBindings.findChildViewById(rootView, id);
+      if (tvGalleryEmpty == null) {
+        break missingId;
+      }
+
+      id = R.id.tv_hero_credit;
+      TextView tvHeroCredit = ViewBindings.findChildViewById(rootView, id);
+      if (tvHeroCredit == null) {
+        break missingId;
+      }
+
+      id = R.id.tv_hero_placeholder_name;
+      TextView tvHeroPlaceholderName = ViewBindings.findChildViewById(rootView, id);
+      if (tvHeroPlaceholderName == null) {
+        break missingId;
+      }
+
       id = R.id.tv_ideal_value;
       TextView tvIdealValue = ViewBindings.findChildViewById(rootView, id);
       if (tvIdealValue == null) {
@@ -148,6 +217,12 @@ public final class FragmentPlaceDetailBinding implements ViewBinding {
       id = R.id.tv_name;
       TextView tvName = ViewBindings.findChildViewById(rootView, id);
       if (tvName == null) {
+        break missingId;
+      }
+
+      id = R.id.tv_see_gallery;
+      TextView tvSeeGallery = ViewBindings.findChildViewById(rootView, id);
+      if (tvSeeGallery == null) {
         break missingId;
       }
 
@@ -169,9 +244,10 @@ public final class FragmentPlaceDetailBinding implements ViewBinding {
         break missingId;
       }
 
-      return new FragmentPlaceDetailBinding((NestedScrollView) rootView, btnBack, btnRoute,
-          chipGroupHighlights, ivHero, tvCategoryBadge, tvDescription, tvIdealValue, tvName,
-          tvShort, tvZone, tvZoneValue);
+      return new FragmentPlaceDetailBinding((NestedScrollView) rootView, btnAddPhotos, btnBack,
+          btnRoute, chipGroupHighlights, heroPlaceholder, ivHero, rvGalleryPreview, tvCategoryBadge,
+          tvDescription, tvGalleryEmpty, tvHeroCredit, tvHeroPlaceholderName, tvIdealValue, tvName,
+          tvSeeGallery, tvShort, tvZone, tvZoneValue);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

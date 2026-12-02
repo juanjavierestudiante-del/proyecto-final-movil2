@@ -30,14 +30,14 @@
                 android:minHeight="300dp">
 
                 <ImageView
-                    android:layout_width="330dp"
-                    android:layout_height="170dp"
-                    android:layout_gravity="bottom|end"
-                    android:layout_marginBottom="6dp"
-                    android:alpha="0.95"
-                    android:contentDescription="@string/cd_hero_illustration"
-                    android:scaleType="fitXY"
-                    android:src="@drawable/ill_hero_city" />
+                    android:id="@+id/iv_hero_photo"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:layout_gravity="top"
+                    android:alpha="0.55"
+                    android:contentDescription="@string/cd_hero_photo"
+                    android:scaleType="centerCrop"
+                    android:visibility="gone" />
 
                 <View
                     android:layout_width="match_parent"
@@ -127,8 +127,40 @@
                         android:textColor="@color/white_70"
                         android:textSize="13sp" />
                 </LinearLayout>
+
+                <com.google.android.material.imageview.ShapeableImageView
+                    android:id="@+id/btn_profile"
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:layout_gravity="top|end"
+                    android:layout_marginTop="18dp"
+                    android:layout_marginEnd="18dp"
+                    android:background="@color/teal_container"
+                    android:clickable="true"
+                    android:contentDescription="@string/home_profile_login"
+                    android:focusable="true"
+                    android:padding="9dp"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_person"
+                    app:shapeAppearanceOverlay="@style/ShapeAppearance.Atajo.Circle"
+                    app:strokeColor="@color/white"
+                    app:strokeWidth="1dp"
+                    app:tint="@color/brand_teal_dark" />
             </FrameLayout>
         </com.google.android.material.card.MaterialCardView>
+
+        <TextView
+            android:id="@+id/tv_hero_credit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="5dp"
+            android:ellipsize="end"
+            android:gravity="end"
+            android:maxLines="1"
+            android:textColor="@color/white_70"
+            android:textSize="11sp"
+            android:visibility="gone" />
 
         <!-- Accesos principales -->
         <LinearLayout

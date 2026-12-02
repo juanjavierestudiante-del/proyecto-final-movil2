@@ -1,8 +1,6 @@
 package com.atajo.app.data;
 
-import android.annotation.SuppressLint;
 import android.content.Context;
-import android.content.res.Resources;
 
 import com.atajo.app.models.Place;
 
@@ -21,8 +19,8 @@ import java.util.List;
 import java.util.Locale;
 
 /**
- * Repositorio local de lugares turísticos. Lee assets/places.json una sola vez
- * y resuelve las ilustraciones por nombre.
+ * Repositorio local de lugares turísticos. Lee assets/places.json una sola vez.
+ * Las imágenes se resuelven desde el catálogo de fotografías reales.
  */
 public final class PlaceRepository {
 
@@ -134,7 +132,6 @@ public final class PlaceRepository {
                         item.optString("idealFor"),
                         item.optString("shortDescription"),
                         item.optString("description"),
-                        resolveDrawable(context, item.optString("image")),
                         highlights,
                         item.optBoolean("featured")
                 ));
@@ -143,14 +140,5 @@ public final class PlaceRepository {
             throw new IllegalStateException("No se pudo leer " + ASSETS_FILE, e);
         }
         return result;
-    }
-
-    @SuppressLint("DiscouragedApi")
-    private int resolveDrawable(Context context, String name) {
-        if (name == null || name.isEmpty()) {
-            return 0;
-        }
-        Resources resources = context.getResources();
-        return resources.getIdentifier(name, "drawable", context.getPackageName());
     }
 }

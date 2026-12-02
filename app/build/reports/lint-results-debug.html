@@ -177,28 +177,31 @@ document.getElementById(id).style.display = 'none';
 <div class="mdl-layout mdl-js-layout mdl-layout--fixed-header">
   <header class="mdl-layout__header">
     <div class="mdl-layout__header-row">
-      <span class="mdl-layout-title">Lint Report: 49 warnings</span>
+      <span class="mdl-layout-title">Lint Report: 72 warnings</span>
       <div class="mdl-layout-spacer"></div>
-      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Fri Nov 27 20:30:06 BOT 2026 by AGP (9.2.1)</nav>
+      <nav class="mdl-navigation mdl-layout--large-screen-only">Check performed at Mon Nov 30 15:31:24 BOT 2026 by AGP (9.2.1)</nav>
     </div>
   </header>
   <div class="mdl-layout__drawer">
     <span class="mdl-layout-title">Issue Types</span>
     <nav class="mdl-navigation">
       <a class="mdl-navigation__link" href="#overview"><i class="material-icons">dashboard</i>Overview</a>
-      <a class="mdl-navigation__link" href="#DefaultLocale"><i class="material-icons warning-icon">warning</i>Implied default locale in case conversion (2)</a>
+      <a class="mdl-navigation__link" href="#DefaultLocale"><i class="material-icons warning-icon">warning</i>Implied default locale in case conversion (3)</a>
+      <a class="mdl-navigation__link" href="#ExifInterface"><i class="material-icons warning-icon">warning</i>Using <code>android.media.ExifInterface</code> (1)</a>
       <a class="mdl-navigation__link" href="#OldTargetApi"><i class="material-icons warning-icon">warning</i>Target SDK attribute is not targeting latest version (1)</a>
+      <a class="mdl-navigation__link" href="#VectorRaster"><i class="material-icons warning-icon">warning</i>Vector Image Generation (1)</a>
       <a class="mdl-navigation__link" href="#AndroidGradlePluginVersion"><i class="material-icons warning-icon">warning</i>Obsolete Android Gradle Plugin Version (2)</a>
       <a class="mdl-navigation__link" href="#GradleDependency"><i class="material-icons warning-icon">warning</i>Obsolete Gradle Dependency (5)</a>
       <a class="mdl-navigation__link" href="#NewerVersionAvailable"><i class="material-icons warning-icon">warning</i>Newer Library Versions Available (1)</a>
-      <a class="mdl-navigation__link" href="#PluralsCandidate"><i class="material-icons warning-icon">warning</i>Potential Plurals (1)</a>
-      <a class="mdl-navigation__link" href="#NotifyDataSetChanged"><i class="material-icons warning-icon">warning</i>Invalidating All RecyclerView Data (1)</a>
+      <a class="mdl-navigation__link" href="#Typos"><i class="material-icons warning-icon">warning</i>Spelling error (1)</a>
+      <a class="mdl-navigation__link" href="#PluralsCandidate"><i class="material-icons warning-icon">warning</i>Potential Plurals (5)</a>
+      <a class="mdl-navigation__link" href="#NotifyDataSetChanged"><i class="material-icons warning-icon">warning</i>Invalidating All RecyclerView Data (5)</a>
       <a class="mdl-navigation__link" href="#DisableBaselineAlignment"><i class="material-icons warning-icon">warning</i>Missing <code>baselineAligned</code> attribute (3)</a>
-      <a class="mdl-navigation__link" href="#Overdraw"><i class="material-icons warning-icon">warning</i>Overdraw: Painting regions more than once (2)</a>
+      <a class="mdl-navigation__link" href="#Overdraw"><i class="material-icons warning-icon">warning</i>Overdraw: Painting regions more than once (8)</a>
       <a class="mdl-navigation__link" href="#UnusedResources"><i class="material-icons warning-icon">warning</i>Unused resources (16)</a>
       <a class="mdl-navigation__link" href="#UselessParent"><i class="material-icons warning-icon">warning</i>Unnecessary parent layout (2)</a>
       <a class="mdl-navigation__link" href="#TooManyViews"><i class="material-icons warning-icon">warning</i>Layout has too many views (1)</a>
-      <a class="mdl-navigation__link" href="#SmallSp"><i class="material-icons warning-icon">warning</i>Text size is too small (7)</a>
+      <a class="mdl-navigation__link" href="#SmallSp"><i class="material-icons warning-icon">warning</i>Text size is too small (12)</a>
       <a class="mdl-navigation__link" href="#ClickableViewAccessibility"><i class="material-icons warning-icon">warning</i>Accessibility in Custom Views (2)</a>
       <a class="mdl-navigation__link" href="#SetTextI18n"><i class="material-icons warning-icon">warning</i>TextView Internationalization (3)</a>
     </nav>
@@ -216,11 +219,17 @@ document.getElementById(id).style.display = 'none';
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Correctness">Correctness</a>
 </td></tr>
 <tr>
-<td class="countColumn">2</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">3</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#DefaultLocale">DefaultLocale</a>: Implied default locale in case conversion</td></tr>
 <tr>
 <td class="countColumn">1</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<a href="#ExifInterface">ExifInterface</a>: Using <code>android.media.ExifInterface</code></td></tr>
+<tr>
+<td class="countColumn">1</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#OldTargetApi">OldTargetApi</a>: Target SDK attribute is not targeting latest version</td></tr>
+<tr>
+<td class="countColumn">1</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<a href="#VectorRaster">VectorRaster</a>: Vector Image Generation</td></tr>
 <tr>
 <td class="countColumn">2</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#AndroidGradlePluginVersion">AndroidGradlePluginVersion</a>: Obsolete Android Gradle Plugin Version</td></tr>
@@ -234,17 +243,20 @@ document.getElementById(id).style.display = 'none';
 </td></tr>
 <tr>
 <td class="countColumn">1</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<a href="#Typos">Typos</a>: Spelling error</td></tr>
+<tr>
+<td class="countColumn">5</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#PluralsCandidate">PluralsCandidate</a>: Potential Plurals</td></tr>
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Performance">Performance</a>
 </td></tr>
 <tr>
-<td class="countColumn">1</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">5</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#NotifyDataSetChanged">NotifyDataSetChanged</a>: Invalidating All RecyclerView Data</td></tr>
 <tr>
 <td class="countColumn">3</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#DisableBaselineAlignment">DisableBaselineAlignment</a>: Missing <code>baselineAligned</code> attribute</td></tr>
 <tr>
-<td class="countColumn">2</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">8</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#Overdraw">Overdraw</a>: Overdraw: Painting regions more than once</td></tr>
 <tr>
 <td class="countColumn">16</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
@@ -258,7 +270,7 @@ document.getElementById(id).style.display = 'none';
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Usability">Usability</a>
 </td></tr>
 <tr>
-<td class="countColumn">7</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
+<td class="countColumn">12</td><td class="issueColumn"><i class="material-icons warning-icon">warning</i>
 <a href="#SmallSp">SmallSp</a>: Text size is too small</td></tr>
 <tr><td class="countColumn"></td><td class="categoryColumn"><a href="#Accessibility">Accessibility</a>
 </td></tr>
@@ -291,24 +303,34 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
-<span class="location"><a href="../../src/main/java/com/atajo/app/ui/route/RouteFragment.java">../../src/main/java/com/atajo/app/ui/route/RouteFragment.java</a>:441</span>: <span class="message">Implicitly using the default locale is a common source of bugs: Use <code>String.format(Locale, ...)</code> instead</span><br /><pre class="errorlines">
-<span class="lineno">  438 </span>        <span class="keyword">if</span> (cost == <span class="keyword">null</span>) {
-<span class="lineno">  439 </span>            <span class="keyword">return</span> getString(R.string.route_cost_unavailable);
-<span class="lineno">  440 </span>        }
-<span class="caretline"><span class="lineno">  441 </span>        <span class="keyword">return</span> <span class="warning">String.format(<span class="string">"Bs %,.2f"</span>, cost)</span>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  442 </span>    }
-<span class="lineno">  443 </span>
-<span class="lineno">  444 </span>    <span class="javadoc">/**
+<span class="location"><a href="../../src/main/java/com/atajo/app/data/cloudinary/CloudinaryConfig.java">../../src/main/java/com/atajo/app/data/cloudinary/CloudinaryConfig.java</a>:47</span>: <span class="message">Implicitly using the default locale is a common source of bugs: Use <code>toUpperCase(Locale)</code> instead. For strings meant to be internal use <code>Locale.ROOT</code>, otherwise <code>Locale.getDefault()</code>.</span><br /><pre class="errorlines">
+<span class="lineno"> 44 </span>        <span class="keyword">if</span> (value == <span class="keyword">null</span> || value.isEmpty()) {
+<span class="lineno"> 45 </span>            <span class="keyword">return</span> <span class="keyword">false</span>;
+<span class="lineno"> 46 </span>        }
+<span class="caretline"><span class="lineno"> 47 </span>        String upper = value.<span class="warning">toUpperCase</span>();&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 48 </span>        <span class="keyword">return</span> !upper.contains(<span class="string">"REPLACE"</span>)
+<span class="lineno"> 49 </span>                &amp;&amp; !upper.contains(<span class="string">"CHANGE_ME"</span>)
+<span class="lineno"> 50 </span>                &amp;&amp; !upper.contains(<span class="string">"YOUR_"</span>)
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/atajo/app/ui/route/RouteFragment.java">../../src/main/java/com/atajo/app/ui/route/RouteFragment.java</a>:446</span>: <span class="message">Implicitly using the default locale is a common source of bugs: Use <code>String.format(Locale, ...)</code> instead</span><br /><pre class="errorlines">
+<span class="lineno">  443 </span>        <span class="keyword">if</span> (cost == <span class="keyword">null</span>) {
+<span class="lineno">  444 </span>            <span class="keyword">return</span> getString(R.string.route_cost_unavailable);
+<span class="lineno">  445 </span>        }
+<span class="caretline"><span class="lineno">  446 </span>        <span class="keyword">return</span> <span class="warning">String.format(<span class="string">"Bs %,.2f"</span>, cost)</span>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  447 </span>    }
+<span class="lineno">  448 </span>
+<span class="lineno">  449 </span>    <span class="javadoc">/**
 </span></pre>
 
-<span class="location"><a href="../../src/main/java/com/atajo/app/ui/route/RouteFragment.java">../../src/main/java/com/atajo/app/ui/route/RouteFragment.java</a>:1197</span>: <span class="message">Implicitly using the default locale is a common source of bugs: Use <code>String.format(Locale, ...)</code> instead</span><br /><pre class="errorlines">
-<span class="lineno"> 1194 </span>            String meta = formatDistance(seg.getDistanceMeters()) + <span class="string">" · "</span>
-<span class="lineno"> 1195 </span>                    + seg.getDurationMinutes() + <span class="string">" min"</span>;
-<span class="lineno"> 1196 </span>            <span class="keyword">if</span> (seg.getCost() != <span class="keyword">null</span> &amp;&amp; seg.getCost() > <span class="number">0</span>) {
-<span class="caretline"><span class="lineno"> 1197 </span>                meta += <span class="warning">String.format(<span class="string">" · Bs %,.2f"</span>, seg.getCost())</span>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 1198 </span>            }
-<span class="lineno"> 1199 </span>            <span class="keyword">if</span> (seg.getFareStatus() == FareStatus.ESTIMADO) {
-<span class="lineno"> 1200 </span>                meta += <span class="string">" · "</span> + getString(R.string.fare_status_estimado);
+<span class="location"><a href="../../src/main/java/com/atajo/app/ui/route/RouteFragment.java">../../src/main/java/com/atajo/app/ui/route/RouteFragment.java</a>:1240</span>: <span class="message">Implicitly using the default locale is a common source of bugs: Use <code>String.format(Locale, ...)</code> instead</span><br /><pre class="errorlines">
+<span class="lineno"> 1237 </span>            String meta = formatDistance(seg.getDistanceMeters()) + <span class="string">" · "</span>
+<span class="lineno"> 1238 </span>                    + seg.getDurationMinutes() + <span class="string">" min"</span>;
+<span class="lineno"> 1239 </span>            <span class="keyword">if</span> (seg.getCost() != <span class="keyword">null</span> &amp;&amp; seg.getCost() > <span class="number">0</span>) {
+<span class="caretline"><span class="lineno"> 1240 </span>                meta += <span class="warning">String.format(<span class="string">" · Bs %,.2f"</span>, seg.getCost())</span>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 1241 </span>            }
+<span class="lineno"> 1242 </span>            <span class="keyword">if</span> (seg.getFareStatus() == FareStatus.ESTIMADO) {
+<span class="lineno"> 1243 </span>                meta += <span class="string">" · "</span> + getString(R.string.fare_status_estimado);
 </pre>
 
 </div>
@@ -339,6 +361,51 @@ To suppress this error, use the issue id "DefaultLocale" as explained in the <a 
               <div class="mdl-card__actions mdl-card--border">
 <button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="explanationDefaultLocaleLink" onclick="reveal('explanationDefaultLocale');">
 Explain</button><button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="DefaultLocaleCardLink" onclick="hideid('DefaultLocaleCard');">
+Dismiss</button>            </div>
+            </div>
+          </section><a name="ExifInterface"></a>
+<section class="section--center mdl-grid mdl-grid--no-spacing mdl-shadow--2dp" id="ExifInterfaceCard" style="display: block;">
+            <div class="mdl-card mdl-cell mdl-cell--12-col">
+  <div class="mdl-card__title">
+    <h2 class="mdl-card__title-text">Using android.media.ExifInterface</h2>
+  </div>
+              <div class="mdl-card__supporting-text">
+<div class="issue">
+<div class="warningslist">
+<span class="location"><a href="../../src/main/java/com/atajo/app/data/cloudinary/ImagePreparer.java">../../src/main/java/com/atajo/app/data/cloudinary/ImagePreparer.java</a>:9</span>: <span class="message">Avoid using <code>android.media.ExifInterface</code>; use <code>androidx.exifinterface.media.ExifInterface</code> instead</span><br /><pre class="errorlines">
+<span class="lineno">   6 </span><span class="keyword">import</span> android.graphics.Canvas;
+<span class="lineno">   7 </span><span class="keyword">import</span> android.graphics.Color;
+<span class="lineno">   8 </span><span class="keyword">import</span> android.graphics.Matrix;
+<span class="caretline"><span class="lineno">   9 </span><span class="keyword">import</span> <span class="warning">android.media.ExifInterface</span>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  10 </span><span class="keyword">import</span> android.net.Uri;
+<span class="lineno">  11 </span>
+<span class="lineno">  12 </span><span class="keyword">import</span> java.io.ByteArrayOutputStream;
+</pre>
+
+</div>
+<div class="metadata"><div class="explanation" id="explanationExifInterface" style="display: none;">
+The <code>android.media.ExifInterface</code> implementation has some known security bugs in older versions of Android. There is a new implementation available of this library in the support library, which is preferable.<br/>To suppress this error, use the issue id "ExifInterface" as explained in the <a href="#SuppressInfo">Suppressing Warnings and Errors</a> section.<br/>
+<br/></div>
+</div>
+</div>
+<div class="chips">
+<span class="mdl-chip">
+    <span class="mdl-chip__text">ExifInterface</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Correctness</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Warning</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Priority 6/10</span>
+</span>
+</div>
+              </div>
+              <div class="mdl-card__actions mdl-card--border">
+<button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="explanationExifInterfaceLink" onclick="reveal('explanationExifInterface');">
+Explain</button><button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="ExifInterfaceCardLink" onclick="hideid('ExifInterfaceCard');">
 Dismiss</button>            </div>
             </div>
           </section><a name="OldTargetApi"></a>
@@ -390,6 +457,53 @@ To suppress this error, use the issue id "OldTargetApi" as explained in the <a h
               <div class="mdl-card__actions mdl-card--border">
 <button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="explanationOldTargetApiLink" onclick="reveal('explanationOldTargetApi');">
 Explain</button><button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="OldTargetApiCardLink" onclick="hideid('OldTargetApiCard');">
+Dismiss</button>            </div>
+            </div>
+          </section><a name="VectorRaster"></a>
+<section class="section--center mdl-grid mdl-grid--no-spacing mdl-shadow--2dp" id="VectorRasterCard" style="display: block;">
+            <div class="mdl-card mdl-cell mdl-cell--12-col">
+  <div class="mdl-card__title">
+    <h2 class="mdl-card__title-text">Vector Image Generation</h2>
+  </div>
+              <div class="mdl-card__supporting-text">
+<div class="issue">
+<div class="warningslist">
+<span class="location"><a href="../../src/main/res/drawable/bg_placeholder_place.xml">../../src/main/res/drawable/bg_placeholder_place.xml</a>:4</span>: <span class="message">Limit vector icons sizes to 200×200 to keep icon drawing fast; see <a href="https://developer.android.com/studio/write/vector-asset-studio#when">https://developer.android.com/studio/write/vector-asset-studio#when</a> for more</span><br /><pre class="errorlines">
+<span class="lineno">  1 </span><span class="prologue">&lt;?xml version="1.0" encoding="utf-8"?></span>
+<span class="lineno">  2 </span><span class="tag">&lt;vector</span><span class="attribute"> </span><span class="prefix">xmlns:</span><span class="attribute">android</span>=<span class="value">"http://schemas.android.com/apk/res/android"</span>
+<span class="lineno">  3 </span>    <span class="prefix">xmlns:</span><span class="attribute">aapt</span>=<span class="value">"http://schemas.android.com/aapt"</span>
+<span class="caretline"><span class="lineno">  4 </span>    <span class="prefix">android:</span><span class="attribute">width</span>=<span class="value">"</span><span class="warning"><span class="value">400dp</span></span><span class="value">"</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  5 </span>    <span class="prefix">android:</span><span class="attribute">height</span>=<span class="value">"240dp"</span>
+<span class="lineno">  6 </span>    <span class="prefix">android:</span><span class="attribute">viewportWidth</span>=<span class="value">"400"</span>
+<span class="lineno">  7 </span>    <span class="prefix">android:</span><span class="attribute">viewportHeight</span>=<span class="value">"240"</span>>
+</pre>
+
+</div>
+<div class="metadata"><div class="explanation" id="explanationVectorRaster" style="display: none;">
+Vector icons require API 21 or API 24 depending on used features, but when <code>minSdkVersion</code> is less than 21 or 24 and Android Gradle plugin 1.4 or higher is used, a vector drawable placed in the <code>drawable</code> folder is automatically moved to <code>drawable-anydpi-v21</code> or <code>drawable-anydpi-v24</code> and bitmap images are generated for different screen resolutions for backwards compatibility.<br/>
+<br/>
+However, there are some limitations to this raster image generation, and this lint check flags elements and attributes that are not fully supported. You should manually check whether the generated output is acceptable for those older devices.<br/>To suppress this error, use the issue id "VectorRaster" as explained in the <a href="#SuppressInfo">Suppressing Warnings and Errors</a> section.<br/>
+<br/></div>
+</div>
+</div>
+<div class="chips">
+<span class="mdl-chip">
+    <span class="mdl-chip__text">VectorRaster</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Correctness</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Warning</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Priority 5/10</span>
+</span>
+</div>
+              </div>
+              <div class="mdl-card__actions mdl-card--border">
+<button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="explanationVectorRasterLink" onclick="reveal('explanationVectorRaster');">
+Explain</button><button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="VectorRasterCardLink" onclick="hideid('VectorRasterCard');">
 Dismiss</button>            </div>
             </div>
           </section><a name="AndroidGradlePluginVersion"></a>
@@ -580,7 +694,55 @@ Dismiss</button>            </div>
             </div>
           </section>
 <a name="Correctness:Messages"></a>
-<a name="PluralsCandidate"></a>
+<a name="Typos"></a>
+<section class="section--center mdl-grid mdl-grid--no-spacing mdl-shadow--2dp" id="TyposCard" style="display: block;">
+            <div class="mdl-card mdl-cell mdl-cell--12-col">
+  <div class="mdl-card__title">
+    <h2 class="mdl-card__title-text">Spelling error</h2>
+  </div>
+              <div class="mdl-card__supporting-text">
+<div class="issue">
+<div class="warningslist">
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:103</span>: <span class="message">"asume" is a common misspelling; did you mean "assume"?</span><br /><pre class="errorlines">
+<span class="lineno"> 100 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_baseline_mean_format"</span>>Media: MAE %1$.3f min · R² %2$.3f<span class="tag">&lt;/string></span>
+<span class="lineno"> 101 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_baseline_heuristic_format"</span>>Heurística: MAE %1$.3f min · R² %2$.3f<span class="tag">&lt;/string></span>
+<span class="lineno"> 102 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_conditions_title"</span>>Condiciones<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 103 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_conditions_text"</span>>Hora pico simulada: %1$s\nLluvia no estimada ni consultada; se <span class="warning">asume</span> sin lluvia.<span class="tag">&lt;/string></span></span>
+<span class="lineno"> 104 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_yes"</span>>sí<span class="tag">&lt;/string></span>
+<span class="lineno"> 105 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_no"</span>>no<span class="tag">&lt;/string></span>
+<span class="lineno"> 106 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_weights_title"</span>>Parámetros aprendidos<span class="tag">&lt;/string></span></pre>
+
+</div>
+<div class="metadata"><div class="explanation" id="explanationTypos" style="display: none;">
+This check looks through the string definitions, and if it finds any words that look like likely misspellings, they are flagged.<br/>Note: This issue has an associated quickfix operation in Android Studio and IntelliJ IDEA.<br>
+To suppress this error, use the issue id "Typos" as explained in the <a href="#SuppressInfo">Suppressing Warnings and Errors</a> section.<br/>
+<br/></div>
+</div>
+</div>
+<div class="chips">
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Typos</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Messages</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Correctness</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Warning</span>
+</span>
+<span class="mdl-chip">
+    <span class="mdl-chip__text">Priority 7/10</span>
+</span>
+</div>
+              </div>
+              <div class="mdl-card__actions mdl-card--border">
+<button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="explanationTyposLink" onclick="reveal('explanationTypos');">
+Explain</button><button class="mdl-button mdl-js-button mdl-js-ripple-effect" id="TyposCardLink" onclick="hideid('TyposCard');">
+Dismiss</button>            </div>
+            </div>
+          </section><a name="PluralsCandidate"></a>
 <section class="section--center mdl-grid mdl-grid--no-spacing mdl-shadow--2dp" id="PluralsCandidateCard" style="display: block;">
             <div class="mdl-card mdl-cell mdl-cell--12-col">
   <div class="mdl-card__title">
@@ -589,14 +751,49 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:44</span>: <span class="message">Formatting %d followed by words ("transbordos"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
-<span class="lineno">  41 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_transport_required"</span>>Selecciona al menos un medio de transporte<span class="tag">&lt;/string></span>
-<span class="lineno">  42 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_no_results"</span>>No se encontró una ruta accesible con los transportes seleccionados.<span class="tag">&lt;/string></span>
-<span class="lineno">  43 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_time_format"</span>>%1$d min<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  44 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_cost_transfers_format"</span>>Bs %1$,.2f · %2$d transbordos<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  45 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_cost_one_transfer_format"</span>>Bs %1$,.2f · 1 transbordo<span class="tag">&lt;/string></span>
-<span class="lineno">  46 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_cost_no_transfers_format"</span>>Bs %1$,.2f · directo<span class="tag">&lt;/string></span>
-<span class="lineno">  47 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_distance_meters_format"</span>>%1$d m<span class="tag">&lt;/string></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:47</span>: <span class="message">Formatting %d followed by words ("transbordos"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno">  44 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_transport_required"</span>>Selecciona al menos un medio de transporte<span class="tag">&lt;/string></span>
+<span class="lineno">  45 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_no_results"</span>>No se encontró una ruta accesible con los transportes seleccionados.<span class="tag">&lt;/string></span>
+<span class="lineno">  46 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_time_format"</span>>%1$d min<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno">  47 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_cost_transfers_format"</span>>Bs %1$,.2f · %2$d transbordos<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  48 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_cost_one_transfer_format"</span>>Bs %1$,.2f · 1 transbordo<span class="tag">&lt;/string></span>
+<span class="lineno">  49 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_cost_no_transfers_format"</span>>Bs %1$,.2f · directo<span class="tag">&lt;/string></span>
+<span class="lineno">  50 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_distance_meters_format"</span>>%1$d m<span class="tag">&lt;/string></span></pre>
+
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:96</span>: <span class="message">Formatting %d followed by words ("muestras"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno">  93 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_status_active"</span>>Modelo activo<span class="tag">&lt;/string></span>
+<span class="lineno">  94 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_status_inactive"</span>>Modelo desactivado<span class="tag">&lt;/string></span>
+<span class="lineno">  95 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_model_format"</span>>Modelo: %1$s<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno">  96 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_dataset_format"</span>>Dataset simulado: %1$d muestras · %2$d train / %3$d test<span class="tag">&lt;/string></span></span></span>
+<span class="lineno">  97 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_metrics_title"</span>>Evaluación en test<span class="tag">&lt;/string></span>
+<span class="lineno">  98 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_metrics_format"</span>>MAE %1$.3f min · RMSE %2$.3f min · R² %3$.3f<span class="tag">&lt;/string></span>
+<span class="lineno">  99 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"model_sheet_baselines_title"</span>>Comparación con baselines<span class="tag">&lt;/string></span></pre>
+
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:235</span>: <span class="message">Formatting %d followed by words ("fotos"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno"> 232 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_login_message"</span>>Puedes explorar las galerías sin cuenta, pero necesitas iniciar sesión para subir fotografías.<span class="tag">&lt;/string></span>
+<span class="lineno"> 233 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_login_action"</span>>Iniciar sesión<span class="tag">&lt;/string></span>
+<span class="lineno"> 234 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_title"</span>>Agregar fotografías<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 235 </span>  <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_subtitle"</span>>Se subirán %1$d fotos a la galería de %2$s.<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 236 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_confirm"</span>>Subir %1$d fotos<span class="tag">&lt;/string></span>
+<span class="lineno"> 237 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_cancel"</span>>Cancelar<span class="tag">&lt;/string></span>
+<span class="lineno"> 238 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_progress"</span>>Subiendo %1$d de %2$d…<span class="tag">&lt;/string></span></pre>
+
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:236</span>: <span class="message">Formatting %d followed by words ("fotos"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno"> 233 </span>   <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_login_action"</span>>Iniciar sesión<span class="tag">&lt;/string></span>
+<span class="lineno"> 234 </span>   <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_title"</span>>Agregar fotografías<span class="tag">&lt;/string></span>
+<span class="lineno"> 235 </span>   <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_subtitle"</span>>Se subirán %1$d fotos a la galería de %2$s.<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 236 </span>   <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_confirm"</span>>Subir %1$d fotos<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 237 </span>   <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_cancel"</span>>Cancelar<span class="tag">&lt;/string></span>
+<span class="lineno"> 238 </span>   <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_progress"</span>>Subiendo %1$d de %2$d…<span class="tag">&lt;/string></span>
+<span class="lineno"> 239 </span>   <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_done"</span>>Fotos agregadas: %1$d<span class="tag">&lt;/string></span></pre>
+
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:251</span>: <span class="message">Formatting %d followed by words ("fotos"): This should probably be a plural rather than a string</span><br /><pre class="errorlines">
+<span class="lineno"> 248 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_error"</span>>No se pudo cargar la imagen.<span class="tag">&lt;/string></span>
+<span class="lineno"> 249 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"profile_contributions_title"</span>>Mis aportes<span class="tag">&lt;/string></span>
+<span class="lineno"> 250 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"profile_contributions_empty"</span>>Aún no has aportado fotografías. Explora Turismo y comparte una.<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 251 </span>    <span class="warning"><span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"profile_contributions_count"</span>>%1$d fotos<span class="tag">&lt;/string></span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 252 </span><span class="tag">&lt;/resources></span>
+</pre>
 
 </div>
 <div class="metadata"><div class="explanation" id="explanationPluralsCandidate" style="display: none;">
@@ -654,14 +851,50 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
-<span class="location"><a href="../../src/main/java/com/atajo/app/ui/tourism/PlaceAdapter.java">../../src/main/java/com/atajo/app/ui/tourism/PlaceAdapter.java</a>:41</span>: <span class="message">It will always be more efficient to use more specific change events if you can. Rely on <code>notifyDataSetChanged</code> as a last resort.</span><br /><pre class="errorlines">
-<span class="lineno"> 38 </span>    <span class="keyword">public</span> <span class="keyword">void</span> submitList(List&lt;Place> newPlaces) {
-<span class="lineno"> 39 </span>        places.clear();
-<span class="lineno"> 40 </span>        places.addAll(newPlaces);
-<span class="caretline"><span class="lineno"> 41 </span>        <span class="warning">notifyDataSetChanged()</span>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 42 </span>    }
-<span class="lineno"> 43 </span>
-<span class="lineno"> 44 </span>    <span class="annotation">@NonNull</span></pre>
+<span class="location"><a href="../../src/main/java/com/atajo/app/ui/profile/ContributionAdapter.java">../../src/main/java/com/atajo/app/ui/profile/ContributionAdapter.java</a>:57</span>: <span class="message">It will always be more efficient to use more specific change events if you can. Rely on <code>notifyDataSetChanged</code> as a last resort.</span><br /><pre class="errorlines">
+<span class="lineno">  54 </span>        <span class="keyword">if</span> (newItems != <span class="keyword">null</span>) {
+<span class="lineno">  55 </span>            items.addAll(newItems);
+<span class="lineno">  56 </span>        }
+<span class="caretline"><span class="lineno">  57 </span>        <span class="warning">notifyDataSetChanged()</span>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  58 </span>    }
+<span class="lineno">  59 </span>
+<span class="lineno">  60 </span>    <span class="annotation">@NonNull</span></pre>
+
+<span class="location"><a href="../../src/main/java/com/atajo/app/ui/tourism/GalleryAdapter.java">../../src/main/java/com/atajo/app/ui/tourism/GalleryAdapter.java</a>:55</span>: <span class="message">It will always be more efficient to use more specific change events if you can. Rely on <code>notifyDataSetChanged</code> as a last resort.</span><br /><pre class="errorlines">
+<span class="lineno">  52 </span>        <span class="keyword">if</span> (newPhotos != <span class="keyword">null</span>) {
+<span class="lineno">  53 </span>            photos.addAll(newPhotos);
+<span class="lineno">  54 </span>        }
+<span class="caretline"><span class="lineno">  55 </span>        <span class="warning">notifyDataSetChanged()</span>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  56 </span>    }
+<span class="lineno">  57 </span>
+<span class="lineno">  58 </span>    <span class="annotation">@NonNull</span></pre>
+
+<span class="location"><a href="../../src/main/java/com/atajo/app/ui/home/HomeFragment.java">../../src/main/java/com/atajo/app/ui/home/HomeFragment.java</a>:93</span>: <span class="message">It will always be more efficient to use more specific change events if you can. Rely on <code>notifyDataSetChanged</code> as a last resort.</span><br /><pre class="errorlines">
+<span class="lineno">  90 </span>            }
+<span class="lineno">  91 </span>        }
+<span class="lineno">  92 </span>        <span class="keyword">if</span> (featuredAdapter != <span class="keyword">null</span>) {
+<span class="caretline"><span class="lineno">  93 </span>            <span class="warning">featuredAdapter.notifyDataSetChanged()</span>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  94 </span>        }
+<span class="lineno">  95 </span>    }
+</pre>
+
+<span class="location"><a href="../../src/main/java/com/atajo/app/ui/tourism/PlaceAdapter.java">../../src/main/java/com/atajo/app/ui/tourism/PlaceAdapter.java</a>:55</span>: <span class="message">It will always be more efficient to use more specific change events if you can. Rely on <code>notifyDataSetChanged</code> as a last resort.</span><br /><pre class="errorlines">
+<span class="lineno">  52 </span>    <span class="keyword">public</span> <span class="keyword">void</span> submitList(List&lt;Place> newPlaces) {
+<span class="lineno">  53 </span>        places.clear();
+<span class="lineno">  54 </span>        places.addAll(newPlaces);
+<span class="caretline"><span class="lineno">  55 </span>        <span class="warning">notifyDataSetChanged()</span>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  56 </span>    }
+<span class="lineno">  57 </span>
+<span class="lineno">  58 </span>    <span class="annotation">@NonNull</span></pre>
+
+<span class="location"><a href="../../src/main/java/com/atajo/app/ui/tourism/TourismFragment.java">../../src/main/java/com/atajo/app/ui/tourism/TourismFragment.java</a>:304</span>: <span class="message">It will always be more efficient to use more specific change events if you can. Rely on <code>notifyDataSetChanged</code> as a last resort.</span><br /><pre class="errorlines">
+<span class="lineno"> 301 </span>        }
+<span class="lineno"> 302 </span>        <span class="comment">// Refresca las portadas por si se aportó una foto nueva.</span>
+<span class="lineno"> 303 </span>        <span class="keyword">if</span> (adapter != <span class="keyword">null</span>) {
+<span class="caretline"><span class="lineno"> 304 </span>            <span class="warning">adapter.notifyDataSetChanged()</span>;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 305 </span>        }
+<span class="lineno"> 306 </span>    }
+</pre>
 
 </div>
 <div class="metadata"><div class="explanation" id="explanationNotifyDataSetChanged" style="display: none;">
@@ -768,11 +1001,65 @@ Dismiss</button>            </div>
 <span class="lineno">  9 </span>
 <span class="lineno"> 10 </span>    <span class="tag">&lt;androidx.fragment.app.FragmentContainerView</span></pre>
 
+<span class="location"><a href="../../src/main/res/layout/bottom_sheet_model_info.xml">../../src/main/res/layout/bottom_sheet_model_info.xml</a>:6</span>: <span class="message">Possible overdraw: Root element paints background <code>@color/surface_card</code> with a theme that also paints a background (inferred theme is <code>@style/Theme.Atajo</code>)</span><br /><pre class="errorlines">
+<span class="lineno">   3 </span>    <span class="prefix">xmlns:</span><span class="attribute">app</span>=<span class="value">"http://schemas.android.com/apk/res-auto"</span>
+<span class="lineno">   4 </span>    <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span>
+<span class="lineno">   5 </span>    <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"wrap_content"</span>
+<span class="caretline"><span class="lineno">   6 </span>    <span class="warning"><span class="prefix">android:</span><span class="attribute">background</span>=<span class="value">"@color/surface_card"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">   7 </span>    <span class="prefix">android:</span><span class="attribute">fillViewport</span>=<span class="value">"true"</span>>
+<span class="lineno">   8 </span>
+<span class="lineno">   9 </span>    <span class="tag">&lt;LinearLayout</span></pre>
+
+<span class="location"><a href="../../src/main/res/layout/dialog_photo_viewer.xml">../../src/main/res/layout/dialog_photo_viewer.xml</a>:6</span>: <span class="message">Possible overdraw: Root element paints background <code>#FF000000</code> with a theme that also paints a background (inferred theme is <code>@style/Theme.Atajo</code>)</span><br /><pre class="errorlines">
+<span class="lineno">  3 </span>    <span class="prefix">xmlns:</span><span class="attribute">app</span>=<span class="value">"http://schemas.android.com/apk/res-auto"</span>
+<span class="lineno">  4 </span>    <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span>
+<span class="lineno">  5 </span>    <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"match_parent"</span>
+<span class="caretline"><span class="lineno">  6 </span>    <span class="warning"><span class="prefix">android:</span><span class="attribute">background</span>=<span class="value">"#FF000000"</span></span>>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  7 </span>
+<span class="lineno">  8 </span>    <span class="tag">&lt;ImageView</span><span class="attribute">
+</span><span class="lineno">  9 </span><span class="attribute">        </span><span class="prefix">android:</span><span class="attribute">id</span>=<span class="value">"@+id/iv_photo"</span></pre>
+
+<span class="location"><a href="../../src/main/res/layout/fragment_login.xml">../../src/main/res/layout/fragment_login.xml</a>:6</span>: <span class="message">Possible overdraw: Root element paints background <code>@color/brand_deep</code> with a theme that also paints a background (inferred theme is <code>@style/Theme.Atajo</code>)</span><br /><pre class="errorlines">
+<span class="lineno">   3 </span>    <span class="prefix">xmlns:</span><span class="attribute">app</span>=<span class="value">"http://schemas.android.com/apk/res-auto"</span>
+<span class="lineno">   4 </span>    <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span>
+<span class="lineno">   5 </span>    <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"match_parent"</span>
+<span class="caretline"><span class="lineno">   6 </span>    <span class="warning"><span class="prefix">android:</span><span class="attribute">background</span>=<span class="value">"@color/brand_deep"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">   7 </span>    <span class="prefix">android:</span><span class="attribute">clipToPadding</span>=<span class="value">"false"</span>
+<span class="lineno">   8 </span>    <span class="prefix">android:</span><span class="attribute">fillViewport</span>=<span class="value">"true"</span>>
+</pre>
+
 <span class="location"><a href="../../src/main/res/layout/fragment_place_detail.xml">../../src/main/res/layout/fragment_place_detail.xml</a>:6</span>: <span class="message">Possible overdraw: Root element paints background <code>@color/surface_bg</code> with a theme that also paints a background (inferred theme is <code>@style/Theme.Atajo</code>)</span><br /><pre class="errorlines">
 <span class="lineno">   3 </span>    <span class="prefix">xmlns:</span><span class="attribute">app</span>=<span class="value">"http://schemas.android.com/apk/res-auto"</span>
 <span class="lineno">   4 </span>    <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span>
 <span class="lineno">   5 </span>    <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"match_parent"</span>
 <span class="caretline"><span class="lineno">   6 </span>    <span class="warning"><span class="prefix">android:</span><span class="attribute">background</span>=<span class="value">"@color/surface_bg"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">   7 </span>    <span class="prefix">android:</span><span class="attribute">clipToPadding</span>=<span class="value">"false"</span>
+<span class="lineno">   8 </span>    <span class="prefix">android:</span><span class="attribute">fillViewport</span>=<span class="value">"true"</span>>
+</pre>
+
+<span class="location"><a href="../../src/main/res/layout/fragment_place_gallery.xml">../../src/main/res/layout/fragment_place_gallery.xml</a>:6</span>: <span class="message">Possible overdraw: Root element paints background <code>@color/surface_bg</code> with a theme that also paints a background (inferred theme is <code>@style/Theme.Atajo</code>)</span><br /><pre class="errorlines">
+<span class="lineno">   3 </span>    <span class="prefix">xmlns:</span><span class="attribute">app</span>=<span class="value">"http://schemas.android.com/apk/res-auto"</span>
+<span class="lineno">   4 </span>    <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span>
+<span class="lineno">   5 </span>    <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"match_parent"</span>
+<span class="caretline"><span class="lineno">   6 </span>    <span class="warning"><span class="prefix">android:</span><span class="attribute">background</span>=<span class="value">"@color/surface_bg"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">   7 </span>    <span class="prefix">android:</span><span class="attribute">orientation</span>=<span class="value">"vertical"</span>>
+<span class="lineno">   8 </span>
+<span class="lineno">   9 </span>    <span class="tag">&lt;FrameLayout</span></pre>
+
+<span class="location"><a href="../../src/main/res/layout/fragment_profile.xml">../../src/main/res/layout/fragment_profile.xml</a>:6</span>: <span class="message">Possible overdraw: Root element paints background <code>@color/brand_deep</code> with a theme that also paints a background (inferred theme is <code>@style/Theme.Atajo</code>)</span><br /><pre class="errorlines">
+<span class="lineno">   3 </span>    <span class="prefix">xmlns:</span><span class="attribute">app</span>=<span class="value">"http://schemas.android.com/apk/res-auto"</span>
+<span class="lineno">   4 </span>    <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span>
+<span class="lineno">   5 </span>    <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"match_parent"</span>
+<span class="caretline"><span class="lineno">   6 </span>    <span class="warning"><span class="prefix">android:</span><span class="attribute">background</span>=<span class="value">"@color/brand_deep"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">   7 </span>    <span class="prefix">android:</span><span class="attribute">clipToPadding</span>=<span class="value">"false"</span>
+<span class="lineno">   8 </span>    <span class="prefix">android:</span><span class="attribute">fillViewport</span>=<span class="value">"true"</span>>
+</pre>
+
+<span class="location"><a href="../../src/main/res/layout/fragment_register.xml">../../src/main/res/layout/fragment_register.xml</a>:6</span>: <span class="message">Possible overdraw: Root element paints background <code>@color/brand_deep</code> with a theme that also paints a background (inferred theme is <code>@style/Theme.Atajo</code>)</span><br /><pre class="errorlines">
+<span class="lineno">   3 </span>    <span class="prefix">xmlns:</span><span class="attribute">app</span>=<span class="value">"http://schemas.android.com/apk/res-auto"</span>
+<span class="lineno">   4 </span>    <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span>
+<span class="lineno">   5 </span>    <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"match_parent"</span>
+<span class="caretline"><span class="lineno">   6 </span>    <span class="warning"><span class="prefix">android:</span><span class="attribute">background</span>=<span class="value">"@color/brand_deep"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
 <span class="lineno">   7 </span>    <span class="prefix">android:</span><span class="attribute">clipToPadding</span>=<span class="value">"false"</span>
 <span class="lineno">   8 </span>    <span class="prefix">android:</span><span class="attribute">fillViewport</span>=<span class="value">"true"</span>>
 </pre>
@@ -834,131 +1121,133 @@ Dismiss</button>            </div>
 <span class="lineno">   4 </span>    <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"match_parent"</span>
 <span class="lineno">   5 </span>    <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"wrap_content"</span></pre>
 
-<span class="location"><a href="../../src/main/res/drawable/map_preview.xml">../../src/main/res/drawable/map_preview.xml</a>:2</span>: <span class="message">The resource <code>R.drawable.map_preview</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  1 </span><span class="prologue">&lt;?xml version="1.0" encoding="utf-8"?></span>
-<span class="caretline"><span class="lineno">  2 </span><span class="warning"><span class="tag">&lt;vector</span><span class="attribute"> </span><span class="prefix">xmlns:</span><span class="attribute">android</span>=<span class="value">"http://schemas.android.com/apk/res/android"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  3 </span>    <span class="prefix">xmlns:</span><span class="attribute">tools</span>=<span class="value">"http://schemas.android.com/tools"</span>
-<span class="lineno">  4 </span>    <span class="prefix">xmlns:</span><span class="attribute">aapt</span>=<span class="value">"http://schemas.android.com/aapt"</span>
-<span class="lineno">  5 </span>    <span class="prefix">android:</span><span class="attribute">width</span>=<span class="value">"400dp"</span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:54</span>: <span class="message">The resource <code>R.string.route_calculating</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno">  51 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_distance_km_format"</span>>%1$,.1f km<span class="tag">&lt;/string></span>
+<span class="lineno">  52 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_summary_badge_format"</span>>%1$s · %2$s<span class="tag">&lt;/string></span>
+<span class="lineno">  53 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_steps_title"</span>>Instrucciones del recorrido<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno">  54 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_calculating"</span></span>>Calculando mejores rutas…<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno">  55 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_view_on_map"</span>>Centrar ruta<span class="tag">&lt;/string></span>
+<span class="lineno">  56 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_plazas_title"</span>>Plazas<span class="tag">&lt;/string></span>
+<span class="lineno">  57 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_plazas_hint"</span>>Toca una plaza para usarla como destino.<span class="tag">&lt;/string></span></pre>
 
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:51</span>: <span class="message">The resource <code>R.string.route_calculating</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  48 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_distance_km_format"</span>>%1$,.1f km<span class="tag">&lt;/string></span>
-<span class="lineno">  49 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_summary_badge_format"</span>>%1$s · %2$s<span class="tag">&lt;/string></span>
-<span class="lineno">  50 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_steps_title"</span>>Instrucciones del recorrido<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  51 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_calculating"</span></span>>Calculando mejores rutas…<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  52 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_view_on_map"</span>>Centrar ruta<span class="tag">&lt;/string></span>
-<span class="lineno">  53 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_plazas_title"</span>>Plazas<span class="tag">&lt;/string></span>
-<span class="lineno">  54 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_plazas_hint"</span>>Toca una plaza para usarla como destino.<span class="tag">&lt;/string></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:84</span>: <span class="message">The resource <code>R.string.fare_note_card_teleferico</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno">  81 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_status_estimado"</span>>estimado<span class="tag">&lt;/string></span>
+<span class="lineno">  82 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_status_preferencial"</span>>preferencial<span class="tag">&lt;/string></span>
+<span class="lineno">  83 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_note_conservative"</span>>Los costos estimados se comparan de forma conservadora en «más económica».<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno">  84 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"fare_note_card_teleferico"</span></span>>El teleférico estudiantil requiere Tarjeta Estudiantil.<span class="tag">&lt;/string></span></span>
+<span class="lineno">  85 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_note_card_puma"</span>>PumaKatari universitario requiere Tarjeta Inteligente.<span class="tag">&lt;/string></span>
+<span class="lineno">  86 </span>
+<span class="lineno">  87 </span>  <span class="comment">&lt;!-- Diálogo de rutas de ejemplo --></span></pre>
 
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:81</span>: <span class="message">The resource <code>R.string.fare_note_card_teleferico</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  78 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_status_estimado"</span>>estimado<span class="tag">&lt;/string></span>
-<span class="lineno">  79 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_status_preferencial"</span>>preferencial<span class="tag">&lt;/string></span>
-<span class="lineno">  80 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_note_conservative"</span>>Los costos estimados se comparan de forma conservadora en «más económica».<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  81 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"fare_note_card_teleferico"</span></span>>El teleférico estudiantil requiere Tarjeta Estudiantil.<span class="tag">&lt;/string></span></span>
-<span class="lineno">  82 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_note_card_puma"</span>>PumaKatari universitario requiere Tarjeta Inteligente.<span class="tag">&lt;/string></span>
-<span class="lineno">  83 </span>
-<span class="lineno">  84 </span>  <span class="comment">&lt;!-- Diálogo de rutas de ejemplo --></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:85</span>: <span class="message">The resource <code>R.string.fare_note_card_puma</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno">  82 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_status_preferencial"</span>>preferencial<span class="tag">&lt;/string></span>
+<span class="lineno">  83 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_note_conservative"</span>>Los costos estimados se comparan de forma conservadora en «más económica».<span class="tag">&lt;/string></span>
+<span class="lineno">  84 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_note_card_teleferico"</span>>El teleférico estudiantil requiere Tarjeta Estudiantil.<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno">  85 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"fare_note_card_puma"</span></span>>PumaKatari universitario requiere Tarjeta Inteligente.<span class="tag">&lt;/string></span></span>
+<span class="lineno">  86 </span>
+<span class="lineno">  87 </span>  <span class="comment">&lt;!-- Diálogo de rutas de ejemplo --></span>
+<span class="lineno">  88 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_title"</span>>Rutas calculadas<span class="tag">&lt;/string></span></pre>
 
 <button class="mdl-button mdl-js-button mdl-button--primary" id="UnusedResourcesDivLink" onclick="reveal('UnusedResourcesDiv');" />+ 11 More Occurrences...</button>
 <div id="UnusedResourcesDiv" style="display: none">
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:82</span>: <span class="message">The resource <code>R.string.fare_note_card_puma</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  79 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_status_preferencial"</span>>preferencial<span class="tag">&lt;/string></span>
-<span class="lineno">  80 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_note_conservative"</span>>Los costos estimados se comparan de forma conservadora en «más económica».<span class="tag">&lt;/string></span>
-<span class="lineno">  81 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"fare_note_card_teleferico"</span>>El teleférico estudiantil requiere Tarjeta Estudiantil.<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  82 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"fare_note_card_puma"</span></span>>PumaKatari universitario requiere Tarjeta Inteligente.<span class="tag">&lt;/string></span></span>
-<span class="lineno">  83 </span>
-<span class="lineno">  84 </span>  <span class="comment">&lt;!-- Diálogo de rutas de ejemplo --></span>
-<span class="lineno">  85 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_title"</span>>Rutas calculadas<span class="tag">&lt;/string></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:119</span>: <span class="message">The resource <code>R.string.route_demo_time_1</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 116 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_fastest"</span>>Más rápida<span class="tag">&lt;/string></span>
+<span class="lineno"> 117 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cheapest"</span>>Más económica<span class="tag">&lt;/string></span>
+<span class="lineno"> 118 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_fewest"</span>>Menos transbordos<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 119 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_time_1"</span></span>>28 min<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 120 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_2"</span>>34 min<span class="tag">&lt;/string></span>
+<span class="lineno"> 121 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_3"</span>>31 min<span class="tag">&lt;/string></span>
+<span class="lineno"> 122 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span></pre>
 
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:91</span>: <span class="message">The resource <code>R.string.route_demo_time_1</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  88 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_fastest"</span>>Más rápida<span class="tag">&lt;/string></span>
-<span class="lineno">  89 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cheapest"</span>>Más económica<span class="tag">&lt;/string></span>
-<span class="lineno">  90 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_fewest"</span>>Menos transbordos<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  91 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_time_1"</span></span>>28 min<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  92 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_2"</span>>34 min<span class="tag">&lt;/string></span>
-<span class="lineno">  93 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_3"</span>>31 min<span class="tag">&lt;/string></span>
-<span class="lineno">  94 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:120</span>: <span class="message">The resource <code>R.string.route_demo_time_2</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 117 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cheapest"</span>>Más económica<span class="tag">&lt;/string></span>
+<span class="lineno"> 118 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_fewest"</span>>Menos transbordos<span class="tag">&lt;/string></span>
+<span class="lineno"> 119 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_1"</span>>28 min<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 120 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_time_2"</span></span>>34 min<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 121 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_3"</span>>31 min<span class="tag">&lt;/string></span>
+<span class="lineno"> 122 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>
+<span class="lineno"> 123 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span></pre>
 
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:92</span>: <span class="message">The resource <code>R.string.route_demo_time_2</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  89 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cheapest"</span>>Más económica<span class="tag">&lt;/string></span>
-<span class="lineno">  90 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_fewest"</span>>Menos transbordos<span class="tag">&lt;/string></span>
-<span class="lineno">  91 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_1"</span>>28 min<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  92 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_time_2"</span></span>>34 min<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  93 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_3"</span>>31 min<span class="tag">&lt;/string></span>
-<span class="lineno">  94 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>
-<span class="lineno">  95 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:121</span>: <span class="message">The resource <code>R.string.route_demo_time_3</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 118 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_fewest"</span>>Menos transbordos<span class="tag">&lt;/string></span>
+<span class="lineno"> 119 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_1"</span>>28 min<span class="tag">&lt;/string></span>
+<span class="lineno"> 120 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_2"</span>>34 min<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 121 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_time_3"</span></span>>31 min<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 122 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>
+<span class="lineno"> 123 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>
+<span class="lineno"> 124 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span></pre>
 
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:93</span>: <span class="message">The resource <code>R.string.route_demo_time_3</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  90 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_fewest"</span>>Menos transbordos<span class="tag">&lt;/string></span>
-<span class="lineno">  91 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_1"</span>>28 min<span class="tag">&lt;/string></span>
-<span class="lineno">  92 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_2"</span>>34 min<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  93 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_time_3"</span></span>>31 min<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  94 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>
-<span class="lineno">  95 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>
-<span class="lineno">  96 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:122</span>: <span class="message">The resource <code>R.string.route_demo_detail_1</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 119 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_1"</span>>28 min<span class="tag">&lt;/string></span>
+<span class="lineno"> 120 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_2"</span>>34 min<span class="tag">&lt;/string></span>
+<span class="lineno"> 121 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_3"</span>>31 min<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 122 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_detail_1"</span></span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 123 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>
+<span class="lineno"> 124 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>
+<span class="lineno"> 125 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span></pre>
 
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:94</span>: <span class="message">The resource <code>R.string.route_demo_detail_1</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  91 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_1"</span>>28 min<span class="tag">&lt;/string></span>
-<span class="lineno">  92 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_2"</span>>34 min<span class="tag">&lt;/string></span>
-<span class="lineno">  93 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_3"</span>>31 min<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  94 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_detail_1"</span></span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  95 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>
-<span class="lineno">  96 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>
-<span class="lineno">  97 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:123</span>: <span class="message">The resource <code>R.string.route_demo_detail_2</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 120 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_2"</span>>34 min<span class="tag">&lt;/string></span>
+<span class="lineno"> 121 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_3"</span>>31 min<span class="tag">&lt;/string></span>
+<span class="lineno"> 122 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 123 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_detail_2"</span></span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 124 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>
+<span class="lineno"> 125 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>
+<span class="lineno"> 126 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_2"</span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span></pre>
 
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:95</span>: <span class="message">The resource <code>R.string.route_demo_detail_2</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  92 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_2"</span>>34 min<span class="tag">&lt;/string></span>
-<span class="lineno">  93 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_3"</span>>31 min<span class="tag">&lt;/string></span>
-<span class="lineno">  94 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  95 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_detail_2"</span></span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  96 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>
-<span class="lineno">  97 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>
-<span class="lineno">  98 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_2"</span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:124</span>: <span class="message">The resource <code>R.string.route_demo_detail_3</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 121 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_3"</span>>31 min<span class="tag">&lt;/string></span>
+<span class="lineno"> 122 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>
+<span class="lineno"> 123 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 124 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_detail_3"</span></span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 125 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>
+<span class="lineno"> 126 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_2"</span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span>
+<span class="lineno"> 127 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_3"</span>>Bs 3,00 · sin transbordos<span class="tag">&lt;/string></span></pre>
 
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:96</span>: <span class="message">The resource <code>R.string.route_demo_detail_3</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  93 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_time_3"</span>>31 min<span class="tag">&lt;/string></span>
-<span class="lineno">  94 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>
-<span class="lineno">  95 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  96 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_detail_3"</span></span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  97 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>
-<span class="lineno">  98 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_2"</span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span>
-<span class="lineno">  99 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_3"</span>>Bs 3,00 · sin transbordos<span class="tag">&lt;/string></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:125</span>: <span class="message">The resource <code>R.string.route_demo_cost_1</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 122 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>
+<span class="lineno"> 123 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>
+<span class="lineno"> 124 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 125 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_cost_1"</span></span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 126 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_2"</span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span>
+<span class="lineno"> 127 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_3"</span>>Bs 3,00 · sin transbordos<span class="tag">&lt;/string></span>
+<span class="lineno"> 128 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_close"</span>>Entendido<span class="tag">&lt;/string></span></pre>
 
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:97</span>: <span class="message">The resource <code>R.string.route_demo_cost_1</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  94 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_1"</span>>Teleférico Línea Roja + caminata<span class="tag">&lt;/string></span>
-<span class="lineno">  95 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>
-<span class="lineno">  96 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  97 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_cost_1"</span></span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  98 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_2"</span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span>
-<span class="lineno">  99 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_3"</span>>Bs 3,00 · sin transbordos<span class="tag">&lt;/string></span>
-<span class="lineno"> 100 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_close"</span>>Entendido<span class="tag">&lt;/string></span></pre>
-
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:98</span>: <span class="message">The resource <code>R.string.route_demo_cost_2</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  95 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>
-<span class="lineno">  96 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>
-<span class="lineno">  97 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  98 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_cost_2"</span></span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno">  99 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_3"</span>>Bs 3,00 · sin transbordos<span class="tag">&lt;/string></span>
-<span class="lineno"> 100 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_close"</span>>Entendido<span class="tag">&lt;/string></span>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:126</span>: <span class="message">The resource <code>R.string.route_demo_cost_2</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 123 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_2"</span>>Micro 212 + minibús 4<span class="tag">&lt;/string></span>
+<span class="lineno"> 124 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>
+<span class="lineno"> 125 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 126 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_cost_2"</span></span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 127 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_3"</span>>Bs 3,00 · sin transbordos<span class="tag">&lt;/string></span>
+<span class="lineno"> 128 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_close"</span>>Entendido<span class="tag">&lt;/string></span>
 </pre>
 
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:99</span>: <span class="message">The resource <code>R.string.route_demo_cost_3</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  96 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>
-<span class="lineno">  97 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>
-<span class="lineno">  98 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_2"</span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno">  99 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_cost_3"</span></span>>Bs 3,00 · sin transbordos<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 100 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_close"</span>>Entendido<span class="tag">&lt;/string></span>
-<span class="lineno"> 101 </span>
-<span class="lineno"> 102 </span>    <span class="comment">&lt;!-- Turismo --></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:127</span>: <span class="message">The resource <code>R.string.route_demo_cost_3</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 124 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_detail_3"</span>>Teleférico Línea Celeste + caminata<span class="tag">&lt;/string></span>
+<span class="lineno"> 125 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>
+<span class="lineno"> 126 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_2"</span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 127 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_cost_3"</span></span>>Bs 3,00 · sin transbordos<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 128 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_close"</span>>Entendido<span class="tag">&lt;/string></span>
+<span class="lineno"> 129 </span>
+<span class="lineno"> 130 </span>    <span class="comment">&lt;!-- Turismo --></span></pre>
 
-<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:100</span>: <span class="message">The resource <code>R.string.route_demo_close</code> appears to be unused</span><br /><pre class="errorlines">
-<span class="lineno">  97 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>
-<span class="lineno">  98 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_2"</span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span>
-<span class="lineno">  99 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_3"</span>>Bs 3,00 · sin transbordos<span class="tag">&lt;/string></span>
-<span class="caretline"><span class="lineno"> 100 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_close"</span></span>>Entendido<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 101 </span>
-<span class="lineno"> 102 </span>    <span class="comment">&lt;!-- Turismo --></span>
-<span class="lineno"> 103 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"tour_title"</span>>Turismo<span class="tag">&lt;/string></span></pre>
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:128</span>: <span class="message">The resource <code>R.string.route_demo_close</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 125 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_1"</span>>Bs 3,50 · 1 transbordo<span class="tag">&lt;/string></span>
+<span class="lineno"> 126 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_2"</span>>Bs 2,00 · 2 transbordos<span class="tag">&lt;/string></span>
+<span class="lineno"> 127 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"route_demo_cost_3"</span>>Bs 3,00 · sin transbordos<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 128 </span>    <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"route_demo_close"</span></span>>Entendido<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 129 </span>
+<span class="lineno"> 130 </span>    <span class="comment">&lt;!-- Turismo --></span>
+<span class="lineno"> 131 </span>    <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"tour_title"</span>>Turismo<span class="tag">&lt;/string></span></pre>
+
+<span class="location"><a href="../../src/main/res/values/strings.xml">../../src/main/res/values/strings.xml</a>:241</span>: <span class="message">The resource <code>R.string.gallery_upload_error</code> appears to be unused</span><br /><pre class="errorlines">
+<span class="lineno"> 238 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_progress"</span>>Subiendo %1$d de %2$d…<span class="tag">&lt;/string></span>
+<span class="lineno"> 239 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_done"</span>>Fotos agregadas: %1$d<span class="tag">&lt;/string></span>
+<span class="lineno"> 240 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_partial"</span>>Agregadas: %1$d · Fallidas: %2$d<span class="tag">&lt;/string></span>
+<span class="caretline"><span class="lineno"> 241 </span>  <span class="tag">&lt;string</span><span class="attribute"> </span><span class="warning"><span class="attribute">name</span>=<span class="value">"gallery_upload_error"</span></span>>No se pudo subir la fotografía.<span class="tag">&lt;/string></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 242 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_not_configured"</span>>Cloudinary no está configurado. Revisa el Cloud Name y el preset.<span class="tag">&lt;/string></span>
+<span class="lineno"> 243 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_upload_close"</span>>Cerrar<span class="tag">&lt;/string></span>
+<span class="lineno"> 244 </span>  <span class="tag">&lt;string</span><span class="attribute"> name</span>=<span class="value">"gallery_photo_by"</span>>por %1$s<span class="tag">&lt;/string></span></pre>
 
 </div>
 </div>
@@ -1077,13 +1366,13 @@ Dismiss</button>            </div>
 <div class="issue">
 <div class="warningslist">
 <span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:794</span>: <span class="message"><code>fragment_route.xml</code> has more than 80 views, bad for performance</span><br /><pre class="errorlines">
-<span class="lineno"> 791 </span>                <span class="tag">&lt;/com.google.android.material.card.MaterialCardView></span>
-<span class="lineno"> 792 </span>
-<span class="lineno"> 793 </span>                <span class="comment">&lt;!-- Alternativa Menos transbordos --></span>
-<span class="caretline"><span class="lineno"> 794 </span>                <span class="tag">&lt;</span><span class="warning"><span class="tag">com.google.android.material.card.MaterialCardView</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="attribute">
-</span><span class="lineno"> 795 </span><span class="attribute">                    </span><span class="prefix">android:</span><span class="attribute">id</span>=<span class="value">"@+id/card_alt_fewest"</span>
-<span class="lineno"> 796 </span>                    <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"0dp"</span>
-<span class="lineno"> 797 </span>                    <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"wrap_content"</span></pre>
+<span class="lineno"> 791 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/text_secondary"</span>
+<span class="lineno"> 792 </span>                            <span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"11sp"</span> />
+<span class="lineno"> 793 </span>
+<span class="caretline"><span class="lineno"> 794 </span>                        <span class="tag">&lt;</span><span class="warning"><span class="tag">TextView</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><span class="attribute">
+</span><span class="lineno"> 795 </span><span class="attribute">                            </span><span class="prefix">android:</span><span class="attribute">id</span>=<span class="value">"@+id/tv_alt_cheapest_badge"</span>
+<span class="lineno"> 796 </span>                            <span class="prefix">android:</span><span class="attribute">layout_width</span>=<span class="value">"wrap_content"</span>
+<span class="lineno"> 797 </span>                            <span class="prefix">android:</span><span class="attribute">layout_height</span>=<span class="value">"wrap_content"</span></pre>
 
 </div>
 <div class="metadata"><div class="explanation" id="explanationTooManyViews" style="display: none;">
@@ -1124,59 +1413,97 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
-<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:696</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
-<span class="lineno"> 693 </span>                            <span class="prefix">android:</span><span class="attribute">text</span>=<span class="value">"@string/route_demo_fastest"</span>
-<span class="lineno"> 694 </span>                            <span class="prefix">android:</span><span class="attribute">textAllCaps</span>=<span class="value">"true"</span>
-<span class="lineno"> 695 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_teal_dark"</span>
-<span class="caretline"><span class="lineno"> 696 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 697 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
-<span class="lineno"> 698 </span>
-<span class="lineno"> 699 </span>                        <span class="tag">&lt;TextView</span></pre>
+<span class="location"><a href="../../src/main/res/layout/dialog_photo_viewer.xml">../../src/main/res/layout/dialog_photo_viewer.xml</a>:73</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
+<span class="lineno"> 70 </span>            <span class="prefix">android:</span><span class="attribute">paddingVertical</span>=<span class="value">"3dp"</span>
+<span class="lineno"> 71 </span>            <span class="prefix">android:</span><span class="attribute">text</span>=<span class="value">"@string/gallery_official"</span>
+<span class="lineno"> 72 </span>            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_teal_dark"</span>
+<span class="caretline"><span class="lineno"> 73 </span>            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 74 </span>            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
+<span class="lineno"> 75 </span>
+<span class="lineno"> 76 </span>        <span class="tag">&lt;TextView</span></pre>
 
-<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:724</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
-<span class="lineno"> 721 </span>                            <span class="prefix">android:</span><span class="attribute">ellipsize</span>=<span class="value">"end"</span>
-<span class="lineno"> 722 </span>                            <span class="prefix">android:</span><span class="attribute">maxLines</span>=<span class="value">"1"</span>
-<span class="lineno"> 723 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_teal_dark"</span>
-<span class="caretline"><span class="lineno"> 724 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 725 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
-<span class="lineno"> 726 </span>                    <span class="tag">&lt;/LinearLayout></span>
-<span class="lineno"> 727 </span>                <span class="tag">&lt;/com.google.android.material.card.MaterialCardView></span></pre>
+<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:710</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
+<span class="lineno"> 707 </span>                            <span class="prefix">android:</span><span class="attribute">text</span>=<span class="value">"@string/route_demo_fastest"</span>
+<span class="lineno"> 708 </span>                            <span class="prefix">android:</span><span class="attribute">textAllCaps</span>=<span class="value">"true"</span>
+<span class="lineno"> 709 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_teal_dark"</span>
+<span class="caretline"><span class="lineno"> 710 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 711 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
+<span class="lineno"> 712 </span>
+<span class="lineno"> 713 </span>                        <span class="tag">&lt;TextView</span></pre>
 
-<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:760</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
-<span class="lineno"> 757 </span>                            <span class="prefix">android:</span><span class="attribute">text</span>=<span class="value">"@string/route_demo_cheapest"</span>
-<span class="lineno"> 758 </span>                            <span class="prefix">android:</span><span class="attribute">textAllCaps</span>=<span class="value">"true"</span>
-<span class="lineno"> 759 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_coral_dark"</span>
-<span class="caretline"><span class="lineno"> 760 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 761 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
-<span class="lineno"> 762 </span>
-<span class="lineno"> 763 </span>                        <span class="tag">&lt;TextView</span></pre>
+<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:738</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
+<span class="lineno"> 735 </span>                            <span class="prefix">android:</span><span class="attribute">ellipsize</span>=<span class="value">"end"</span>
+<span class="lineno"> 736 </span>                            <span class="prefix">android:</span><span class="attribute">maxLines</span>=<span class="value">"1"</span>
+<span class="lineno"> 737 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_teal_dark"</span>
+<span class="caretline"><span class="lineno"> 738 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 739 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
+<span class="lineno"> 740 </span>                    <span class="tag">&lt;/LinearLayout></span>
+<span class="lineno"> 741 </span>                <span class="tag">&lt;/com.google.android.material.card.MaterialCardView></span></pre>
 
-<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:788</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
-<span class="lineno"> 785 </span>                            <span class="prefix">android:</span><span class="attribute">ellipsize</span>=<span class="value">"end"</span>
-<span class="lineno"> 786 </span>                            <span class="prefix">android:</span><span class="attribute">maxLines</span>=<span class="value">"1"</span>
-<span class="lineno"> 787 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_coral_dark"</span>
-<span class="caretline"><span class="lineno"> 788 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 789 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
-<span class="lineno"> 790 </span>                    <span class="tag">&lt;/LinearLayout></span>
-<span class="lineno"> 791 </span>                <span class="tag">&lt;/com.google.android.material.card.MaterialCardView></span></pre>
+<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:774</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
+<span class="lineno"> 771 </span>                            <span class="prefix">android:</span><span class="attribute">text</span>=<span class="value">"@string/route_demo_cheapest"</span>
+<span class="lineno"> 772 </span>                            <span class="prefix">android:</span><span class="attribute">textAllCaps</span>=<span class="value">"true"</span>
+<span class="lineno"> 773 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_coral_dark"</span>
+<span class="caretline"><span class="lineno"> 774 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 775 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
+<span class="lineno"> 776 </span>
+<span class="lineno"> 777 </span>                        <span class="tag">&lt;TextView</span></pre>
 
-<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:824</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
-<span class="lineno"> 821 </span>                            <span class="prefix">android:</span><span class="attribute">text</span>=<span class="value">"@string/route_demo_fewest"</span>
-<span class="lineno"> 822 </span>                            <span class="prefix">android:</span><span class="attribute">textAllCaps</span>=<span class="value">"true"</span>
-<span class="lineno"> 823 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_deep"</span>
-<span class="caretline"><span class="lineno"> 824 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 825 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
-<span class="lineno"> 826 </span>
-<span class="lineno"> 827 </span>                        <span class="tag">&lt;TextView</span></pre>
+<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:802</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
+<span class="lineno"> 799 </span>                            <span class="prefix">android:</span><span class="attribute">ellipsize</span>=<span class="value">"end"</span>
+<span class="lineno"> 800 </span>                            <span class="prefix">android:</span><span class="attribute">maxLines</span>=<span class="value">"1"</span>
+<span class="lineno"> 801 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_coral_dark"</span>
+<span class="caretline"><span class="lineno"> 802 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 803 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
+<span class="lineno"> 804 </span>                    <span class="tag">&lt;/LinearLayout></span>
+<span class="lineno"> 805 </span>                <span class="tag">&lt;/com.google.android.material.card.MaterialCardView></span></pre>
 
-<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:852</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
-<span class="lineno"> 849 </span>                            <span class="prefix">android:</span><span class="attribute">ellipsize</span>=<span class="value">"end"</span>
-<span class="lineno"> 850 </span>                            <span class="prefix">android:</span><span class="attribute">maxLines</span>=<span class="value">"1"</span>
-<span class="lineno"> 851 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_deep"</span>
-<span class="caretline"><span class="lineno"> 852 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 853 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
-<span class="lineno"> 854 </span>                    <span class="tag">&lt;/LinearLayout></span>
-<span class="lineno"> 855 </span>                <span class="tag">&lt;/com.google.android.material.card.MaterialCardView></span></pre>
+<button class="mdl-button mdl-js-button mdl-button--primary" id="SmallSpDivLink" onclick="reveal('SmallSpDiv');" />+ 7 More Occurrences...</button>
+<div id="SmallSpDiv" style="display: none">
+<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:838</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
+<span class="lineno"> 835 </span>                            <span class="prefix">android:</span><span class="attribute">text</span>=<span class="value">"@string/route_demo_fewest"</span>
+<span class="lineno"> 836 </span>                            <span class="prefix">android:</span><span class="attribute">textAllCaps</span>=<span class="value">"true"</span>
+<span class="lineno"> 837 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_deep"</span>
+<span class="caretline"><span class="lineno"> 838 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 839 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
+<span class="lineno"> 840 </span>
+<span class="lineno"> 841 </span>                        <span class="tag">&lt;TextView</span></pre>
+
+<span class="location"><a href="../../src/main/res/layout/fragment_route.xml">../../src/main/res/layout/fragment_route.xml</a>:866</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
+<span class="lineno"> 863 </span>                            <span class="prefix">android:</span><span class="attribute">ellipsize</span>=<span class="value">"end"</span>
+<span class="lineno"> 864 </span>                            <span class="prefix">android:</span><span class="attribute">maxLines</span>=<span class="value">"1"</span>
+<span class="lineno"> 865 </span>                            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_deep"</span>
+<span class="caretline"><span class="lineno"> 866 </span>                            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 867 </span>                            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
+<span class="lineno"> 868 </span>                    <span class="tag">&lt;/LinearLayout></span>
+<span class="lineno"> 869 </span>                <span class="tag">&lt;/com.google.android.material.card.MaterialCardView></span></pre>
+
+<span class="location"><a href="../../src/main/res/layout/item_gallery_compact.xml">../../src/main/res/layout/item_gallery_compact.xml</a>:40</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>8sp</code></span><br /><pre class="errorlines">
+<span class="lineno"> 37 </span>            <span class="prefix">android:</span><span class="attribute">paddingVertical</span>=<span class="value">"2dp"</span>
+<span class="lineno"> 38 </span>            <span class="prefix">android:</span><span class="attribute">text</span>=<span class="value">"@string/gallery_official"</span>
+<span class="lineno"> 39 </span>            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_teal_dark"</span>
+<span class="caretline"><span class="lineno"> 40 </span>            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"8sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 41 </span>            <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
+<span class="lineno"> 42 </span>    <span class="tag">&lt;/FrameLayout></span>
+<span class="lineno"> 43 </span><span class="tag">&lt;/com.google.android.material.card.MaterialCardView></span></pre>
+
+<span class="location"><a href="../../src/main/res/layout/item_gallery_photo.xml">../../src/main/res/layout/item_gallery_photo.xml</a>:45</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>9sp</code></span><br /><pre class="errorlines">
+<span class="lineno"> 42 </span>                <span class="prefix">android:</span><span class="attribute">paddingVertical</span>=<span class="value">"3dp"</span>
+<span class="lineno"> 43 </span>                <span class="prefix">android:</span><span class="attribute">text</span>=<span class="value">"@string/gallery_official"</span>
+<span class="lineno"> 44 </span>                <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/brand_teal_dark"</span>
+<span class="caretline"><span class="lineno"> 45 </span>                <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"9sp"</span></span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 46 </span>                <span class="prefix">android:</span><span class="attribute">textStyle</span>=<span class="value">"bold"</span> />
+<span class="lineno"> 47 </span>        <span class="tag">&lt;/FrameLayout></span>
+</pre>
+
+<span class="location"><a href="../../src/main/res/layout/item_gallery_photo.xml">../../src/main/res/layout/item_gallery_photo.xml</a>:58</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
+<span class="lineno"> 55 </span>            <span class="prefix">android:</span><span class="attribute">paddingHorizontal</span>=<span class="value">"10dp"</span>
+<span class="lineno"> 56 </span>            <span class="prefix">android:</span><span class="attribute">paddingVertical</span>=<span class="value">"8dp"</span>
+<span class="lineno"> 57 </span>            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/text_secondary"</span>
+<span class="caretline"><span class="lineno"> 58 </span>            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span> />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 59 </span>    <span class="tag">&lt;/LinearLayout></span>
+<span class="lineno"> 60 </span><span class="tag">&lt;/com.google.android.material.card.MaterialCardView></span>
+</pre>
 
 <span class="location"><a href="../../src/main/res/layout/item_plaza_chip.xml">../../src/main/res/layout/item_plaza_chip.xml</a>:40</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
 <span class="lineno"> 37 </span>            <span class="prefix">android:</span><span class="attribute">ellipsize</span>=<span class="value">"end"</span>
@@ -1187,6 +1514,16 @@ Dismiss</button>            </div>
 <span class="lineno"> 42 </span><span class="tag">&lt;/com.google.android.material.card.MaterialCardView></span>
 </pre>
 
+<span class="location"><a href="../../src/main/res/layout/item_profile_contribution.xml">../../src/main/res/layout/item_profile_contribution.xml</a>:50</span>: <span class="message">Avoid using sizes smaller than <code>11sp</code>: <code>10sp</code></span><br /><pre class="errorlines">
+<span class="lineno"> 47 </span>            <span class="prefix">android:</span><span class="attribute">paddingBottom</span>=<span class="value">"8dp"</span>
+<span class="lineno"> 48 </span>            <span class="prefix">android:</span><span class="attribute">paddingTop</span>=<span class="value">"2dp"</span>
+<span class="lineno"> 49 </span>            <span class="prefix">android:</span><span class="attribute">textColor</span>=<span class="value">"@color/text_secondary"</span>
+<span class="caretline"><span class="lineno"> 50 </span>            <span class="warning"><span class="prefix">android:</span><span class="attribute">textSize</span>=<span class="value">"10sp"</span></span> />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 51 </span>    <span class="tag">&lt;/LinearLayout></span>
+<span class="lineno"> 52 </span><span class="tag">&lt;/com.google.android.material.card.MaterialCardView></span>
+</pre>
+
+</div>
 </div>
 <div class="metadata"><div class="explanation" id="explanationSmallSp" style="display: none;">
 Avoid using sizes smaller than 11sp.<br/>To suppress this error, use the issue id "SmallSp" as explained in the <a href="#SuppressInfo">Suppressing Warnings and Errors</a> section.<br/>
@@ -1281,34 +1618,34 @@ Dismiss</button>            </div>
               <div class="mdl-card__supporting-text">
 <div class="issue">
 <div class="warningslist">
-<span class="location"><a href="../../src/main/java/com/atajo/app/ui/route/RouteFragment.java">../../src/main/java/com/atajo/app/ui/route/RouteFragment.java</a>:1098</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
-<span class="lineno"> 1095 </span>                <span class="keyword">break</span>;
-<span class="lineno"> 1096 </span>        }
-<span class="lineno"> 1097 </span>        binding.tvSelectedAltTitle.setText(
-<span class="caretline"><span class="lineno"> 1098 </span>                <span class="warning">title + <span class="string">" · "</span> + route.getTotalDurationMinutes() + <span class="string">" min"</span></span>);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 1099 </span>
-<span class="lineno"> 1100 </span>        String distanceFormatted = formatDistance(route.getTotalDistanceMeters());
-<span class="lineno"> 1101 </span>        String costFormatted;
+<span class="location"><a href="../../src/main/java/com/atajo/app/ui/route/RouteFragment.java">../../src/main/java/com/atajo/app/ui/route/RouteFragment.java</a>:1141</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno"> 1138 </span>                <span class="keyword">break</span>;
+<span class="lineno"> 1139 </span>        }
+<span class="lineno"> 1140 </span>        binding.tvSelectedAltTitle.setText(
+<span class="caretline"><span class="lineno"> 1141 </span>                <span class="warning">title + <span class="string">" · "</span> + route.getTotalDurationMinutes() + <span class="string">" min"</span></span>);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 1142 </span>
+<span class="lineno"> 1143 </span>        String distanceFormatted = formatDistance(route.getTotalDistanceMeters());
+<span class="lineno"> 1144 </span>        String costFormatted;
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/atajo/app/ui/route/RouteFragment.java">../../src/main/java/com/atajo/app/ui/route/RouteFragment.java</a>:1098</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
-<span class="lineno"> 1095 </span>                <span class="keyword">break</span>;
-<span class="lineno"> 1096 </span>        }
-<span class="lineno"> 1097 </span>        binding.tvSelectedAltTitle.setText(
-<span class="caretline"><span class="lineno"> 1098 </span>                title + <span class="string">" · "</span> + route.getTotalDurationMinutes() + <span class="warning"><span class="string">" min"</span></span>);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 1099 </span>
-<span class="lineno"> 1100 </span>        String distanceFormatted = formatDistance(route.getTotalDistanceMeters());
-<span class="lineno"> 1101 </span>        String costFormatted;
+<span class="location"><a href="../../src/main/java/com/atajo/app/ui/route/RouteFragment.java">../../src/main/java/com/atajo/app/ui/route/RouteFragment.java</a>:1141</span>: <span class="message">String literal in <code>setText</code> can not be translated. Use Android resources instead.</span><br /><pre class="errorlines">
+<span class="lineno"> 1138 </span>                <span class="keyword">break</span>;
+<span class="lineno"> 1139 </span>        }
+<span class="lineno"> 1140 </span>        binding.tvSelectedAltTitle.setText(
+<span class="caretline"><span class="lineno"> 1141 </span>                title + <span class="string">" · "</span> + route.getTotalDurationMinutes() + <span class="warning"><span class="string">" min"</span></span>);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 1142 </span>
+<span class="lineno"> 1143 </span>        String distanceFormatted = formatDistance(route.getTotalDistanceMeters());
+<span class="lineno"> 1144 </span>        String costFormatted;
 </pre>
 
-<span class="location"><a href="../../src/main/java/com/atajo/app/ui/route/RouteFragment.java">../../src/main/java/com/atajo/app/ui/route/RouteFragment.java</a>:1113</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
-<span class="lineno"> 1110 </span>                    route.getTotalCost(), route.getTransfers());
-<span class="lineno"> 1111 </span>        }
-<span class="lineno"> 1112 </span>
-<span class="caretline"><span class="lineno"> 1113 </span>        binding.tvSelectedAltSummary.setText(<span class="warning">distanceFormatted + <span class="string">" · "</span> + costFormatted</span>);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
-<span class="lineno"> 1114 </span>
-<span class="lineno"> 1115 </span>        <span class="comment">// Aviso de honestidad: caminatas sin geometría de calles (solo respaldo).</span>
-<span class="lineno"> 1116 </span>        <span class="keyword">boolean</span> hasEstimatedWalk = <span class="keyword">false</span>;
+<span class="location"><a href="../../src/main/java/com/atajo/app/ui/route/RouteFragment.java">../../src/main/java/com/atajo/app/ui/route/RouteFragment.java</a>:1156</span>: <span class="message">Do not concatenate text displayed with <code>setText</code>. Use resource string with placeholders.</span><br /><pre class="errorlines">
+<span class="lineno"> 1153 </span>                    route.getTotalCost(), route.getTransfers());
+<span class="lineno"> 1154 </span>        }
+<span class="lineno"> 1155 </span>
+<span class="caretline"><span class="lineno"> 1156 </span>        binding.tvSelectedAltSummary.setText(<span class="warning">distanceFormatted + <span class="string">" · "</span> + costFormatted</span>);&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>
+<span class="lineno"> 1157 </span>
+<span class="lineno"> 1158 </span>        <span class="comment">// Aviso de honestidad: caminatas sin geometría de calles (solo respaldo).</span>
+<span class="lineno"> 1159 </span>        <span class="keyword">boolean</span> hasEstimatedWalk = <span class="keyword">false</span>;
 </pre>
 
 </div>

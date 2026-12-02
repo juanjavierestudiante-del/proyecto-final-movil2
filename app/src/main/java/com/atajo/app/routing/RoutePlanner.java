@@ -3,6 +3,7 @@ package com.atajo.app.routing;
 import com.atajo.app.routing.fare.FarePolicies;
 import com.atajo.app.routing.fare.FarePolicy;
 import com.atajo.app.routing.fare.FareType;
+import com.atajo.app.routing.time.SegmentTimeEstimator;
 
 import java.util.ArrayList;
 import java.util.Collections;
@@ -20,9 +21,15 @@ public final class RoutePlanner {
     public static final String REASON_NO_PEDESTRIAN_CONNECTION = "no_pedestrian_connection";
 
     private final TransitGraph baseGraph;
+    private final SegmentTimeEstimator estimator;
 
     public RoutePlanner(TransitGraph baseGraph) {
+        this(baseGraph, null);
+    }
+
+    public RoutePlanner(TransitGraph baseGraph, SegmentTimeEstimator estimator) {
         this.baseGraph = Objects.requireNonNull(baseGraph, "baseGraph no puede ser null");
+        this.estimator = estimator;
     }
 
     public RoutePlan calculateAlternatives(double originLat, double originLng, String originName,
@@ -146,7 +153,7 @@ public final class RoutePlanner {
         connectLocationToGraph(augmentedBuilder, destNodeId, destLat, destLng, "dest");
 
         TransitGraph augmentedGraph = augmentedBuilder.build();
-        MultimodalRouter router = new MultimodalRouter(augmentedGraph, farePolicy);
+        MultimodalRouter router = new MultimodalRouter(augmentedGraph, farePolicy, estimator);
 
         RouteResult fastest = router.findRoute(originNodeId, destNodeId,
                 OptimizationCriterion.FASTEST, allowedTransports);

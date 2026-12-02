@@ -10,6 +10,7 @@ import android.graphics.drawable.Drawable;
 import android.location.Location;
 import android.os.Bundle;
 import android.text.TextUtils;
+import android.util.Log;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -35,6 +36,8 @@ import com.atajo.app.maps.GpsLocationProvider;
 import com.atajo.app.maps.LocationFix;
 import com.atajo.app.maps.LocationValidator;
 import com.atajo.app.maps.MapEngine;
+import com.atajo.app.ml.AtajoIntelligence;
+import com.atajo.app.ml.ModelSummary;
 import com.atajo.app.models.Place;
 import com.atajo.app.routing.Edge;
 import com.atajo.app.routing.Node;
@@ -75,6 +78,7 @@ public class RouteFragment extends Fragment {
     private PlazaRepository plazaRepository;
     private TransitRepository transitRepository;
     private GpsLocationProvider gpsProvider;
+    private AtajoIntelligence intelligence;
     private MapView mapView;
 
     private Marker originMarker;
@@ -116,6 +120,7 @@ public class RouteFragment extends Fragment {
         placeRepository = PlaceRepository.getInstance(requireContext());
         plazaRepository = PlazaRepository.getInstance(requireContext());
         transitRepository = TransitRepository.getInstance(requireContext());
+        intelligence = AtajoIntelligence.getInstance(requireContext());
         gpsProvider = new GpsLocationProvider(requireContext());
         binding.cardMap.setClipToOutline(true);
 
@@ -939,7 +944,8 @@ public class RouteFragment extends Fragment {
         }
 
         TransitGraph graph = transitRepository.getGraph();
-        RoutePlanner planner = new RoutePlanner(graph);
+        intelligence.resetDiagnostics();
+        RoutePlanner planner = new RoutePlanner(graph, intelligence.getEstimator());
         FarePolicy farePolicy = FarePolicies.forType(currentFareType);
         if (originIsGps) {
             currentPlan = planner.calculateGpsAlternatives(
@@ -987,6 +993,43 @@ public class RouteFragment extends Fragment {
         }
 
         displayPlan(currentPlan, selectedCriterion, true);
+        updateModelNote();
+        scrollToResults();
+    }
+
+    private void scrollToResults() {
+        if (binding == null) {
+            return;
+        }
+        binding.getRoot().post(() -> {
+            if (binding != null) {
+                binding.getRoot().smoothScrollTo(0,
+                        Math.max(0, binding.panelRouteResults.getTop()));
+            }
+        });
+    }
+
+    private void updateModelNote() {
+        if (binding == null || intelligence == null) {
+            return;
+        }
+        ModelSummary summary = intelligence.getSummary();
+        if (summary.isActive()) {
+            binding.tvModelNote.setText(R.string.model_note_active);
+        } else {
+            binding.tvModelNote.setText(getString(R.string.model_note_inactive,
+                    summary.getInactiveReason()));
+        }
+        binding.tvModelNote.setVisibility(View.VISIBLE);
+        binding.tvModelNote.setOnClickListener(v ->
+                new ModelInfoBottomSheet().show(getParentFragmentManager(), "model_info"));
+
+        if (summary.getClampedCount() > 0) {
+            Log.w("AtajoML", "Predicciones limitadas por clamp: "
+                    + summary.getClampedCount()
+                    + (summary.getLastClamp().isEmpty()
+                    ? "" : " · " + summary.getLastClamp()));
+        }
     }
 
     private void selectCriterion(OptimizationCriterion criterion) {
@@ -1497,6 +1540,7 @@ public class RouteFragment extends Fragment {
             gpsProvider.cancel();
             gpsProvider = null;
         }
+        intelligence = null;
         mapView = null;
         originMarker = null;
         destinationMarker = null;

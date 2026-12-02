@@ -10,7 +10,6 @@
       "idealFor": "Atardeceres y vistas 360°",
       "shortDescription": "La ciudad entera a tus pies, con la cordillera de fondo.",
       "description": "Un mirador abierto sobre la hoyada paceña donde la ciudad se despliega en terrazas y techos. Es el lugar perfecto para entender la geografía de La Paz y despedir el día con luz dorada sobre las montañas.",
-      "image": "scene_mirador",
       "highlights": [
         "Vista panorámica",
         "Atardecer",
@@ -28,7 +27,6 @@
       "idealFor": "Caminar entre formas de arcilla",
       "shortDescription": "Un paisaje erosionado que parece de otro planeta.",
       "description": "Formaciones de arcilla y arena esculpidas por el viento y la lluvia, a pocos minutos del centro. Los senderos recorren crestas y quebradas con miradores naturales, ideales para caminar temprano o al final de la tarde.",
-      "image": "scene_naturaleza",
       "highlights": [
         "Senderismo",
         "Formaciones rocosas",
@@ -46,7 +44,6 @@
       "idealFor": "Textiles, máscaras y culturas andinas",
       "shortDescription": "La memoria de los pueblos andinos en un palacio colonial.",
       "description": "El MUSEF reúne textiles, cerámicas, máscaras y objetos rituales de comunidades de todo el país. Su recorrido ayuda a leer la ciudad más allá de sus calles: fiestas, mercados y tradiciones que siguen vivas.",
-      "image": "scene_museo",
       "highlights": [
         "Textiles",
         "Máscaras",
@@ -64,7 +61,6 @@
       "idealFor": "Arquitectura colonial y plaza",
       "shortDescription": "Piedra, historia y una plaza que siempre tiene movimiento.",
       "description": "La basílica y su convento son uno de los conjuntos coloniales más reconocibles de La Paz. La plaza mezcla arquitectura, artesanos, cafés y música, y es un buen punto de partida para caminar el centro.",
-      "image": "scene_patrimonio",
       "highlights": [
         "Arquitectura",
         "Plaza",
@@ -82,7 +78,6 @@
       "idealFor": "Almuerzos y jugos frescos",
       "shortDescription": "Sabor de barrio, platos generosos y precios honestos.",
       "description": "Un mercado tradicional donde el almuerzo se sirve sin ceremonia: sopa, segundo y jugo. Sus pasillos concentran productos frescos y puestos que llevan décadas atendiendo a los vecinos de San Pedro.",
-      "image": "scene_gastronomia",
       "highlights": [
         "Comida casera",
         "Jugos",
@@ -100,7 +95,6 @@
       "idealFor": "Entender el centro cívico",
       "shortDescription": "El corazón político de la ciudad, entre palacios y palomas.",
       "description": "Rodeada por la Catedral, el Palacio de Gobierno y el Palacio Legislativo, la plaza concentra la vida cívica paceña. Un recorrido corto permite ver edificios históricos, jardines y el ritmo cotidiano del centro.",
-      "image": "scene_plaza",
       "highlights": [
         "Catedral",
         "Palacios",
@@ -118,7 +112,6 @@
       "idealFor": "Ver la ciudad desde el aire",
       "shortDescription": "Un viaje corto con las mejores vistas de la hoyada.",
       "description": "La Línea Roja conecta la Estación Central con barrios del noreste y regala una lectura aérea de La Paz. Es la forma más rápida de ganar altura y entender cómo se conectan las laderas con el centro.",
-      "image": "scene_teleferico",
       "highlights": [
         "Vistas aéreas",
         "Movilidad",
@@ -136,7 +129,6 @@
       "idealFor": "Almuerzo rápido y económico",
       "shortDescription": "Comida, frutas y vida cotidiana en pleno centro.",
       "description": "Un mercado de varios niveles junto al centro histórico, útil para un almuerzo rápido o para comprar fruta antes de seguir caminando. Es una parada práctica y muy paceña entre la plaza Murillo y la estación de teleférico.",
-      "image": "scene_comida",
       "highlights": [
         "Almuerzo",
         "Frutas",

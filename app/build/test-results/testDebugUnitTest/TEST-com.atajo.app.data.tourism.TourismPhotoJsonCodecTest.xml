@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.atajo.app.data.tourism.TourismPhotoJsonCodecTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-30T19:20:08.941Z" hostname="javier-HP-ENVY-14-Notebook-PC" time="0.006">
+  <properties/>
+  <testcase name="catalogoVacio" classname="com.atajo.app.data.tourism.TourismPhotoJsonCodecTest" time="0.001"/>
+  <testcase name="idaYVueltaDeComunidad" classname="com.atajo.app.data.tourism.TourismPhotoJsonCodecTest" time="0.001"/>
+  <testcase name="urlNulaSeConservaComoNula" classname="com.atajo.app.data.tourism.TourismPhotoJsonCodecTest" time="0.001"/>
+  <testcase name="ignoraIlustracionLocalAntiguaSinPerderComunidad" classname="com.atajo.app.data.tourism.TourismPhotoJsonCodecTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

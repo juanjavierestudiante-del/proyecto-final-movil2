@@ -146,6 +146,9 @@ public final class FragmentRouteBinding implements ViewBinding {
   public final TextView tvMapStatus;
 
   @NonNull
+  public final TextView tvModelNote;
+
+  @NonNull
   public final TextView tvRouteGeometryNote;
 
   @NonNull
@@ -178,7 +181,7 @@ public final class FragmentRouteBinding implements ViewBinding {
       @NonNull TextView tvAltFastestBadge, @NonNull TextView tvAltFastestCost,
       @NonNull TextView tvAltFastestTime, @NonNull TextView tvAltFewestBadge,
       @NonNull TextView tvAltFewestCost, @NonNull TextView tvAltFewestTime,
-      @NonNull TextView tvFareNote, @NonNull TextView tvMapStatus,
+      @NonNull TextView tvFareNote, @NonNull TextView tvMapStatus, @NonNull TextView tvModelNote,
       @NonNull TextView tvRouteGeometryNote, @NonNull TextView tvRouteMetaHint,
       @NonNull TextView tvRouteNoResults, @NonNull TextView tvSelectedAltSummary,
       @NonNull TextView tvSelectedAltTitle) {
@@ -222,6 +225,7 @@ public final class FragmentRouteBinding implements ViewBinding {
     this.tvAltFewestTime = tvAltFewestTime;
     this.tvFareNote = tvFareNote;
     this.tvMapStatus = tvMapStatus;
+    this.tvModelNote = tvModelNote;
     this.tvRouteGeometryNote = tvRouteGeometryNote;
     this.tvRouteMetaHint = tvRouteMetaHint;
     this.tvRouteNoResults = tvRouteNoResults;
@@ -490,6 +494,12 @@ public final class FragmentRouteBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.tv_model_note;
+      TextView tvModelNote = ViewBindings.findChildViewById(rootView, id);
+      if (tvModelNote == null) {
+        break missingId;
+      }
+
       id = R.id.tv_route_geometry_note;
       TextView tvRouteGeometryNote = ViewBindings.findChildViewById(rootView, id);
       if (tvRouteGeometryNote == null) {
@@ -527,8 +537,8 @@ public final class FragmentRouteBinding implements ViewBinding {
           chipWalk, containerPlazas, containerRouteSteps, etDestination, etOrigin, mapView,
           panelRouteResults, toggleFare, tvAltCheapestBadge, tvAltCheapestCost, tvAltCheapestTime,
           tvAltFastestBadge, tvAltFastestCost, tvAltFastestTime, tvAltFewestBadge, tvAltFewestCost,
-          tvAltFewestTime, tvFareNote, tvMapStatus, tvRouteGeometryNote, tvRouteMetaHint,
-          tvRouteNoResults, tvSelectedAltSummary, tvSelectedAltTitle);
+          tvAltFewestTime, tvFareNote, tvMapStatus, tvModelNote, tvRouteGeometryNote,
+          tvRouteMetaHint, tvRouteNoResults, tvSelectedAltSummary, tvSelectedAltTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -1,7 +1,10 @@
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:441: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/data/cloudinary/CloudinaryConfig.java:47: Warning: Implicitly using the default locale is a common source of bugs: Use toUpperCase(Locale) instead. For strings meant to be internal use Locale.ROOT, otherwise Locale.getDefault(). [DefaultLocale]
+        String upper = value.toUpperCase();
+                             ~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:446: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
         return String.format("Bs %,.2f", cost);
                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1197: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1240: Warning: Implicitly using the default locale is a common source of bugs: Use String.format(Locale, ...) instead [DefaultLocale]
                 meta += String.format(" · Bs %,.2f", seg.getCost());
                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -19,6 +22,15 @@
    String#toUpperCase(Locale.getDefault()) instead.
 
    https://developer.android.com/reference/java/util/Locale.html#default_locale
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/data/cloudinary/ImagePreparer.java:9: Warning: Avoid using android.media.ExifInterface; use androidx.exifinterface.media.ExifInterface instead [ExifInterface]
+import android.media.ExifInterface;
+       ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "ExifInterface":
+   The android.media.ExifInterface implementation has some known security bugs
+   in older versions of Android. There is a new implementation available of
+   this library in the support library, which is preferable.
 
 /home/javier/AndroidStudioProjects/proyecto-final-movil2/app/build.gradle.kts:12: Warning: Not targeting the latest versions of Android; compatibility modes apply. Consider testing and updating this version. Consult the android.os.Build.VERSION_CODES javadoc for details. [OldTargetApi]
         targetSdk = 36
@@ -41,6 +53,22 @@
    html
 
    https://developer.android.com/distribute/best-practices/develop/target-sdk.html
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/drawable/bg_placeholder_place.xml:4: Warning: Limit vector icons sizes to 200×200 to keep icon drawing fast; see https://developer.android.com/studio/write/vector-asset-studio#when for more [VectorRaster]
+    android:width="400dp"
+                   ~~~~~
+
+   Explanation for issues of type "VectorRaster":
+   Vector icons require API 21 or API 24 depending on used features, but when
+   minSdkVersion is less than 21 or 24 and Android Gradle plugin 1.4 or higher
+   is used, a vector drawable placed in the drawable folder is automatically
+   moved to drawable-anydpi-v21 or drawable-anydpi-v24 and bitmap images are
+   generated for different screen resolutions for backwards compatibility.
+
+   However, there are some limitations to this raster image generation, and
+   this lint check flags elements and attributes that are not fully supported.
+   You should manually check whether the generated output is acceptable for
+   those older devices.
 
 /home/javier/AndroidStudioProjects/proyecto-final-movil2/gradle/wrapper/gradle-wrapper.properties:4: Warning: A newer version of Gradle than 9.4.1 is available: 9.9.2 [AndroidGradlePluginVersion]
 distributionUrl=https\://services.gradle.org/distributions/gradle-9.4.1-bin.zip
@@ -91,9 +119,29 @@ json = "20240303"
    MavenCentral dependency, and connects to the library every time, which
    makes it more flexible but also much slower.
 
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:44: Warning: Formatting %d followed by words ("transbordos"): This should probably be a plural rather than a string [PluralsCandidate]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:103: Warning: "asume" is a common misspelling; did you mean "assume"? [Typos]
+    <string name="model_sheet_conditions_text">Hora pico simulada: %1$s\nLluvia no estimada ni consultada; se asume sin lluvia.</string>
+                                                                                                              ~~~~~
+
+   Explanation for issues of type "Typos":
+   This check looks through the string definitions, and if it finds any words
+   that look like likely misspellings, they are flagged.
+
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:47: Warning: Formatting %d followed by words ("transbordos"): This should probably be a plural rather than a string [PluralsCandidate]
     <string name="route_cost_transfers_format">Bs %1$,.2f · %2$d transbordos</string>
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:96: Warning: Formatting %d followed by words ("muestras"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="model_sheet_dataset_format">Dataset simulado: %1$d muestras · %2$d train / %3$d test</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:235: Warning: Formatting %d followed by words ("fotos"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="gallery_upload_subtitle">Se subirán %1$d fotos a la galería de %2$s.</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:236: Warning: Formatting %d followed by words ("fotos"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="gallery_upload_confirm">Subir %1$d fotos</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:251: Warning: Formatting %d followed by words ("fotos"): This should probably be a plural rather than a string [PluralsCandidate]
+    <string name="profile_contributions_count">%1$d fotos</string>
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
    Explanation for issues of type "PluralsCandidate":
    This lint check looks for potential errors in internationalization where
@@ -116,9 +164,21 @@ json = "20240303"
 
    https://developer.android.com/guide/topics/resources/string-resource.html#Plurals
 
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/tourism/PlaceAdapter.java:41: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/profile/ContributionAdapter.java:57: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
         notifyDataSetChanged();
         ~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/tourism/GalleryAdapter.java:55: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/home/HomeFragment.java:93: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+            featuredAdapter.notifyDataSetChanged();
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/tourism/PlaceAdapter.java:55: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged();
+        ~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/tourism/TourismFragment.java:304: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+            adapter.notifyDataSetChanged();
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
    Explanation for issues of type "NotifyDataSetChanged":
    The RecyclerView adapter's onNotifyDataSetChanged method does not specify
@@ -144,8 +204,26 @@ json = "20240303"
 /home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/activity_main.xml:7: Warning: Possible overdraw: Root element paints background @color/brand_deep with a theme that also paints a background (inferred theme is @style/Theme.Atajo) [Overdraw]
     android:background="@color/brand_deep"
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/bottom_sheet_model_info.xml:6: Warning: Possible overdraw: Root element paints background @color/surface_card with a theme that also paints a background (inferred theme is @style/Theme.Atajo) [Overdraw]
+    android:background="@color/surface_card"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/dialog_photo_viewer.xml:6: Warning: Possible overdraw: Root element paints background #FF000000 with a theme that also paints a background (inferred theme is @style/Theme.Atajo) [Overdraw]
+    android:background="#FF000000">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_login.xml:6: Warning: Possible overdraw: Root element paints background @color/brand_deep with a theme that also paints a background (inferred theme is @style/Theme.Atajo) [Overdraw]
+    android:background="@color/brand_deep"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 /home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_place_detail.xml:6: Warning: Possible overdraw: Root element paints background @color/surface_bg with a theme that also paints a background (inferred theme is @style/Theme.Atajo) [Overdraw]
     android:background="@color/surface_bg"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_place_gallery.xml:6: Warning: Possible overdraw: Root element paints background @color/surface_bg with a theme that also paints a background (inferred theme is @style/Theme.Atajo) [Overdraw]
+    android:background="@color/surface_bg"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_profile.xml:6: Warning: Possible overdraw: Root element paints background @color/brand_deep with a theme that also paints a background (inferred theme is @style/Theme.Atajo) [Overdraw]
+    android:background="@color/brand_deep"
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_register.xml:6: Warning: Possible overdraw: Root element paints background @color/brand_deep with a theme that also paints a background (inferred theme is @style/Theme.Atajo) [Overdraw]
+    android:background="@color/brand_deep"
     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
    Explanation for issues of type "Overdraw":
@@ -175,48 +253,48 @@ json = "20240303"
 /home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/dialog_routes.xml:2: Warning: The resource R.layout.dialog_routes appears to be unused [UnusedResources]
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
 ^
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/drawable/map_preview.xml:2: Warning: The resource R.drawable.map_preview appears to be unused [UnusedResources]
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-^
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:51: Warning: The resource R.string.route_calculating appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:54: Warning: The resource R.string.route_calculating appears to be unused [UnusedResources]
     <string name="route_calculating">Calculando mejores rutas…</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:81: Warning: The resource R.string.fare_note_card_teleferico appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:84: Warning: The resource R.string.fare_note_card_teleferico appears to be unused [UnusedResources]
     <string name="fare_note_card_teleferico">El teleférico estudiantil requiere Tarjeta Estudiantil.</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:82: Warning: The resource R.string.fare_note_card_puma appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:85: Warning: The resource R.string.fare_note_card_puma appears to be unused [UnusedResources]
     <string name="fare_note_card_puma">PumaKatari universitario requiere Tarjeta Inteligente.</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:91: Warning: The resource R.string.route_demo_time_1 appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:119: Warning: The resource R.string.route_demo_time_1 appears to be unused [UnusedResources]
     <string name="route_demo_time_1">28 min</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:92: Warning: The resource R.string.route_demo_time_2 appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:120: Warning: The resource R.string.route_demo_time_2 appears to be unused [UnusedResources]
     <string name="route_demo_time_2">34 min</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:93: Warning: The resource R.string.route_demo_time_3 appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:121: Warning: The resource R.string.route_demo_time_3 appears to be unused [UnusedResources]
     <string name="route_demo_time_3">31 min</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:94: Warning: The resource R.string.route_demo_detail_1 appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:122: Warning: The resource R.string.route_demo_detail_1 appears to be unused [UnusedResources]
     <string name="route_demo_detail_1">Teleférico Línea Roja + caminata</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:95: Warning: The resource R.string.route_demo_detail_2 appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:123: Warning: The resource R.string.route_demo_detail_2 appears to be unused [UnusedResources]
     <string name="route_demo_detail_2">Micro 212 + minibús 4</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:96: Warning: The resource R.string.route_demo_detail_3 appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:124: Warning: The resource R.string.route_demo_detail_3 appears to be unused [UnusedResources]
     <string name="route_demo_detail_3">Teleférico Línea Celeste + caminata</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:97: Warning: The resource R.string.route_demo_cost_1 appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:125: Warning: The resource R.string.route_demo_cost_1 appears to be unused [UnusedResources]
     <string name="route_demo_cost_1">Bs 3,50 · 1 transbordo</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:98: Warning: The resource R.string.route_demo_cost_2 appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:126: Warning: The resource R.string.route_demo_cost_2 appears to be unused [UnusedResources]
     <string name="route_demo_cost_2">Bs 2,00 · 2 transbordos</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:99: Warning: The resource R.string.route_demo_cost_3 appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:127: Warning: The resource R.string.route_demo_cost_3 appears to be unused [UnusedResources]
     <string name="route_demo_cost_3">Bs 3,00 · sin transbordos</string>
             ~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:100: Warning: The resource R.string.route_demo_close appears to be unused [UnusedResources]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:128: Warning: The resource R.string.route_demo_close appears to be unused [UnusedResources]
     <string name="route_demo_close">Entendido</string>
             ~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/values/strings.xml:241: Warning: The resource R.string.gallery_upload_error appears to be unused [UnusedResources]
+    <string name="gallery_upload_error">No se pudo subir la fotografía.</string>
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
    Explanation for issues of type "UnusedResources":
    Unused resources make applications larger and slow down builds.
@@ -264,8 +342,8 @@ json = "20240303"
    layout hierarchy.
 
 /home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:794: Warning: fragment_route.xml has more than 80 views, bad for performance [TooManyViews]
-                <com.google.android.material.card.MaterialCardView
-                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+                        <TextView
+                         ~~~~~~~~
 
    Explanation for issues of type "TooManyViews":
    Using too many views in a single layout is bad for performance. Consider
@@ -275,25 +353,40 @@ json = "20240303"
    The maximum view count defaults to 80 but can be configured with the
    environment variable ANDROID_LINT_MAX_VIEW_COUNT.
 
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:696: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/dialog_photo_viewer.xml:73: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+            android:textSize="10sp"
+            ~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:710: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
                             android:textSize="10sp"
                             ~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:724: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:738: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
                             android:textSize="10sp"
                             ~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:760: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:774: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
                             android:textSize="10sp"
                             ~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:788: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:802: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
                             android:textSize="10sp"
                             ~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:824: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:838: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
                             android:textSize="10sp"
                             ~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:852: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/fragment_route.xml:866: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
                             android:textSize="10sp"
                             ~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/item_gallery_compact.xml:40: Warning: Avoid using sizes smaller than 11sp: 8sp [SmallSp]
+            android:textSize="8sp"
+            ~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/item_gallery_photo.xml:45: Warning: Avoid using sizes smaller than 11sp: 9sp [SmallSp]
+                android:textSize="9sp"
+                ~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/item_gallery_photo.xml:58: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+            android:textSize="10sp" />
+            ~~~~~~~~~~~~~~~~~~~~~~~
 /home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/item_plaza_chip.xml:40: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
+            android:textSize="10sp" />
+            ~~~~~~~~~~~~~~~~~~~~~~~
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/res/layout/item_profile_contribution.xml:50: Warning: Avoid using sizes smaller than 11sp: 10sp [SmallSp]
             android:textSize="10sp" />
             ~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -314,13 +407,13 @@ json = "20240303"
    actions should ideally be placed in View#performClick as some accessibility
    services invoke performClick when a click action should occur.
 
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1098: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1141: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
                 title + " · " + route.getTotalDurationMinutes() + " min");
                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1098: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1141: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
                 title + " · " + route.getTotalDurationMinutes() + " min");
                                                                   ~~~~~~
-/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1113: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+/home/javier/AndroidStudioProjects/proyecto-final-movil2/app/src/main/java/com/atajo/app/ui/route/RouteFragment.java:1156: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
         binding.tvSelectedAltSummary.setText(distanceFormatted + " · " + costFormatted);
                                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -337,4 +430,4 @@ json = "20240303"
 
    https://developer.android.com/guide/topics/resources/localization.html
 
-0 errors, 49 warnings
+0 errors, 72 warnings

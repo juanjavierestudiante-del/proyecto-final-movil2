@@ -1,0 +1,100 @@
+{
+  "places": [
+    {
+      "placeId": "killi-killi",
+      "photos": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Mirador_Killi_Killi.jpg",
+          "publicId": "",
+          "author": "Soderomekvatorn",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mirador_Killi_Killi.jpg"
+        }
+      ]
+    },
+    {
+      "placeId": "valle-de-la-luna",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/03-Valle_de_la_Luna_%28La_Paz%29-14.jpg/1920px-03-Valle_de_la_Luna_%28La_Paz%29-14.jpg",
+          "publicId": "",
+          "author": "PsamatheM",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:03-Valle_de_la_Luna_(La_Paz)-14.jpg"
+        }
+      ]
+    },
+    {
+      "placeId": "musef",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Museo_Nacional_de_Etnograf%C3%ADa_y_Folklore_02.jpg/1920px-Museo_Nacional_de_Etnograf%C3%ADa_y_Folklore_02.jpg",
+          "publicId": "",
+          "author": "Yastay",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_de_Etnograf%C3%ADa_y_Folklore_02.jpg"
+        }
+      ]
+    },
+    {
+      "placeId": "san-francisco",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Bas%C3%ADlica_menor_de_San_Francisco%2C_La_Paz_23.jpg/1920px-Bas%C3%ADlica_menor_de_San_Francisco%2C_La_Paz_23.jpg",
+          "publicId": "",
+          "author": "Yastay",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_menor_de_San_Francisco,_La_Paz_23.jpg"
+        }
+      ]
+    },
+    {
+      "placeId": "mercado-rodriguez",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mercado_Rodr%C3%ADguez_La_Paz_-_07.jpg/1920px-Mercado_Rodr%C3%ADguez_La_Paz_-_07.jpg",
+          "publicId": "",
+          "author": "Vanett Graneros",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercado_Rodr%C3%ADguez_La_Paz_-_07.jpg"
+        }
+      ]
+    },
+    {
+      "placeId": "plaza-murillo",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Bolivia_-_La_Paz_-_Plaza_Murillo_-_palazzo_del_governo.jpg/1920px-Bolivia_-_La_Paz_-_Plaza_Murillo_-_palazzo_del_governo.jpg",
+          "publicId": "",
+          "author": "Mario Falcetti",
+          "license": "CC BY 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bolivia_-_La_Paz_-_Plaza_Murillo_-_palazzo_del_governo.jpg"
+        }
+      ]
+    },
+    {
+      "placeId": "teleferico-linea-roja",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/CAbina_L%C3%B1inea_Roja_Illimani.JPG/1920px-CAbina_L%C3%B1inea_Roja_Illimani.JPG",
+          "publicId": "",
+          "author": "Leojauregui",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:CAbina_L%C3%B1inea_Roja_Illimani.JPG"
+        }
+      ]
+    },
+    {
+      "placeId": "mercado-lanza",
+      "photos": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Mercado_Lanza%2C_la_paz_bolivia.jpg/1920px-Mercado_Lanza%2C_la_paz_bolivia.jpg",
+          "publicId": "",
+          "author": "Alcyz",
+          "license": "CC BY-SA 4.0",
+          "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mercado_Lanza,_la_paz_bolivia.jpg"
+        }
+      ]
+    }
+  ]
+}

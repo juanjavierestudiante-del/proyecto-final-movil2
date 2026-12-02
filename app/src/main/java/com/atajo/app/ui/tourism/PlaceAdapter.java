@@ -10,7 +10,9 @@ import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.atajo.app.R;
+import com.atajo.app.data.images.RemoteImageLoader;
 import com.atajo.app.models.Place;
+import com.atajo.app.models.TourismPhoto;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -25,13 +27,25 @@ public class PlaceAdapter extends RecyclerView.Adapter<PlaceAdapter.PlaceViewHol
         void onPlaceClick(Place place);
     }
 
+    /** Resuelve la portada real (oficial, comunidad o local) de cada lugar. */
+    public interface CoverPhotoProvider {
+        TourismPhoto coverFor(Place place);
+    }
+
     private final int itemLayout;
     private final OnPlaceClickListener listener;
+    private final CoverPhotoProvider coverPhotoProvider;
     private final List<Place> places = new ArrayList<>();
 
     public PlaceAdapter(int itemLayout, List<Place> initialPlaces, OnPlaceClickListener listener) {
+        this(itemLayout, initialPlaces, listener, null);
+    }
+
+    public PlaceAdapter(int itemLayout, List<Place> initialPlaces,
+                        OnPlaceClickListener listener, CoverPhotoProvider coverPhotoProvider) {
         this.itemLayout = itemLayout;
         this.listener = listener;
+        this.coverPhotoProvider = coverPhotoProvider;
         this.places.addAll(initialPlaces);
     }
 
@@ -76,7 +90,19 @@ public class PlaceAdapter extends RecyclerView.Adapter<PlaceAdapter.PlaceViewHol
         }
 
         void bind(Place place) {
-            image.setImageResource(place.getImageResId());
+            TourismPhoto cover = coverPhotoProvider != null
+                    ? coverPhotoProvider.coverFor(place) : null;
+            image.setScaleType(ImageView.ScaleType.CENTER_CROP);
+            image.setBackground(null);
+            image.setPadding(0, 0, 0, 0);
+            if (cover != null) {
+                RemoteImageLoader.getInstance(itemView.getContext())
+                        .loadThumbnail(cover, image, R.drawable.bg_placeholder_place);
+            } else {
+                image.setTag(null);
+                image.setImageResource(R.drawable.bg_placeholder_place);
+            }
+            image.setContentDescription(place.getName());
             category.setText(PlaceCategories.label(itemView.getContext(), place.getCategory()));
             name.setText(place.getName());
             summary.setText(place.getShortDescription());

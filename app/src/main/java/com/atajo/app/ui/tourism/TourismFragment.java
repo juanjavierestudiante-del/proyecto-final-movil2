@@ -13,6 +13,7 @@ import androidx.recyclerview.widget.LinearLayoutManager;
 
 import com.atajo.app.R;
 import com.atajo.app.data.PlaceRepository;
+import com.atajo.app.data.tourism.TourismPhotoRepository;
 import com.atajo.app.databinding.FragmentTourismBinding;
 import com.atajo.app.maps.MapEngine;
 import com.atajo.app.models.Place;
@@ -36,6 +37,7 @@ public class TourismFragment extends Fragment {
 
     private FragmentTourismBinding binding;
     private PlaceRepository placeRepository;
+    private TourismPhotoRepository photoRepository;
     private PlaceAdapter adapter;
     private MapView mapView;
     private final Map<String, Marker> markers = new HashMap<>();
@@ -58,11 +60,13 @@ public class TourismFragment extends Fragment {
         super.onViewCreated(view, savedInstanceState);
 
         placeRepository = PlaceRepository.getInstance(requireContext());
+        photoRepository = TourismPhotoRepository.getInstance(requireContext());
         binding.cardTourMap.setClipToOutline(true);
 
         adapter = new PlaceAdapter(R.layout.item_place,
                 placeRepository.getAll(),
-                place -> navigateToPlace(place.getId()));
+                place -> navigateToPlace(place.getId()),
+                place -> photoRepository.getCoverPhoto(place.getId()));
 
         binding.rvPlaces.setLayoutManager(new LinearLayoutManager(requireContext()));
         binding.rvPlaces.setAdapter(adapter);
@@ -295,6 +299,10 @@ public class TourismFragment extends Fragment {
         if (mapView != null) {
             mapView.onResume();
         }
+        // Refresca las portadas por si se aportó una foto nueva.
+        if (adapter != null) {
+            adapter.notifyDataSetChanged();
+        }
     }
 
     @Override
@@ -318,6 +326,7 @@ public class TourismFragment extends Fragment {
         markers.clear();
         visiblePlaces = Collections.emptyList();
         adapter = null;
+        photoRepository = null;
         binding = null;
     }
 }

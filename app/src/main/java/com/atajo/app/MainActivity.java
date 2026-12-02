@@ -52,10 +52,13 @@ public class MainActivity extends AppCompatActivity {
         NavController navController = navHostFragment.getNavController();
         NavigationUI.setupWithNavController(binding.bottomNav, navController);
         navController.addOnDestinationChangedListener((controller, destination, arguments) -> {
-            boolean isDetail = destination.getId() == R.id.placeDetailFragment;
-            binding.bottomNav.setVisibility(isDetail ? View.GONE : View.VISIBLE);
-            if (padBottomInset != isDetail) {
-                padBottomInset = isDetail;
+            boolean hideNav = destination.getId() == R.id.placeDetailFragment
+                    || destination.getId() == R.id.loginFragment
+                    || destination.getId() == R.id.registerFragment
+                    || destination.getId() == R.id.placeGalleryFragment;
+            binding.bottomNav.setVisibility(hideNav ? View.GONE : View.VISIBLE);
+            if (padBottomInset != hideNav) {
+                padBottomInset = hideNav;
                 ViewCompat.requestApplyInsets(binding.navHostFragment);
             }
         });

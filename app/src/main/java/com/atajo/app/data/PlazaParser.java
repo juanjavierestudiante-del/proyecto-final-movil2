@@ -57,7 +57,6 @@ public final class PlazaParser {
                     item.optString("idealFor"),
                     item.optString("shortDescription"),
                     item.optString("description"),
-                    0,
                     highlights,
                     item.optBoolean("featured")
             ));

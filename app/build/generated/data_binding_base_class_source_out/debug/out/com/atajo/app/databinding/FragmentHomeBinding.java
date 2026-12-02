@@ -4,6 +4,7 @@ package com.atajo.app.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
@@ -13,6 +14,7 @@ import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.atajo.app.R;
 import com.google.android.material.card.MaterialCardView;
+import com.google.android.material.imageview.ShapeableImageView;
 import java.lang.NullPointerException;
 import java.lang.Override;
 import java.lang.String;
@@ -20,6 +22,9 @@ import java.lang.String;
 public final class FragmentHomeBinding implements ViewBinding {
   @NonNull
   private final NestedScrollView rootView;
+
+  @NonNull
+  public final ShapeableImageView btnProfile;
 
   @NonNull
   public final TextView btnSeeAll;
@@ -31,16 +36,27 @@ public final class FragmentHomeBinding implements ViewBinding {
   public final MaterialCardView cardTourism;
 
   @NonNull
+  public final ImageView ivHeroPhoto;
+
+  @NonNull
   public final RecyclerView rvFeatured;
 
-  private FragmentHomeBinding(@NonNull NestedScrollView rootView, @NonNull TextView btnSeeAll,
+  @NonNull
+  public final TextView tvHeroCredit;
+
+  private FragmentHomeBinding(@NonNull NestedScrollView rootView,
+      @NonNull ShapeableImageView btnProfile, @NonNull TextView btnSeeAll,
       @NonNull MaterialCardView cardRoute, @NonNull MaterialCardView cardTourism,
-      @NonNull RecyclerView rvFeatured) {
+      @NonNull ImageView ivHeroPhoto, @NonNull RecyclerView rvFeatured,
+      @NonNull TextView tvHeroCredit) {
     this.rootView = rootView;
+    this.btnProfile = btnProfile;
     this.btnSeeAll = btnSeeAll;
     this.cardRoute = cardRoute;
     this.cardTourism = cardTourism;
+    this.ivHeroPhoto = ivHeroPhoto;
     this.rvFeatured = rvFeatured;
+    this.tvHeroCredit = tvHeroCredit;
   }
 
   @Override
@@ -70,6 +86,12 @@ public final class FragmentHomeBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.btn_profile;
+      ShapeableImageView btnProfile = ViewBindings.findChildViewById(rootView, id);
+      if (btnProfile == null) {
+        break missingId;
+      }
+
       id = R.id.btn_see_all;
       TextView btnSeeAll = ViewBindings.findChildViewById(rootView, id);
       if (btnSeeAll == null) {
@@ -88,14 +110,26 @@ public final class FragmentHomeBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.iv_hero_photo;
+      ImageView ivHeroPhoto = ViewBindings.findChildViewById(rootView, id);
+      if (ivHeroPhoto == null) {
+        break missingId;
+      }
+
       id = R.id.rv_featured;
       RecyclerView rvFeatured = ViewBindings.findChildViewById(rootView, id);
       if (rvFeatured == null) {
         break missingId;
       }
 
-      return new FragmentHomeBinding((NestedScrollView) rootView, btnSeeAll, cardRoute, cardTourism,
-          rvFeatured);
+      id = R.id.tv_hero_credit;
+      TextView tvHeroCredit = ViewBindings.findChildViewById(rootView, id);
+      if (tvHeroCredit == null) {
+        break missingId;
+      }
+
+      return new FragmentHomeBinding((NestedScrollView) rootView, btnProfile, btnSeeAll, cardRoute,
+          cardTourism, ivHeroPhoto, rvFeatured, tvHeroCredit);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

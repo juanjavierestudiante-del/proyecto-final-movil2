@@ -41,6 +41,11 @@
         <item name="cornerSize">28dp</item>
     </style>
 
+    <style name="ShapeAppearance.Atajo.Circle" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
     <style name="TextAppearance.Atajo.SectionTitle" parent="TextAppearance.Material3.TitleLarge">
         <item name="android:textStyle">bold</item>
         <item name="android:textColor">@color/text_primary</item>

@@ -202,3 +202,31 @@ Entorno: Java 21, AGP 9.2.1, Gradle 9.4.1, compileSdk 36, minSdk 26, package `co
 - El cobro es por abordaje: varios tramos de la misma línea sin caminata cuentan una vez; la caminata rompe el abordaje; el teleférico diferencia primera línea y transbordo directo.
 - `FareQuote` separa `amount` (visible) de `rankingAmount` (comparación). Una tarifa sin límite superior justificable queda `comparable = false` y sin importe inventado; CHEAPEST prioriza rutas comparables y no compara importes nulos.
 - `LocationValidator`, `LocationFix`, `GpsLocationProvider` y `CoveragePolicy` implementan «Mi ubicación» con `LocationManager` nativo, sin Google Play Services. El origen GPS solo se conecta a un nodo a ≤ 250 m; el enlace cuenta distancia/tiempo una vez y se marca estimado. La lectura `last-known` requiere confirmación del usuario.
+
+## 16. Cuenta, login y perfil (Fase 07.1)
+
+- El login es opcional: `MainActivity` sigue siendo el launcher y los tres módulos se usan sin cuenta. El acceso a la cuenta está en el avatar superior derecho de Inicio.
+- `ui/auth/LoginFragment` y `ui/auth/RegisterFragment` viven en `nav_graph.xml`; el bottom nav se oculta en esas pantallas. `ui/profile/ProfileFragment` muestra y edita el perfil.
+- Usuarios y perfiles: `SharedPreferences("atajo_users")` con JSON (`UserJsonCodec`). Sesión: `SharedPreferences("atajo_session")` con el id activo. No se usa Room ni DataStore.
+- Contraseñas: PBKDF2WithHmacSHA256 con salt aleatorio (`PasswordHasher`); nunca texto plano. Es una medida básica de demo, no seguridad de producción.
+- Foto de perfil: Android Photo Picker (`PickVisualMedia`), copia recortada a `filesDir/profile_photos/<userId>.jpg` y solo se guarda el nombre del archivo. Sin permisos de almacenamiento.
+- La lógica de usuarios (`UserCatalog`, `UserInitials`, `UserJsonCodec`, `PasswordHasher`) es pura Java y se prueba en JVM.
+
+## 17. Galería turística y Cloudinary (Fase 07.2)
+
+- Cada ficha turística tiene galería propia: fotos oficiales + aportaciones de comunidad. La galería completa vive en `PlaceGalleryFragment` y la vista ampliada en `PhotoViewerDialog`.
+- `official_photos.json` contiene el catálogo oficial (URL, publicId, autor, licencia y fuente). Si falta o está vacío, la interfaz usa un placeholder neutro; no se usan ilustraciones locales.
+- La prioridad de portada es oficial → comunidad → placeholder. El hero de Inicio usa una fotografía oficial con crédito; la ficha y la galería solo muestran fotografías reales. No se empaquetan ilustraciones `scene_*` ni `ill_hero_city`.
+- Las aportaciones se guardan en `SharedPreferences("atajo_tourism_photos")` y se asocian a `placeId` + `userId`. El APK sube con el preset unsigned `atajo_unsigned`; nunca incluye API Key ni API Secret.
+- `CloudinaryConfig`, `CloudinaryUploader`, `ImagePreparer`, `MultipartBodyBuilder` y `RemoteImageLoader` implementan subida/caché sin SDK externo. El script local `/tmp/opencode/cloudinary_setup.py` crea el preset y sube las fotos oficiales; el secreto se pasa por variable de entorno o `getpass`, nunca se guarda en el proyecto.
+- Limitación: los metadatos son locales, por lo que las aportaciones no se sincronizan entre dispositivos. Las imágenes sí quedan en Cloudinary.
+
+## 18. Atajo Intelligence y modelo de tiempos (Fase 07.3)
+
+- `com.atajo.app.ml` contiene un modelo de regresión lineal Ridge con 11 features; `com.atajo.app.routing.time.SegmentTimeEstimator` es la única interfaz que conoce el router.
+- El dataset `app/src/main/assets/ml/travel_time_demo.csv` es **simulado**: 800 filas, semilla `20261129`. No representa tiempos reales del transporte paceño. El generador vive en `app/src/test/java/com/atajo/app/ml/SyntheticDatasetGenerator.java` y el CSV se verifica byte a byte en pruebas.
+- `AtajoIntelligence` entrena al iniciar, separa 80/20 por `(modo, boarding)`, evalúa solo con test y activa el modelo únicamente si supera las guardas (R² test ≥ 0.75, mejora de MAE frente a media y heurística, pesos no negativos).
+- El estado de `MultimodalRouter` es `(nodo, último transporte, última línea, último vehículo, última ruta del vehículo, transbordos reales)`. `C_max = 1 + N(1 + 2V + 2R_typed)` acota los contextos y se calcula sobre el grafo real, incluidos los nodos virtuales de `RoutePlanner`.
+- FASTEST usa duración estimada; FEWEST_TRANSFERS usa transbordos reales; CHEAPEST usa dos fases (comparables primero; si no hay, duración y transbordos).
+- La caminata es proporcional a la distancia, sin intercepto ni mínimo por arista. El clamp es `[0, 180]` min.
+- La hora pico se simula con el reloj; la lluvia no se estima ni se consulta. La documentación completa está en `docs/ATAJO_INTELLIGENCE.md`.
